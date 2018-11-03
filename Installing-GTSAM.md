@@ -17,9 +17,12 @@ Documentation from 03 Nov 2018. Building on Windows 10 Home, x86-64. Current GTS
 MSVC 2012 is vs11 (see mapping e.g. [here][3]). I will use the latter with boost version 1.55.0, and my existing Cmake 3.12.1 installation. 
 
 ### Building boost
-See [here][4]
+- download [boost 1.55.0][5]
+- Make sure you have MSVC 2012 (vs11) **with update 5 (latest)**. Otherwise no support for C99, boost (complete) build will fail with e.g. missing `inttypes.h`
+- See [my building-boost wiki page][4] 
 
 [1]:https://bitbucket.org/gtborg/gtsam/src/develop/
 [2]:https://bitbucket.org/gtborg/gtsam/src/develop/INSTALL
 [3]:https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History
 [4]:https://github.com/feliyur/exercises/wiki/Building-Boost
+[5]:https://www.boost.org/users/history/version_1_55_0.html
