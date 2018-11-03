@@ -18,11 +18,13 @@ MSVC 2012 is vs11 (see mapping e.g. [here][3]). I will use the latter with boost
 
 ### Building boost
 - download [boost 1.55.0][5]
-- Make sure you have MSVC 2012 (vs11) **with update 5 (latest)**. Otherwise no support for C99, boost (complete) build will fail with e.g. missing `inttypes.h`
-- See [my building-boost wiki page][4] 
+- Make sure you have MSVC 2012 (vs11) updated to latest version (update 5). 
+- See [my building-boost wiki page][4]. Need to run `b2` with `runtime-link=shared` option (equivalent to `/md` flag in VS). 
+   - need to download `inttypes.h` ([e.g., from here][6]) and place it somewhere visible to VS, e.g. in `Microsoft Visual Studio 11.0\VC\include`
 
 [1]:https://bitbucket.org/gtborg/gtsam/src/develop/
 [2]:https://bitbucket.org/gtborg/gtsam/src/develop/INSTALL
 [3]:https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History
 [4]:https://github.com/feliyur/exercises/wiki/Building-Boost
 [5]:https://www.boost.org/users/history/version_1_55_0.html
+[6]:https://code.google.com/archive/p/msinttypes/downloads
