@@ -2,6 +2,16 @@ GTSAM ([bitbucket repository][1]) is a C++ library for information fusion in rob
 
 # Build from scratch 
 ## Windows
+#### Limiting Visual Studio Parallel build
+VS tends to hog system resources, using all available processors for build. To [change that][7]: 
+
+Tools ==> Options ==> Projects and Solutions 
+
+a) ==> Build and Run ==> maximum number of parallel project builds =1 (default 8)
+
+b) ==> VC++ Project Settings ==> maximum number of concurrent compilations =1 (default 0)
+
+### GTSAM 3.2.1
 Documentation from 03 Nov 2018. Building on Windows 10 Home, x86-64. Current GTSAM version: 3.2.1 
 
 [Install file][1] states requirements
@@ -13,14 +23,12 @@ Documentation from 03 Nov 2018. Building on Windows 10 Home, x86-64. Current GTS
 > - MSVC 2010, 2012
 > - MSVC 2013 is not yet supported because it cannot build the serialization module
   of Boost 1.55 (or earlier). 
-
-MSVC 2012 is vs11 (see mapping e.g. [here][3]). I will use the latter with boost version 1.55.0, and my existing Cmake 3.12.1 installation. 
-
-### Building boost
+#### Building boost
 - download [boost 1.55.0][5]
 - Make sure you have MSVC 2012 (vs11) updated to latest version (update 5). 
 - See [my building-boost wiki page][4]. Need to run `b2` with `runtime-link=shared` option (equivalent to `/md` flag in VS). 
    - need to download `inttypes.h` ([e.g., from here][6]) and place it somewhere visible to VS, e.g. in `Microsoft Visual Studio 11.0\VC\include`
+MSVC 2012 is vs11 (see mapping e.g. [here][3]). I will use the latter with boost version 1.55.0, and my existing Cmake 3.12.1 installation. 
 
 [1]:https://bitbucket.org/gtborg/gtsam/src/develop/
 [2]:https://bitbucket.org/gtborg/gtsam/src/develop/INSTALL
@@ -28,3 +36,4 @@ MSVC 2012 is vs11 (see mapping e.g. [here][3]). I will use the latter with boost
 [4]:https://github.com/feliyur/exercises/wiki/Building-Boost
 [5]:https://www.boost.org/users/history/version_1_55_0.html
 [6]:https://code.google.com/archive/p/msinttypes/downloads
+[7]:https://stackoverflow.com/questions/35974304/c-how-to-limit-visual-studios-multi-processor-compilation
