@@ -5,5 +5,8 @@ bootstrap
 .\b2 --toolset=msvc-11.0 address-model=64 link=static stage
 ```
 
+[Here][3] is a simple explanation of options. 
+
 [1]: https://en.wikipedia.org/wiki/Boost_(C%2B%2B_libraries)
 [2]: https://boostorg.github.io/build/manual/develop/index.html
+[3]: http://informilabs.com/building-boost-32-bit-and-64-bit-libraries-on-windows/
