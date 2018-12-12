@@ -1,4 +1,23 @@
-[Boost is a set of C++ libraries][1] essentially extending the C++ standard library with more advanced cross-platform capabilities, such as serialization, file i/o, networking, multi-threading, data structures, 
+[Boost is a set of C++ libraries][1] extending the C++ standard library with additional cross-platform functionality. Boost is required in building from source of many established libraries. To link against boost, typically one needs to provide: 
+1. include directory, dependent on boost version, typically in `boost_version_root/boost`
+2. lib directory, typically `boost_version_root/stage/lib`. Must match the include's version, as well as be compatible with current compiler.
+    - As usual, linking can be static or dynamic (shared library). In the latter case, dll/so files must be copied with the resultant binary or be found on system path. On windows, .lib files are also found in `stage/lib`. 
+
+CMake has a built-in FindBoost script (invoked by `find_package(boost ...)`). 
+
+## Building Boost 
+
+Building takes the following commands: 
+```
+cd <boost_version_root>
+./bootstrap   # sets up the boost build engine
+./b2 <build-options> stage # runs boost build, copies results into stage directory
+```
+Boost binaries are built in `boost_version_root/bin.v2` (can reuse for subsequent builds), then copied into stage directory. 
+
+Typical (recommended) parameters for b2: `./b2 --address-model=64 --build-type=complete` (build 64 bit binaries, 4 versions of each {static/dynamic runtime} x {static/dynamic target}). 
+
+Additional parameters can be configured in `project-config.jam` or `user-config.jam`. 
 
 ```
 bootstrap
