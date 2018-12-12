@@ -27,7 +27,7 @@ Native tools
 
 #### mingw-w64
 JetBrains CLion as of 2018.3.1 does not support debugging with visual studio. Hence 
-define=MS_WIN64 (see [here][4])
+define=MS_WIN64 (see [here][4]) cxxflags="-D_hypot=hypot" (see [here][5])
 ```
 bootstrap
 .\b2 --toolset=msvc-11.0 address-model=64 link=static stage
@@ -39,3 +39,4 @@ bootstrap
 [2]: https://boostorg.github.io/build/manual/develop/index.html
 [3]: http://informilabs.com/building-boost-32-bit-and-64-bit-libraries-on-windows/
 [4]: https://alexadotlife.com/blog/2013/10/13/boost-python-mingw64/
+[5]: https://stackoverflow.com/questions/10660524/error-building-boost-1-49-0-with-gcc-4-7-0/12124708#12124708
