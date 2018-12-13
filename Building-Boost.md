@@ -23,7 +23,7 @@ Additional parameters can be configured in `project-config.jam` or `user-config.
 Invoke `bootstrap.sh`. To use `--build-type=complete`, need to specify `--layout=versioned` to `b2`, so: 
 ``` bash
 ./bootstrap.sh
-./b2 ${OTHER_OPTIONS} --layout=versioned --build-type=complete stage
+./b2 --address-model=64 --layout=versioned --build-type=complete stage
 ```
 
 ### Windows
