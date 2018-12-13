@@ -1,4 +1,4 @@
-###### Description page created in December 2018, using boost 1.64.0 (version from 2017. Current version: 1.69.0), mingw-w64 7.1 on Windows 10, gcc 5.4.0 on Ubuntu 16.04. 
+###### Description page created in December 2018, using boost 1.64.0 (version from 2017. Current version: 1.69.0), mingw-w64 7.1 and VS 2017 on Windows 10, gcc 5.4.0 on Ubuntu 16.04. 
 
 [Boost is a set of C++ libraries][1] extending the C++ standard library with [additional cross-platform functionality][6]. Boost is required in building from source of many established libraries. To link against boost, typically one needs to provide: 
 1. include directory, dependent on boost version, typically in `boost_version_root/boost`
@@ -8,7 +8,7 @@
 CMake has a built-in [FindBoost script][12] (invoked by `find_package(boost ...)`). 
 
 ## Download Boost
-To download prebuilt binaries, search for "boost prebuilt" + your platform and compiler. On Unix, often comes bundled in system, or can install though package manager (`brew`, `apt-get`, etc). boost-python packagte
+To download prebuilt binaries, search for "boost prebuilt" + your platform and compiler. On Unix, often comes bundled in system, or can install though package manager (`brew`, `apt-get`, etc). boost-python package
 
 To download sources for build: 
 
