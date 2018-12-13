@@ -111,10 +111,10 @@ using python
 option.set keep-going : false ; 
 ```
 
-```
-bootstrap
-.\b2 --toolset=msvc-11.0 address-model=64 link=static stage
-```
+
+
+
+
 
 [1]: https://en.wikipedia.org/wiki/Boost_(C%2B%2B_libraries)
 [2]: https://boostorg.github.io/build/manual/develop/index.html
@@ -129,3 +129,4 @@ bootstrap
 [11]: https://www.boost.org/doc/libs/1_64_0/
 [12]: https://cmake.org/cmake/help/v3.13/module/FindBoost.html
 [13]: https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History
+[//]: # (.\b2 --toolset=msvc-11.0 address-model=64 link=static stage)
