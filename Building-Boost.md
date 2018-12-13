@@ -47,7 +47,7 @@ For completeness, run the commands:
 #### Visual Studio
 TODO: To be completed. tl;dr: use Native tools as administrator. Need to add needed jam code example
 
-__Note__ that visual studio years do not correspond to version numbers. To find out your VS version number, see the Native Tools prompt welcome message, or the [VS wikipedia page][13]
+__Note__ that visual studio release years do not correspond to version numbers. To find out your VS version number, see the Native Tools prompt welcome message, or the [VS wikipedia page][13]
 
 ##### project-config.jam: 
 ``` bjam
@@ -87,7 +87,30 @@ The former `define=MS_WIN64` is always required ([see here][4]), whereas `cxxfla
 
 Note that build of some packages fails (as of `mingw-w64 7.1`, `boost 1.64.0`) because of relatively old gcc version. 
 
-TODO: Need to add needed jam code example
+##### project-config.jam
+```bjam
+import option ; 
+ 
+using gcc : 7.1 : C:\\mingw-w64\\x86_64-7.1.0-posix-seh-rt_v5-rev0\\mingw64\\bin\\g++.exe
+;
+
+# ---------------------
+# Python configuration.
+# ---------------------
+
+# Configure specific Python version.
+# using python : 3.1 : /usr/bin/python3 : /usr/include/python3.1 : /usr/lib ;
+
+using python 
+    : 3.6                   # Version
+    : C:\\Python\\Python36\\python.exe      # Python Path
+    : C:\\Python\\Python36\\include         # include path
+    : C:\\Python\\Python36\\libs            # lib path(s)
+    ;
+	
+option.set keep-going : false ; 
+```
+
 ```
 bootstrap
 .\b2 --toolset=msvc-11.0 address-model=64 link=static stage
