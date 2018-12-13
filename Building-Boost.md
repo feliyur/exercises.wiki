@@ -32,7 +32,7 @@ Additional parameters can be configured in `project-config.jam` or `user-config.
 
 ### Unix
 Invoke `bootstrap.sh`. To use `--build-type=complete`, need to specify `--layout=versioned` to `b2`. 
-Make sure to edit `project-config.jam` (after bootstrap but before b2) to use desired version of python, editing python configuration, around line 21, like so (_mind the spaces!_): 
+Make sure to edit `project-config.jam` (after bootstrap but before b2) to use desired version of python, editing python configuration, around line 21, like so (_mind the spaces, semicolon!_): 
 ``` bjam
 using python : 3.6 : /usr/bin/python3.6 ;
 ```
@@ -47,6 +47,32 @@ For completeness, run the commands:
 #### Visual Studio
 TODO: To be completed. tl;dr: use Native tools as administrator. Need to add needed jam code example
 
+__Note__ that visual studio years do not correspond to version numbers. To find out your VS version number, see the Native Tools prompt welcome message, or the [VS wikipedia page][13]
+
+##### project-config.jam: 
+``` bjam
+import option ; 
+ 
+using msvc : 15.0 : "C:\\Program Files (x86)\\Microsoft Visual Studio\\2017\\Enterprise\\VC\\Tools\\MSVC\\14.10.25017\\bin\\HostX64\\x64\\cl.exe" ;
+
+# ---------------------
+# Python configuration.
+# ---------------------
+
+# Configure specific Python version.
+# using python : 3.1 : /usr/bin/python3 : /usr/include/python3.1 : /usr/lib ;
+
+using python 
+    : 3.6                   # Version
+    : C:\\Python\\Python36\\python.exe      # Python Path
+    : C:\\Python\\Python36\\include         # include path
+    : C:\\Python\\Python36\\libs            # lib path(s)
+    : <define>BOOST_ALL_NO_LIB=1
+    ;
+	
+option.set keep-going : false ; 
+ 
+```
 
 #### mingw-w64
 JetBrains CLion as of 2018.3.1 does not support debugging with visual studio (does support build). On windows, can use 
@@ -79,3 +105,4 @@ bootstrap
 [10]: https://dl.bintray.com/boostorg/release/1.64.0/source/
 [11]: https://www.boost.org/doc/libs/1_64_0/
 [12]: https://cmake.org/cmake/help/v3.13/module/FindBoost.html
+[13]: https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History
