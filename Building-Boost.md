@@ -29,7 +29,12 @@ Typical (recommended) parameters for b2: `./b2 --address-model=64 --build-type=c
 Additional parameters can be configured in `project-config.jam` or `user-config.jam`. 
 
 ### Unix
-Invoke `bootstrap.sh`. To use `--build-type=complete`, need to specify `--layout=versioned` to `b2`, so: 
+Invoke `bootstrap.sh`. To use `--build-type=complete`, need to specify `--layout=versioned` to `b2`. 
+Make sure to edit `project-config.jam` (after bootstrap but before b2) to use desired version of python, editing python configuration, around line 21, like so (_mind the spaces!_): 
+``` bjam
+using python : 3.6 : /usr/bin/python3.6 ;
+```
+For completeness, run the commands: 
 ``` bash
 ./bootstrap.sh
 ./b2 --address-model=64 --layout=versioned --build-type=complete stage
