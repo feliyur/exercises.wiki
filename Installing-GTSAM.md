@@ -1,6 +1,13 @@
 GTSAM ([bitbucket repository][1]) is a C++ library for information fusion in robotics, based on optimization in factor graph representation, developed at Georgia Tech. 
 
 # Build from scratch 
+
+1. In `python/CMakeLists.txt` line 3, replace `Default` as python version with your version number (3.6). 
+2. In CMake GUI, select `BUILD_PYTHON` (this also should automatically deselect `ALLOW_DEPRECATED_SINCE_V4`, see docs)
+3. In CMake GUI, select "advanced" to set boost directories
+    - Set `Boost_INCLUDE_DIR` to _boost root_ (and _not_ boost-root/boost). 
+    - Set `Boost_LIBRARY_DIR_DEBUG` and `Boost_LIBRARY_DIR_RELEASE` to `stage/lib`
+
 ## Windows
 #### Limiting Visual Studio Parallel build
 VS tends to hog system resources, using all available processors for build. To [change that][7]: 
