@@ -38,7 +38,7 @@ Invoke `bootstrap.sh`. To use `--build-type=complete`, need to specify `--layout
 ### Windows
 
 #### Visual Studio
-Native tools
+To be completed. tl;dr: use Native tools as administrator. 
 
 
 #### mingw-w64
