@@ -3,7 +3,7 @@
 2. lib directory, typically `boost_version_root/stage/lib`. Must match the include's version, as well as be compatible with current compiler.
     - As usual, linking can be static or dynamic (shared library). In the latter case, dll/so files must be copied with the resultant binary or be found on system path. On windows, .lib files are also found in `stage/lib`. 
 
-CMake has a built-in FindBoost script (invoked by `find_package(boost ...)`). 
+CMake has a built-in [FindBoost script][12] (invoked by `find_package(boost ...)`). 
 
 ## Download Boost
 To download prebuilt binaries, search for "boost prebuilt" + your platform and compiler. On Unix, often comes bundled in system, or can install though package manager (`brew`, `apt-get`, etc). 
@@ -73,3 +73,4 @@ bootstrap
 [9]: https://www.boost.org/users/history/version_1_64_0.html
 [10]: https://dl.bintray.com/boostorg/release/1.64.0/source/
 [11]: https://www.boost.org/doc/libs/1_64_0/
+[12]: https://cmake.org/cmake/help/v3.13/module/FindBoost.html
