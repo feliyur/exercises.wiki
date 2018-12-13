@@ -12,7 +12,7 @@ To download sources for build:
 
 - Latest version: https://www.boost.org/users/download/
 - Older versions (mind compiler support): https://www.boost.org/users/history/
-- Boost 1.64.0 (used for this description): [Release Notes][9] [Download][10] [Documentation][11]
+- Boost 1.64.0 (used for this description): [[Release Notes][9]] [[Download][10]] [[Documentation][11]]
 
 ## Building Boost 
 
