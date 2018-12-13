@@ -5,6 +5,15 @@
 
 CMake has a built-in FindBoost script (invoked by `find_package(boost ...)`). 
 
+## Download Boost
+To download prebuilt binaries, search for "boost prebuilt" + your platform and compiler. On Unix, often comes bundled in system, or can install though package manager (`brew`, `apt-get`, etc). 
+
+To download sources for build: 
+
+- Latest version: https://www.boost.org/users/download/
+- Older versions (mind compiler support): https://www.boost.org/users/history/
+- Boost 1.64.0 (used for this description): [Release Notes][9] [Download][10] [Documentation][11]
+
 ## Building Boost 
 
 Generally, building takes the following commands: 
@@ -61,3 +70,6 @@ bootstrap
 [6]: https://www.boost.org/doc/libs/1_64_0/?view=categorized
 [7]: https://en.wikipedia.org/wiki/MinGW
 [8]: https://boostorg.github.io/build/manual/develop/index.html
+[9]: https://www.boost.org/users/history/version_1_64_0.html
+[10]: https://dl.bintray.com/boostorg/release/1.64.0/source/
+[11]: https://www.boost.org/doc/libs/1_64_0/
