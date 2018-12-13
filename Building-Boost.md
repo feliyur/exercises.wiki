@@ -8,7 +8,7 @@
 CMake has a built-in [FindBoost script][12] (invoked by `find_package(boost ...)`). 
 
 ## Download Boost
-To download prebuilt binaries, search for "boost prebuilt" + your platform and compiler. On Unix, often comes bundled in system, or can install though package manager (`brew`, `apt-get`, etc). boost-python package
+To download prebuilt binaries, search for "boost prebuilt" + your platform and compiler. On Unix, often comes bundled in system, or can install though package manager (`brew`, `apt-get`, etc). boost-python (or boost-python3) package needs to be installed separately. 
 
 To download sources for build: 
 
