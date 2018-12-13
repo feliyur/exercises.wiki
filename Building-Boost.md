@@ -1,3 +1,5 @@
+###### Description page created in December 2018, using boost 1.64.0 (version from 2017. Current version: 1.69.0), mingw-w64 7.1 on Windows 10, gcc 5.4.0 on Ubuntu 16.04. 
+
 [Boost is a set of C++ libraries][1] extending the C++ standard library with [additional cross-platform functionality][6]. Boost is required in building from source of many established libraries. To link against boost, typically one needs to provide: 
 1. include directory, dependent on boost version, typically in `boost_version_root/boost`
 2. lib directory, typically `boost_version_root/stage/lib`. Must match the include's version, as well as be compatible with current compiler.
@@ -6,7 +8,7 @@
 CMake has a built-in [FindBoost script][12] (invoked by `find_package(boost ...)`). 
 
 ## Download Boost
-To download prebuilt binaries, search for "boost prebuilt" + your platform and compiler. On Unix, often comes bundled in system, or can install though package manager (`brew`, `apt-get`, etc). 
+To download prebuilt binaries, search for "boost prebuilt" + your platform and compiler. On Unix, often comes bundled in system, or can install though package manager (`brew`, `apt-get`, etc). boost-python packagte
 
 To download sources for build: 
 
@@ -43,7 +45,7 @@ For completeness, run the commands:
 ### Windows
 
 #### Visual Studio
-To be completed. tl;dr: use Native tools as administrator. 
+TODO: To be completed. tl;dr: use Native tools as administrator. Need to add needed jam code example
 
 
 #### mingw-w64
@@ -59,13 +61,11 @@ The former `define=MS_WIN64` is always required ([see here][4]), whereas `cxxfla
 
 Note that build of some packages fails (as of `mingw-w64 7.1`, `boost 1.64.0`) because of relatively old gcc version. 
 
+TODO: Need to add needed jam code example
 ```
 bootstrap
 .\b2 --toolset=msvc-11.0 address-model=64 link=static stage
 ```
-
-
-
 
 [1]: https://en.wikipedia.org/wiki/Boost_(C%2B%2B_libraries)
 [2]: https://boostorg.github.io/build/manual/develop/index.html
