@@ -79,8 +79,7 @@ option.set keep-going : false ;
 ```
 
 #### mingw-w64
-JetBrains CLion as of 2018.3.1 does not support debugging with visual studio (does support build). On windows, can use 
-either `cygwin` or `mingw-w64` ([see wikipedia][7] for relation to `mingw`). Specifics for this compiler are: 
+One reason not to use microsoft compiler on Windows is that JetBrains CLion (as of 2018.3.1) does not support debugging with visual studio (does support build). Instead, can use either `cygwin` or `mingw-w64` ([see wikipedia][7] for relation to `mingw`). Specifics for this compiler are: 
 
 ``` cmd
 ./bootstrap.bat gcc
