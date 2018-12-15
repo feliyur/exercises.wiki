@@ -87,7 +87,7 @@ either `cygwin` or `mingw-w64` ([see wikipedia][7] for relation to `mingw`). Spe
 ./b2 ${OTHER_OPTIONS} define=MS_WIN64 cxxflags="-D_hypot=hypot"
 ```
 
-The former `define=MS_WIN64` is always required ([see here][4]), whereas `cxxflags="-D_hypot=hypot"` is only required if building with boost.python ([see here][5]). 
+The former `define=MS_WIN64` is (currently) always required ([see here][4]), whereas `cxxflags="-D_hypot=hypot"` is only required if building with boost.python ([see here][5]). 
 
 Note that build of some packages fails (as of `mingw-w64 7.1`, `boost 1.64.0`) because of relatively old gcc version. 
 
