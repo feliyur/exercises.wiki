@@ -44,10 +44,14 @@ For completeness, run the commands:
 
 ### Windows
 
-#### Visual Studio
-TODO: To be completed. tl;dr: use Native tools as administrator. Need to add needed jam code example
+#### Visual Studio 
+1. Run your VS "native tools" prompt as administrator. Use it for the build
+    - `Win+s` ==> type "native tools" ==> choose VS version and target (x64 for 64 bit) ==> right click ==> Run as Administrator
+    - Equivalently, can call `vcvars64.bat` (or `vcvars32.bat`) in a regular cmd (still, Run as Administrator). 
+        - example location: `C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise\VC\Auxiliary\Build\`
 
-__Note__ that visual studio release years do not correspond to version numbers. To find out your VS version number, see the Native Tools prompt welcome message, or the [VS wikipedia page][13]
+2. Edit your `project-config.jam` (after running `bootstrap`) to choose msvc and python version/location according to the below example
+    - __Note__ that visual studio release years do not correspond to version numbers. To find out your VS version number, see the Native Tools prompt welcome message, or the [VS wikipedia page][13]
 
 ##### project-config.jam: 
 ``` bjam
