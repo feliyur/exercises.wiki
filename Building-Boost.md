@@ -34,7 +34,7 @@ Additional parameters can be configured in `project-config.jam` or `user-config.
 Invoke `bootstrap.sh`. To use `--build-type=complete`, need to specify `--layout=versioned` to `b2`. 
 Make sure to edit `project-config.jam` (after bootstrap but before b2) to use desired version of python, editing python configuration, around line 21, like so (_mind the spaces, semicolon!_): 
 ``` bjam
-using python : 3.6 : /usr/bin/python3.6 ;
+    using python : 3.6 : /usr/bin/python3.6 ;
 ```
 __Edit:__ Need to also specify `-fPIC` (position independent code) to be able to link to load from python later. Explained [here][14]. Edit line 12 to include this compilation flag (again, mind all spaces and trailing semicolon): 
 ``` bjam
