@@ -36,6 +36,11 @@ Make sure to edit `project-config.jam` (after bootstrap but before b2) to use de
 ``` bjam
 using python : 3.6 : /usr/bin/python3.6 ;
 ```
+__Edit:__ Need to also specify `-fPIC` (position independent code) to be able to link to load from python later. Explained [here][14]. Edit line 12 to include this compilation flag (again, mind all spaces and trailing semicolon): 
+``` bjam
+    using gcc : : : <cxxflags>-fPIC ; 
+```
+
 For completeness, run the commands: 
 ``` bash
 ./bootstrap.sh
@@ -132,4 +137,5 @@ option.set keep-going : false ;
 [11]: https://www.boost.org/doc/libs/1_64_0/
 [12]: https://cmake.org/cmake/help/v3.13/module/FindBoost.html
 [13]: https://en.wikipedia.org/wiki/Microsoft_Visual_Studio#History
+[14]: https://stackoverflow.com/questions/27848105/how-to-force-compilation-of-boost-to-use-fpic
 [//]: # (.\b2 --toolset=msvc-11.0 address-model=64 link=static stage)
