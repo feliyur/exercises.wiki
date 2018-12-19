@@ -11,6 +11,28 @@ Requires boost.python binaries and CMake. For building/obtaining boost, can [see
 ## On Ubuntu 16.04 (and older)
 For boost_python3 support need to upgrade to cmake 3.12 and newer. [Should not touch][6] the system's CMake (__removing it may erroneously delete some of ROS's files__). Instead, should install a newer CMake (in some private dir) and use it from there, [as described][6] and [here][7] (but without the `purge`).
 
+Download cmake: 
+``` bash 
+version=3.13
+build=2
+cd <installation directory>
+wget https://github.com/Kitware/CMake/releases/download/v3.13.2/cmake-$version.$build.tar.gz
+tar -xzvf cmake-$version.$build.tar.gz
+```
+
+Build and install to prefix: 
+``` bash
+cd cmake-$version.$build
+make 
+make install
+```
+
+Add to path (e.g. .bashrc): 
+``` bash
+export PATH=$HOME/cmake-install/bin:$PATH
+export CMAKE_PREFIX_PATH=$HOME/cmake-install:$CMAKE_PREFIX_PATH
+```
+
 [1]: http://www.flanusse.net/interfacing-c++-with-python.html
 [2]: https://docs.python.org/3.7/extending/extending.html
 [3]: https://pybind11.readthedocs.io/en/master/
