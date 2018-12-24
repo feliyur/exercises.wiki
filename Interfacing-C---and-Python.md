@@ -33,6 +33,11 @@ export PATH=$HOME/cmake-install/bin:$PATH
 export CMAKE_PREFIX_PATH=$HOME/cmake-install:$CMAKE_PREFIX_PATH
 ```
 
+## Troubleshooting
+
+- _ImportError: Module not found/ no module named xxx_: possible cause - wrong filename extension. Must be `.pyd` on windows, `.so` on linux. 
+- _ImportError: dynamic module does not define init function_: filename different from module name declared by `BOOST_PYTHON_MODULE`. On Linux often caused by .so/.a files being prefixed with `lib`. Either add the `lib` prefix to `BOOST_PYTHON_MODULE`, or add `set_target_properties(xxx PROPERTIES PREFIX "")` to `CMakeLists.txt`. 
+
 [1]: http://www.flanusse.net/interfacing-c++-with-python.html
 [2]: https://docs.python.org/3.7/extending/extending.html
 [3]: https://pybind11.readthedocs.io/en/master/
