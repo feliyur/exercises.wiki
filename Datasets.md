@@ -1,0 +1,52 @@
+
+# Datasets
+
+|       Name \ Link        | Description                                                                                                   |
+|:------------------------:|:--------------------------------------------------------------------------------------------------------------|
+|       [CamVid][1]        | Motion-based Segmentation and Recognition Dataset                                                             |
+|       [Make3D][2]        | Range image dataset                                                                                           |
+|      [NYU Depth][3]      | Indoor Segmentation and Support Inference from RGBD Images                                                    |
+|     [CityScapes][12]     | Semantic Understanding of Urban Street Scenes                                                                 |
+|       [KITTY][14]        | Outdoor driving datasets / vision benchmark suite. [3D Object Benchmark][15]                                  |
+|     [Pascal3D+][16]      | Massive 3D Object detection and _pose estimation_                                                             |
+|    [Dubrovnik6K][18]     | Location recognition in urban outdoors                                                                        |
+|      [DeepLoc][19]       | large-scale urban outdoor localization dataset                                                                |
+| [CambridgeLandmarks][20] | Localization, collected for PoseNet, using smartphone. Includes images, camera poses and Sfm reconstructions. |
+
+
+
+
+# Simulators
+
+|    Name \ Link     | Description                                                                                                                                           |
+|:------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------|
+|   [AI2-THOR][4]    | Photorealistic Interactive Environments for AI Agents, indoors, photorealistic, interactive, physics.                                                 |
+|    [VizDoom][5]    | Doom-based AI Research Platform for Reinforcement Learning from Raw Visual Information                                                                |
+|  [OpenAI Gym][6]   | A toolkit (and environments) for developing and comparing reinforcement learning algorithms                                                           |
+|    [House3D][7]    | "Based on" Princeton's [SUNCG][8]. Has depth annotation and semantic labels.                                                                          |
+|      [G2D][9]      | Allows collecting images and depth along a specified track in GTA V environment. Requires buying GTA for ~40$  (e.g. from [STEAM][10]). Windows only. |
+| [DeepMind Lab][11] | 3D environments, prefer speed over realism                                                                                                            |
+|    [AirSim][13]    | Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI & Research, outdoor                                   |
+|     [ESIM][17]     | _Event camera simulator_                                                                                                                              |
+
+
+[1]: http://mi.eng.cam.ac.uk/research/projects/VideoRec/CamVid/
+[2]: http://make3d.cs.cornell.edu/data.html
+[3]: https://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html
+[4]: http://ai2thor.allenai.org/
+[5]: http://vizdoom.cs.put.edu.pl/
+[6]: https://gym.openai.com/
+[7]: https://facebook.ai/developers/tools/house3d
+[8]: http://suncg.cs.princeton.edu/
+[9]: https://github.com/dadung/G2D
+[10]: https://store.steampowered.com/agecheck/app/271590/
+[11]: https://github.com/deepmind/lab
+[12]: https://www.cityscapes-dataset.com/
+[13]: https://github.com/Microsoft/AirSim
+[14]: http://www.cvlibs.net/datasets/kitti/index.php
+[15]: http://www.cvlibs.net/datasets/kitti/eval_object.php?obj_benchmark=3d
+[16]: http://cvgl.stanford.edu/projects/pascal3d.html
+[17]: https://github.com/uzh-rpg/rpg_esim
+[18]: https://github.com/naibaf7/pose_estimation/tree/master/data/Dubrovnik6K
+[19]: http://deeploc.cs.uni-freiburg.de/
+[20]: https://www.repository.cam.ac.uk/handle/1810/251292
