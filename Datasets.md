@@ -1,17 +1,20 @@
 
 # Datasets
 
-|       Name \ Link        | Description                                                                                                   |
-|:------------------------:|:--------------------------------------------------------------------------------------------------------------|
-|       [CamVid][1]        | Motion-based Segmentation and Recognition Dataset                                                             |
-|       [Make3D][2]        | Range image dataset                                                                                           |
-|      [NYU Depth][3]      | Indoor Segmentation and Support Inference from RGBD Images                                                    |
-|     [CityScapes][12]     | Semantic Understanding of Urban Street Scenes                                                                 |
-|       [KITTY][14]        | Outdoor driving datasets / vision benchmark suite. [3D Object Benchmark][15]                                  |
-|     [Pascal3D+][16]      | Massive 3D Object detection and _pose estimation_                                                             |
-|    [Dubrovnik6K][18]     | Location recognition in urban outdoors                                                                        |
-|      [DeepLoc][19]       | large-scale urban outdoor localization dataset                                                                |
-| [CambridgeLandmarks][20] | Localization, collected for PoseNet, using smartphone. Includes images, camera poses and Sfm reconstructions. |
+|       Name \ Link        | Description                                                                                                     |
+|:------------------------:|:----------------------------------------------------------------------------------------------------------------|
+|       [CamVid][1]        | Motion-based Segmentation and Recognition Dataset                                                               |
+|       [Make3D][2]        | Range image dataset                                                                                             |
+|      [NYU Depth][3]      | Indoor Segmentation and Support Inference from RGBD Images                                                      |
+|     [CityScapes][12]     | Semantic Understanding of Urban Street Scenes                                                                   |
+|       [KITTY][14]        | Outdoor driving datasets / vision benchmark suite. [3D Object Benchmark][15]                                    |
+|     [Pascal3D+][16]      | Massive 3D Object detection and _pose estimation_                                                               |
+|    [Dubrovnik6K][18]     | Location recognition in urban outdoors                                                                          |
+|      [DeepLoc][19]       | large-scale urban outdoor localization dataset                                                                  |
+| [CambridgeLandmarks][20] | Localization, collected for PoseNet, using smartphone. Includes images, camera poses and Sfm reconstructions.   |
+|    [Cars Dataset][21]    | Stanford Cars Dataset. 16,185 images of 196 classes of cars                                                     |
+|      [ModelNet][22]      | collection of 3D CAD models for objects, some annotated with orientation                                        |
+|    [SUN Dataset][23]     | collection of annotated images covering a large variety of environmental scenes, places and the objects within. |
 
 
 
@@ -50,3 +53,6 @@
 [18]: https://github.com/naibaf7/pose_estimation/tree/master/data/Dubrovnik6K
 [19]: http://deeploc.cs.uni-freiburg.de/
 [20]: https://www.repository.cam.ac.uk/handle/1810/251292
+[21]: https://ai.stanford.edu/~jkrause/cars/car_dataset.html
+[22]: http://modelnet.cs.princeton.edu/#
+[23]: http://sun.cs.princeton.edu/
