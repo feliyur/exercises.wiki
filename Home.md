@@ -1,6 +1,9 @@
 Welcome to the exercises wiki!
 Here I will document development in my projects. 
 
+Excellent [CMake tutorial](https://www.johnlamp.net/cmake-tutorial.html)!
+
+
 ---
 
 Writing list: 
