@@ -1,12 +1,15 @@
 Welcome to the exercises wiki!
 Here I will document development in my projects. 
 
-Excellent [CMake tutorial](https://www.johnlamp.net/cmake-tutorial.html)!
+### Tutorials:
+
+- Excellent [CMake tutorial](https://www.johnlamp.net/cmake-tutorial.html)!
+- Short [vimdiff tutorial](https://www.rosipov.com/blog/use-vimdiff-as-git-mergetool/)
 
 
 ---
 
-Writing list: 
+### Writing list: 
 - Python tutorial for programmers
     - 096210 has a great intro
     - using numpy, mention scipy/sklearn, pandas, matplotlib
