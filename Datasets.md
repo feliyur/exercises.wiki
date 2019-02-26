@@ -38,6 +38,7 @@
 |    [AirSim][13]    | Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI & Research, outdoor                                   |     2018      |
 |     [ESIM][17]     | _Event camera simulator_                                                                                                                              |     2018      |
 |    [Carla][29]     | Autonomous driving simulator                                                                                                                          |   Feb 2019    |
+|  [EuroPilot][31]   | Python interface for autonomous driving simulator, based on Euro Truck 2 (technically, captures screent output, so can be used with any game)         |   Feb 2019    |
 
 # Software
 |   Name \ Link    | Description                                                                                      | Updated  |
@@ -77,3 +78,4 @@
 [28]: https://niessner.github.io/Matterport/
 [29]: http://carla.org/
 [30]: https://wiki.qut.edu.au/pages/viewpage.action?pageId=181178395
+[31]: https://github.com/marsauto/europilot
