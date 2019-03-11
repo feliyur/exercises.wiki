@@ -5,7 +5,7 @@ Here I will document development in my projects.
 
 - Excellent [CMake tutorial](https://www.johnlamp.net/cmake-tutorial.html)!
 - Short [vimdiff tutorial](https://www.rosipov.com/blog/use-vimdiff-as-git-mergetool/)
-- Concise explanation of [using visdom](https://github.com/noagarcia/visdom-tutorial)
+- Concise [visdom tutorial](https://github.com/noagarcia/visdom-tutorial)
 
 ---
 
