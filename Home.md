@@ -17,6 +17,6 @@ Here I will document development in my projects.
     - execution system and code organization 
         - modules and packages
         - search path
-        - virtual environments
+        - [virtual environments][https://stackoverflow.com/questions/41573587/what-is-the-difference-between-venv-pyvenv-pyenv-virtualenv-virtualenvwrappe/41573588]
         - deployment/setuptools 
     - pytest
