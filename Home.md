@@ -7,6 +7,8 @@ Here I will document development in my projects.
 - Short [vimdiff tutorial](https://www.rosipov.com/blog/use-vimdiff-as-git-mergetool/)
 - Concise [visdom tutorial](https://github.com/noagarcia/visdom-tutorial)
 
+- Mounting Google Drive on Ubuntu https://www.maketecheasier.com/mount-google-drive-ubuntu/
+
 ---
 
 ### Writing list: 
