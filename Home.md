@@ -20,5 +20,6 @@ Here I will document development in my projects.
         - modules and packages
         - search path
         - [virtual environments](https://stackoverflow.com/questions/41573587/what-is-the-difference-between-venv-pyvenv-pyenv-virtualenv-virtualenvwrappe/41573588)
+          - and [this](https://python-guide-cn.readthedocs.io/en/latest/dev/virtualenvs.html)
         - deployment/setuptools 
     - pytest
