@@ -1,5 +1,5 @@
 ## Interfacing Alternatives 
-Python has a [native interfacing-to-C support][2]. Alternative, more powerful methods are mentioned [here][1] include ctypes, SWIG, boost.python, and [pybind11][3] (mentioned as a newer and actively developed alternative to boost.python). [This][4] discusses the differences of boost.python vs. SWIG. 
+Python has [native interfacing-to-C support][2]. Alternative, more powerful methods are mentioned [here][1] include ctypes, SWIG, boost.python, and [pybind11][3] (mentioned as a newer and actively developed alternative to boost.python). [This][4] discusses the differences of boost.python vs. SWIG. 
 
 Edit Feb 2019: pybind11 seems superior to boost.python because it is much lighter, does not depend on boost (which was the reason to its development in the first place). SWIG supports interfacing C/C++ to other scripting languages as well.
 
@@ -44,7 +44,10 @@ export CMAKE_PREFIX_PATH=$HOME/cmake-install:$CMAKE_PREFIX_PATH
 | _ImportError: Module not found/ no module named xxx_ |  possible cause - wrong filename extension. Must be `.pyd` on windows, `.so` on linux |
 | _ImportError: dynamic module does not define init function_ <BR /> ImportError: dynamic module does not define module export function (PyInit_xxx) |  filename different from module name declared by `BOOST_PYTHON_MODULE`. On Linux often caused by .so/.a files being prefixed with `lib`. Either add the `lib` prefix to `BOOST_PYTHON_MODULE`, or add `set_target_properties(xxx PROPERTIES PREFIX "")` to `CMakeLists.txt`. |
 | SystemError: initialization of &lt;library&gt; raised unreported exception | Need to import any depedent modules before. (e.g. if module uses gtsam library, which is also directly used from python, need to import gtsam before importing module. |
+| | Lacking export of identifier used in interface (BOOST_PYTHON_MODULE block). E.g. ClsModelFake1 exported class inherits from ClsModel, which is not exported.  |
+| |In python3 using boost.python a plethora of initialization-time errors are reported by python as "unreported exception". |
 | Segfault on library import | Incompatibility with dependent libraries. E.g. module uses a library compiled with a different/incompatible `Eigen` library version. |
+
 
 
 
