@@ -13,7 +13,8 @@ Here I will document development in my projects.
 
 | | 
 | --- |
-|[Useful Vim commands][1] |
+| [Formulas][2] | 
+|[Vim commands][1] |
 
 ---
 
@@ -30,4 +31,5 @@ Here I will document development in my projects.
         - deployment/setuptools 
     - pytest
 
-[1]: https://github.com/feliyur/exercises/wiki/vimsheet.md
+[1]: https://github.com/feliyur/exercises/wiki/vimsheet
+[2]: https://github.com/feliyur/exercises/wiki/formula-list
