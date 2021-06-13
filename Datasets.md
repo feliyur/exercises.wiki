@@ -1,30 +1,34 @@
 
 # Datasets
 
-| Name \ Link                        | Description                                                                                                                                            |
-| :--------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [CamVid][1]                        | Motion-based Segmentation and Recognition Dataset                                                                                                      |
-| [Make3D][2]                        | Range image dataset                                                                                                                                    |
-| [NYU Depth][3]                     | Indoor Segmentation and Support Inference from RGBD Images                                                                                             |
-| [CityScapes][12]                   | Semantic Understanding of Urban Street Scenes                                                                                                          |
-| [KITTY][14]                        | Outdoor driving datasets / vision benchmark suite. [3D Object Benchmark][15]                                                                           |
-| [Pascal3D+][16]                    | Massive 3D Object detection and _pose estimation_                                                                                                      |
-| [Dubrovnik6K][18]                  | Location recognition in urban outdoors                                                                                                                 |
-| [DeepLoc][19]                      | large-scale urban outdoor localization dataset                                                                                                         |
-| [CambridgeLandmarks][20]           | Localization, collected for PoseNet, using smartphone. Includes images, camera poses and Sfm reconstructions.                                          |
-| [Cars Dataset][21]                 | Stanford Cars Dataset. 16,185 images of 196 classes of cars                                                                                            |
-| [ModelNet][22]                     | collection of 3D CAD models for objects, some annotated with orientation                                                                               |
-| [SUN Dataset][23]                  | Object detection, scene recognition. Collection of annotated images covering a large variety of environmental scenes, places and the objects within.   |
-| [BigBIRD][24]                      | 3D Database of Object Instances. 125 objects, images, RGB-D point clouds, pose information and segmentation, reconstructed meshes.                     |
-| [TUM RGB-D Dataset][25]            | Kinect data.  Color and depth images of a Microsoft Kinect sensor along the ground-truth trajectory of the sensor. Indoors.                            |
-| [Matterport3D][28]                 | Indoor environments, RGB-D, segmentation                                                                                                               |
-| [Active Vision Dataset][35]        | "simulation of motion for object instance recognition in real-world environments" - RGB-D images, bounding boxes.                                      |
-|                                    |                                                                                                                                                        |
-| Driving Video Datasets             |                                                                                                                                                        |
-| [BDD100K][33]  and [BDD][34]       | Annotated driving videos from Berkeley.                                                                                                                |
-|                                    |                                                                                                                                                        |
-| Small Datasets                     |                                                                                                                                                        |
-| [Alderley Day/Night Dataset][30]   | Day/night street videos for the same route, with frame correspondences.                                                                                |
+|           Name \ Link            | Description                                                                                                                                          |
+|:--------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------- |
+|           [CamVid][1]            | Motion-based Segmentation and Recognition Dataset                                                                                                    |
+|           [Make3D][2]            | Range image dataset                                                                                                                                  |
+|          [NYU Depth][3]          | Indoor Segmentation and Support Inference from RGBD Images                                                                                           |
+|         [CityScapes][12]         | Semantic Understanding of Urban Street Scenes                                                                                                        |
+|           [KITTY][14]            | Outdoor driving datasets / vision benchmark suite. [3D Object Benchmark][15]                                                                         |
+|         [Pascal3D+][16]          | Massive 3D Object detection and _pose estimation_                                                                                                    |
+|        [Dubrovnik6K][18]         | Location recognition in urban outdoors                                                                                                               |
+|          [DeepLoc][19]           | large-scale urban outdoor localization dataset                                                                                                       |
+|     [CambridgeLandmarks][20]     | Localization, collected for PoseNet, using smartphone. Includes images, camera poses and Sfm reconstructions.                                        |
+|        [Cars Dataset][21]        | Stanford Cars Dataset. 16,185 images of 196 classes of cars                                                                                          |
+|          [ModelNet][22]          | collection of 3D CAD models for objects, some annotated with orientation                                                                             |
+|        [SUN Dataset][23]         | Object detection, scene recognition. Collection of annotated images covering a large variety of environmental scenes, places and the objects within. |
+|          [BigBIRD][24]           | 3D Database of Object Instances. 125 objects, images, RGB-D point clouds, pose information and segmentation, reconstructed meshes.                   |
+|     [TUM RGB-D Dataset][25]      | Kinect data.  Color and depth images of a Microsoft Kinect sensor along the ground-truth trajectory of the sensor. Indoors.                          |
+|        [Matterport3D][28]        | Indoor environments, RGB-D, segmentation                                                                                                             |
+|   [Active Vision Dataset][35]    | "simulation of motion for object instance recognition in real-world environments" - RGB-D images, bounding boxes.                                    |
+|         [Objectron][37]          | Object-centric video clips with 3d detections and ground truth poses.                                                                                |
+|          [ScanNet][39]           | RGB-D (indoor) video dataset annotated with 3D camera poses, surface reconstructions, and instance-level semantic segmentations.                     |
+|          [SceneNet][40]          | Photorealistic synthethic indoor trajectories with ShapeNet objects.                                                                                 |
+|          [ShapeNet][41]          | Richly-annotated, large-scale dataset of 3D shapes.                                                                                                  |
+|                                  |                                                                                                                                                      |
+|      Driving Video Datasets      |                                                                                                                                                      |
+|   [BDD100K][33]  and [BDD][34]   | Annotated driving videos from Berkeley.                                                                                                              |
+|                                  |                                                                                                                                                      |
+|          Small Datasets          |                                                                                                                                                      |
+| [Alderley Day/Night Dataset][30] | Day/night street videos for the same route, with frame correspondences.                                                                              |
 
 
 
@@ -32,24 +36,25 @@
 
 # Simulators
 
-| Name \ Link          | Description                                                                                                                                             | Popularity | Accessed Date   |
-| :------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | :-------------: |
-| [AI2-THOR][4]        | Photorealistic Interactive Environments for AI Agents, indoors, photorealistic, interactive, physics.                                                   | 1          | 2018            |
-| [VizDoom][5]         | Doom-based AI Research Platform for Reinforcement Learning from Raw Visual Information                                                                  | 1          | 2018            |
-| [OpenAI Gym][6]      | A toolkit (and environments) for developing and comparing reinforcement learning algorithms                                                             | 1          | 2018            |
-| [House3D][7]         | "Based on" Princeton's [SUNCG][8]. Has depth annotation and semantic labels.                                                                            | 1          | 2018            |
-| [G2D][9]             | Allows collecting images and depth along a specified track in GTA V environment. Requires buying GTA for ~40$  (e.g. from [STEAM][10]). Windows only. Similar project [DeepGTAV][32]  | 1          | 2018            |
-| [DeepMind Lab][11]   | 3D environments, prefer speed over realism                                                                                                              | 1          | 2018            |
-| [AirSim][13]         | Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI & Research, outdoor                                     | 2          | 2018            |
-| [ESIM][17]           | _Event camera simulator_. Based on ROS. Very limited in input format as is, input either from UnrealCV or rendering of scene file (.obj).               | 1          | 2018            |
-| [Carla][29]          | Autonomous driving simulator. Reasonably realistic                                                                                                      | 1          | Feb 2019        |
-| [EuroPilot][31]      | Python interface for autonomous driving simulator, based on Euro Truck 2 (technically, captures screent output, so can be used with any game)           | 1          | Feb 2019        |
+|    Name \ Link     | Description                                                                                                                                                                          | Popularity | Accessed Date |
+|:------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |:-------------:|
+|   [AI2-THOR][4]    | Photorealistic Interactive Environments for AI Agents, indoors, photorealistic, interactive, physics. [Documentation][38].                                                                               | 1          |   Nov 2020    |
+|    [VizDoom][5]    | Doom-based AI Research Platform for Reinforcement Learning from Raw Visual Information                                                                                               | 1          |     2018      |
+|  [OpenAI Gym][6]   | A toolkit (and environments) for developing and comparing reinforcement learning algorithms                                                                                          | 1          |     2018      |
+|    [House3D][7]    | "Based on" Princeton's [SUNCG][8]. Has depth annotation and semantic labels.                                                                                                         | 1          |     2018      |
+|      [G2D][9]      | Allows collecting images and depth along a specified track in GTA V environment. Requires buying GTA for ~40$  (e.g. from [STEAM][10]). Windows only. Similar project [DeepGTAV][32] | 1          |     2018      |
+| [DeepMind Lab][11] | 3D environments, prefer speed over realism                                                                                                                                           | 1          |     2018      |
+|    [AirSim][13]    | Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI & Research, outdoor                                                                  | 2          |     2018      |
+|     [ESIM][17]     | _Event camera simulator_. Based on ROS. Very limited in input format as is, input either from UnrealCV or rendering of scene file (.obj).                                            | 1          |     2018      |
+|    [Carla][29]     | Autonomous driving simulator. Reasonably realistic                                                                                                                                   | 1          |   Feb 2019    |
+|  [EuroPilot][31]   | Python interface for autonomous driving simulator, based on Euro Truck 2 (technically, captures screent output, so can be used with any game)                                        | 1          |   Feb 2019    |
 
 # Software
 |   Name \ Link    | Description                                                                                      | Updated  |
-|:----------------:|:-------------------------------------------------------------------------------------------------|:---------|
+|:----------------:|:------------------------------------------------------------------------------------------------ |:-------- |
 | [OmniMapper][26] | SLAM framework build on top of ROS + gtsam                                                       | Feb 2019 |
 |   [COLMAP][27]   | Structure-from-Motion (SfM) and Multi-View Stereo (MVS) pipeline (Schönberger, Pollefeys, Frahm) | Feb 2019 |
+|   [Open3D][36]   | Library for visualization and manipulation of 3D data.                                           | Nov 2020 |
 
 
 
@@ -88,3 +93,9 @@
 [33]: https://bair.berkeley.edu/blog/2018/05/30/bdd/
 [34]: https://bdd-data.berkeley.edu/
 [35]: http://cs.unc.edu/~ammirato/active_vision_dataset_website/index.html
+[36]: https://github.com/intel-isl/Open3D
+[37]: https://github.com/google-research-datasets/Objectron/
+[38]: https://ai2thor.allenai.org/robothor/documentation/
+[39]: http://www.scan-net.org/
+[40]: https://robotvault.bitbucket.io/scenenet-rgbd.html
+[41]: https://www.shapenet.org/
