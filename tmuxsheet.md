@@ -1,0 +1,65 @@
+**tmux plugin manager**:
+
+https://github.com/tmux-plugins/tpm
+
+``` bash
+git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
+
+```
+
+Put this at the bottom of ~/.tmux.conf ($XDG_CONFIG_HOME/tmux/tmux.conf works too):
+
+``` bash
+# List of plugins
+set -g @plugin 'tmux-plugins/tpm'
+set -g @plugin 'tmux-plugins/tmux-sensible'
+
+# Other examples:
+# set -g @plugin 'github_username/plugin_name'
+# set -g @plugin 'github_username/plugin_name#branch'
+# set -g @plugin 'git@github.com:user/plugin'
+# set -g @plugin 'git@bitbucket.com:user/plugin'
+
+# Initialize TMUX plugin manager (keep this line at the very bottom of tmux.conf)
+run '~/.tmux/plugins/tpm/tpm'
+
+```
+
+Reload TMUX environment so TPM is sourced:
+
+``` bash
+# type this in terminal if tmux is already running
+$ tmux source ~/.tmux.conf
+```
+
+
+
+**tmux-resurrect:**
+
+depends on [tmux plugin manager][1]
+
+https://github.com/tmux-plugins/tmux-resurrect
+
+Add plugin to the list of TPM plugins in `.tmux.conf`:
+
+``` bash
+set -g @plugin 'tmux-plugins/tmux-resurrect'
+```
+
+Hit `prefix + I` to fetch the plugin and source it. You should now be able to use the plugin.
+
+
+
+## Commands
+
+Prefix is usually `ctrl+B` (or sometimes `ctrl+A`).
+
+Commands starting with prefix can sometimes be run from the terminal replacing
+`prefix` with `tmux`.
+
+| Command                       | Effect               |
+| ----------------------------- | -------------------- |
+| prefix + kill-session [-t id] | Take a wild guess ;) |
+
+
+[1]: https://github.com/tmux-plugins/tpm

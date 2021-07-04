@@ -4,6 +4,9 @@
 | :x                                                                                                                                                                          | Save and exit.                                                                                                                                    |
 | :[range] s/replace/with/gc &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Search and replace with confirmation. Range can be a pair of start,end line or % for entire file. Drop c for no confirmation. Also [see here][2]. |
 | :set tabstop=4 <br/>:set shiftwidth=4 <br/>:set expandtab                                                                                                                   | Set tab to 4 spaces. Following [this post][1].                                                                                                    |
+| h,j,k,l                                                                                                                                                                     | Movement, left, down, up, right respectively                                                                                                      |
+| :!<bash command>                                                                                                                                                            |                                                                                                                                                   |
+
 
 
 
