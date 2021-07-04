@@ -9,6 +9,13 @@ Here I will document development in my projects.
 
 - Mounting Google Drive on Ubuntu https://www.maketecheasier.com/mount-google-drive-ubuntu/
 
+### Formulæ and Cheat Sheets: 
+
+| | 
+| --- |
+| [Formulas][2] | 
+|[Vim commands][1] |
+
 ---
 
 ### Writing list: 
@@ -23,3 +30,6 @@ Here I will document development in my projects.
           - and [this](https://python-guide-cn.readthedocs.io/en/latest/dev/virtualenvs.html)
         - deployment/setuptools 
     - pytest
+
+[1]: https://github.com/feliyur/exercises/wiki/vimsheet
+[2]: https://github.com/feliyur/exercises/wiki/formula-list
