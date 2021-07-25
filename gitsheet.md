@@ -1,10 +1,19 @@
-git rev-parse --show-toplevel
+|                                 |                           |
+| ------------------------------- | ------------------------- |
+| git rev-parse --show-toplevel   | Show repository root dir. |
+| git rev-parse --abbrev-ref HEAD | Show current branch.      |
+| git checkout <branch>           | verbatim                  |
+| git branch <new name>           | create branch             |
+| git checkout -b <new name>      | Create and checkout       |
+
+
+
 
 
 
 ### Defining useful shortcuts:
 
-From https://stackoverflow.com/questions/14753603/shortcuts-for-git-commands. 
+From https://stackoverflow.com/questions/14753603/shortcuts-for-git-commands.
 
 
 Add to `.gitconfig`:
