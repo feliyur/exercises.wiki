@@ -6,6 +6,9 @@
 | :set tabstop=4 <br/>:set shiftwidth=4 <br/>:set expandtab                                                                                                                   | Set tab to 4 spaces. Following [this post][1].                                                                                                    |
 | h,j,k,l                                                                                                                                                                     | Movement, left, down, up, right respectively                                                                                                      |
 | :!<bash command>                                                                                                                                                            |                                                                                                                                                   |
+| Shift+u / u (in visual mode)                                                                                                                                                | to upper / lower                                                                                                                                  |
+| :set number, :set nonumber, :set number!, :set nu!                                                                                                                          | Show / hide / toggle line numbers.                                                                                                                |
+
 
 
 
