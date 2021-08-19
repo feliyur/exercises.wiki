@@ -1,3 +1,5 @@
 ## Ubuntu (Debian?) specific
 
-sudo usermod -a -G groupName userName
+|  ||
+| --- | --- |
+| Add user to group | sudo usermod -a -G groupName userName |
