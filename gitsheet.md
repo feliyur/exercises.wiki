@@ -1,10 +1,12 @@
-|                                 |                           |
-| ------------------------------- | ------------------------- |
-| git rev-parse --show-toplevel   | Show repository root dir. |
-| git rev-parse --abbrev-ref HEAD | Show current branch.      |
-| git checkout <branch>           | verbatim                  |
-| git branch <new name>           | create branch             |
-| git checkout -b <new name>      | Create and checkout       |
+|                                   |                                                            |
+| --------------------------------- | ---------------------------------------------------------- |
+| git rev-parse --show-toplevel     | Show repository root dir.                                  |
+| git rev-parse --abbrev-ref HEAD   | Show current branch.                                       |
+| git checkout <branch>             | verbatim                                                   |
+| git branch <new name>             | create branch                                              |
+| git checkout -b <new name>        | Create and checkout                                        |
+| git diff --cached <file1> <file2> | --cached flag allows diff of a staged file.                |
+| git push [-u origin branch]       | -u flag creates remote branch. Use after e.g. checkout -b. |
 
 
 
@@ -46,3 +48,10 @@ alias gp='git push'
 # push a newly created local branch to origin
 alias gpsup='git push --set-upstream origin $(git_current_branch)'
 ```
+
+
+### Problems and solutions
+
+| Symptom                                                                    | Solution                              |
+| -------------------------------------------------------------------------- | ------------------------------------- |
+| `git push -u origin branches` outputs "src refspec ... does not match any" | Use `git push -u origin HEAD:branch`. |
