@@ -1,8 +1,10 @@
 ## Ubuntu (Debian?) specific
 
+
 |  ||
 | --- | --- |
 | Add user to group | sudo usermod -a -G groupName userName |
+| Location of config/permissions on Ubuntu | /etc/sudoers, /etc/groups |
 
 
 ### archive files
