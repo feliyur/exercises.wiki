@@ -3,3 +3,12 @@
 |  ||
 | --- | --- |
 | Add user to group | sudo usermod -a -G groupName userName |
+
+
+### archive files
+| | | 
+| --- | --- |
+| unzip file.zip -d destination_folder | |
+| unzip -t test.zip | test if an archive is valid |
+| unzip -l file.zip | list contents | 
+| unzip file.zip -x a_particular_file | exclude file |
