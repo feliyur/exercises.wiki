@@ -3,10 +3,26 @@
 
 |  ||
 | --- | --- |
-| Add user to group | sudo usermod -a -G groupName userName |
-| Location of config/permissions on Ubuntu | /etc/sudoers, /etc/groups |
+| Add user to group | `sudo usermod -a -G groupName userName` |
+| Location of config/permissions on Ubuntu | `/etc/sudoers`, `/etc/groups` |
 | Generate ssh key | `ssh-keygen -t ed25519 -C "your_email@example.com"` <br/> Or `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"` |
+| Show storage devices and UUID | `lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,UUID` |
+| Execute monitoring command every n seconds | `watch -n <sec> <command> <command args>` |
+| Compute directory size, show filesystem info. | `du`, `df` |
 
+Backup raspberry pi:
+```
+ssh pi "sudo dd if=/dev/mmcblk0 bs=1M | gzip -" | dd of=~/Desktop/pibackup.gz
+```
+
+Safe fstab line: 
+`UUID=<device UUID> <mountpoint> none auto,nofail,noatime,nolock,intr,bind 0 0`
+Mountpoint must exist. Can check UUID with lsmlk
+
+Useful Programs: 
+| | |
+| --- | --- |
+| fail2ban | Service to block repeated accesses to computer/server. |
 
 ### archive files
 | | | 
