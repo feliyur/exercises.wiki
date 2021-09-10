@@ -31,3 +31,4 @@ Useful Programs:
 | unzip -t test.zip | test if an archive is valid |
 | unzip -l file.zip | list contents | 
 | unzip file.zip -x a_particular_file | exclude file |
+| tar -xvf | Extracts (verbose) |
