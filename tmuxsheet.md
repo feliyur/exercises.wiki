@@ -61,6 +61,7 @@ Commands starting with prefix can sometimes be run from the terminal replacing
 | ----------------------------- | ---------------------------------------------- |
 | prefix + kill-session [-t id] | Take a wild guess ;)                           |
 | prefix + D (capital)          | Shows a list to choose which client to detach. |
+| prefix + &                    | Kill window.                                   |
 
 
 [1]: https://github.com/tmux-plugins/tpm
