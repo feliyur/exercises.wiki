@@ -51,6 +51,5 @@ prefix = right alt
 | ç, Ç | prefix+, (hold prefix) c / shift+c |
 | ï | " + i | 
 | ĉ | ^+c |
-| | | 
 
 Also see [here](https://cheatography.com/davechild/cheat-sheets/ubuntu-compose-key-combinations/)
