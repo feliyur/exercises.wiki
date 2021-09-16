@@ -38,8 +38,19 @@ Useful Programs:
 | --- | --- |
 | pdftk myfile.pdf cat 1-3 5 7-end output outfile.pdf | Output portions of pdf |
 
-### Troubleshooting
+### Special keys with AltGr Int'l keyboard
+Problem: AltGr special keys not function Ubuntu 18.04. Solution: Keyboard shortcuts ==> Restore keyboard shortcuts (Super+Escape default).
 
-| Problem | Solution | 
+prefix = right alt
+
+| Key | Shortcut | 
 | --- | --- |
-| AltGr special keys not function Ubuntu 18.04 | Keyboard shortcuts ==> Restore keyboard shortcuts (Super+Escape default).  |
+| é |  prefix+', e  |
+| è |  prefix+`, e  |
+| á, à  | idem. | 
+| ç, Ç | prefix+, (hold prefix) c / shift+c |
+| ï | " + i | 
+| ĉ | ^+c |
+| | | 
+
+Also see [here](https://cheatography.com/davechild/cheat-sheets/ubuntu-compose-key-combinations/)
