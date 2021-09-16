@@ -23,7 +23,7 @@ Useful Programs:
 | | |
 | --- | --- |
 | fail2ban | Service to block repeated accesses to computer/server. |
-
+| imagemagick | Set of cli tools for manipulation of images. | 
 ### archive files
 | | | 
 | --- | --- |
@@ -32,3 +32,8 @@ Useful Programs:
 | unzip -l file.zip | list contents | 
 | unzip file.zip -x a_particular_file | exclude file |
 | tar -xvf | Extracts (verbose) |
+
+### pdf files
+| | | 
+| --- | --- |
+| pdftk infile.pdf cat 1-3 5 7-end output outfile.pdf | Output portions of pdf |
