@@ -36,4 +36,4 @@ Useful Programs:
 ### pdf files
 | | | 
 | --- | --- |
-| pdftk infile.pdf cat 1-3 5 7-end output outfile.pdf | Output portions of pdf |
+| pdftk myfile.pdf cat 1-3 5 7-end output outfile.pdf | Output portions of pdf |
