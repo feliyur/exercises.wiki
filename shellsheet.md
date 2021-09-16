@@ -37,3 +37,9 @@ Useful Programs:
 | | | 
 | --- | --- |
 | pdftk myfile.pdf cat 1-3 5 7-end output outfile.pdf | Output portions of pdf |
+
+### Troubleshooting
+
+| Problem | Solution | 
+| --- | --- |
+| AltGr special keys not function Ubuntu 18.04 | Keyboard shortcuts ==> Restore keyboard shortcuts (Super+Escape default).  |
