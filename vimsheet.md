@@ -20,6 +20,7 @@
 | ctrl+w + ijkl | move among panes  |
 | ]c, [c  | move to next, previous diff |
 | :wa, :xa, :qa | write / save and exit / quit all |
+| :diffupdate | recompute diff | 
 
 
 
