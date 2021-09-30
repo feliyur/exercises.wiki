@@ -10,6 +10,17 @@
 | :set number, :set nonumber, :set number!, :set nu!                                                                                                                          | Show / hide / toggle line numbers.                                                                                                                |
 
 
+## vimdiff 
+
+| | | 
+| --- | --- | 
+| :ls | show pane numbers |
+| do, dp | diff obtain, diff put |
+| 2do, 2dp  | obtain/put to buffer 2 |
+| ctrl+w + ijkl | move among panes  |
+| ]c, [c  | move to next, previous diff |
+| :wa, :xa, :qa | write / save and exit / quit all |
+
 
 
 
