@@ -9,7 +9,7 @@
 | Show storage devices and UUID | `lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,UUID` |
 | Execute monitoring command every n seconds | `watch -n <sec> <command> <command args>` |
 | Compute directory size, show filesystem info. | `du`, `df` |
-| Get / change hostname | `hostname` to get, `sudo hostname name` to set |
+| Get / change hostname | `hostname` to get, `sudo hostnamectl set-hostname` to set (or `sudo` edit `/etc/hostname`) |
 | Get ip address | `ifconfig -a` old style. New: `ip address`. | 
 
 Backup raspberry pi:
