@@ -21,6 +21,13 @@ Safe fstab line:
 `UUID=<device UUID> <mountpoint> none auto,nofail,noatime,nolock,intr,bind 0 0`
 Mountpoint must exist. Can check UUID with lsmlk
 
+Convert PDF into (true) black-and-white (good for sending as fax): 
+```
+gs -sDEVICE=bmpgray -dNOPAUSE -dBATCH -r300x300 -sOutputFile=./Payement-confirmation.pdf ./Payement-confirmation.pdf
+
+gs -o ./Payement-confirmation-bw.pdf -sDEVICE=pdfwrite -c "/osetrgbcolor {/setrgbcolor} bind def /setrgbcolor {pop [0 0 0] osetrgbcolor} def" -f ./Payement-confirmation-b\&w.pdf
+```
+
 Useful Programs: 
 | | |
 | --- | --- |
