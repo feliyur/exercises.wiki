@@ -1,0 +1,1 @@
+Run teams `teams --proxy-server=rb-proxy-de.bosch.com:8080`
