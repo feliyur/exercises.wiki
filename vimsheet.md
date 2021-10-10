@@ -8,6 +8,7 @@
 | :!<bash command>                                                                                                                                                            |                                                                                                                                                   |
 | Shift+u / u (in visual mode)                                                                                                                                                | to upper / lower                                                                                                                                  |
 | :set number, :set nonumber, :set number!, :set nu!                                                                                                                          | Show / hide / toggle line numbers.                                                                                                                |
+| :set ro | switch to readonly mode (deletes .swp file). |
 
 
 ## vimdiff 
