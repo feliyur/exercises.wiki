@@ -11,6 +11,7 @@
 | Compute directory size, show filesystem info. | `du`, `df` |
 | Get / change hostname | `hostname` to get, `sudo hostnamectl set-hostname` to set (or `sudo` edit `/etc/hostname`) |
 | Get ip address | `ifconfig -a` old style. New: `ip address`. | 
+| Who is logged on | `who -H`, `who -u`, `w`, `users`, `ps au` the latter shows processes for each user. | 
 
 Backup raspberry pi:
 ```
