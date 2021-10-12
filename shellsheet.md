@@ -35,6 +35,11 @@ rsync --partial --progress myfile username@server:/path/to/destination
 ```
 Transfer file. `--partial` flag allows to resume an interrupted transfer. 
 
+```
+scp
+```
+TODO: Description
+
 Useful Programs: 
 | | |
 | --- | --- |
