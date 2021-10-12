@@ -29,7 +29,7 @@ gs -sDEVICE=bmpgray -dNOPAUSE -dBATCH -r300x300 -sOutputFile=./Payement-confirma
 gs -o ./Payement-confirmation-bw.pdf -sDEVICE=pdfwrite -c "/osetrgbcolor {/setrgbcolor} bind def /setrgbcolor {pop [0 0 0] osetrgbcolor} def" -f ./Payement-confirmation-b\&w.pdf
 ```
 
-# Remote file transfer
+### Remote file transfer
 ```
 rsync --partial --progress myfile username@server:/path/to/destination
 ```
