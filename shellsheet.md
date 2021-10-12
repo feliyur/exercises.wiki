@@ -29,11 +29,18 @@ gs -sDEVICE=bmpgray -dNOPAUSE -dBATCH -r300x300 -sOutputFile=./Payement-confirma
 gs -o ./Payement-confirmation-bw.pdf -sDEVICE=pdfwrite -c "/osetrgbcolor {/setrgbcolor} bind def /setrgbcolor {pop [0 0 0] osetrgbcolor} def" -f ./Payement-confirmation-b\&w.pdf
 ```
 
+# Remote file transfer
+```
+rsync --partial --progress myfile username@server:/path/to/destination
+```
+Transfer file. `--partial` flag allows to resume an interrupted transfer. 
+
 Useful Programs: 
 | | |
 | --- | --- |
 | fail2ban | Service to block repeated accesses to computer/server. |
 | imagemagick | Set of cli tools for manipulation of images. | 
+
 ### archive files
 | | | 
 | --- | --- |
