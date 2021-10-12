@@ -29,7 +29,7 @@ gs -sDEVICE=bmpgray -dNOPAUSE -dBATCH -r300x300 -sOutputFile=./Payement-confirma
 gs -o ./Payement-confirmation-bw.pdf -sDEVICE=pdfwrite -c "/osetrgbcolor {/setrgbcolor} bind def /setrgbcolor {pop [0 0 0] osetrgbcolor} def" -f ./Payement-confirmation-b\&w.pdf
 ```
 
-### Remote file transfer
+### remote file transfer
 ```
 rsync --partial --progress myfile username@server:/path/to/destination
 ```
@@ -54,6 +54,7 @@ Useful Programs:
 | unzip -l file.zip | list contents | 
 | unzip file.zip -x a_particular_file | exclude file |
 | tar -xvf | Extracts (verbose) |
+| 7z x file | Extracts. Need to `sudo apt-get install p7zip-full` to get 7z. |
 
 ### pdf files
 | | | 
