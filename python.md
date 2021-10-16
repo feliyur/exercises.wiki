@@ -1,12 +1,20 @@
 ## Tensorboard 
 
-Default port: 6006. Port mapping to remote connect: `ssh <tensorboard server ip> -L<local-port>:localhost:6006` (and use the `--bind_all` argument). 
+Command to launch: 
 
 ```
 export TMPDIR=/tmp/$USER; mkdir -p $TMPDIR; tensorboard serve --logdir="logs/root/dir (searches recursively)" --bind_all
 ```
 
+Default port: 6006. To remote connect use the `--bind_all` argument, and either open https://<tensorboard server ip>:<port> or use port mapping: `ssh <tensorboard server ip> -L<local-port>:localhost:6006` (and use the `--bind_all` argument). 
+
+
 ## Jupyter lab 
+
+Default port: 8888. To remote connect, must use port mapping through ssh: 
+```
+ssh <jupyterlab server ip> -L<local-port>:localhost:8888
+```
 
 ### Extensions 
 
