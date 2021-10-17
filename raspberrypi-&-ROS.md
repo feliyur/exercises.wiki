@@ -1,0 +1,15 @@
+## Using Raspi camera
+
+Enable camera via Preferences ==> Raspberry Pi Configuration ==> Interfaces ==> Camera
+
+Take a single shot: 
+```
+raspistill -o test.jpg
+```
+
+Stream video
+```
+raspivid -o - -t 0 -w 800 -h 600 -fps 12  | cvlc -vvv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8091/}' :demux=h264
+```
+
+Taken from [this tutorial](https://www.tomshardware.com/how-to/stream-live-video-raspberry-pi).
