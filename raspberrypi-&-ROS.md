@@ -14,4 +14,4 @@ raspivid -o - -t 0 -w 800 -h 600 -fps 12  | cvlc -vvv stream:///dev/stdin --sout
 
 Source: [this tutorial](https://www.tomshardware.com/how-to/stream-live-video-raspberry-pi).
 
-To reduce disconnects, can try to add `--rtsp-timeout 10` argument to `cvlc`.
+To reduce disconnects, can try to add `--rtsp-timeout 10 --h264-fps=12` arguments to `cvlc`. Make sure that `fps` argument to raspivid matches that of `cvlc`, i.e. number of frames produced matches the number consumed.
