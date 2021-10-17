@@ -12,4 +12,6 @@ Stream video
 raspivid -o - -t 0 -w 800 -h 600 -fps 12  | cvlc -vvv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8091/}' :demux=h264
 ```
 
-Taken from [this tutorial](https://www.tomshardware.com/how-to/stream-live-video-raspberry-pi).
+Source: [this tutorial](https://www.tomshardware.com/how-to/stream-live-video-raspberry-pi).
+
+To reduce disconnects, can try to add `--rtsp-timeout 10` argument to `cvlc`.
