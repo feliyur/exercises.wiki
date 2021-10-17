@@ -57,11 +57,12 @@ Prefix is usually `ctrl+B` (or sometimes `ctrl+A`).
 Commands starting with prefix can sometimes be run from the terminal replacing
 `prefix` with `tmux`.
 
-| Command                       | Effect                                         |
-| ----------------------------- | ---------------------------------------------- |
-| prefix + kill-session [-t id] | Take a wild guess ;)                           |
-| prefix + D (capital)          | Shows a list to choose which client to detach. |
-| prefix + &                    | Kill window.                                   |
+| Command                       | Effect                                          |
+| ----------------------------- | ----------------------------------------------- |
+| prefix + kill-session [-t id] | Take a wild guess ;)                            |
+| prefix + D (capital)          | Shows a list to choose which client to detach.  |
+| prefix + &                    | Kill window.                                    |
+| prefix + space                | Swap layout of panes (horizontal <==> vertical) |
 
 
 [1]: https://github.com/tmux-plugins/tpm
