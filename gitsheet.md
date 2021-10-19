@@ -21,7 +21,7 @@ Add to `~/.gitconfig`:
   ui = true
   pager = true
 ```
-Following [https://unix.stackexchange.com/questions/44266/how-to-colorize-output-of-git]()
+Following https://unix.stackexchange.com/questions/44266/how-to-colorize-output-of-git
 
 
 
