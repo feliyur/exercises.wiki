@@ -64,6 +64,8 @@ Commands starting with prefix can sometimes be run from the terminal replacing
 | prefix + &                    | Kill window.                                    |
 | prefix + space                | Swap layout of panes (horizontal <==> vertical) |
 | prefix + [                    | Switch to scroll mode (exit using q)            |
+| prefix + ,                    | Rename pane             |
+| prefix + n / p / [number]                   | Switch to next/previous/[number] pane.            |
 
 
 [1]: https://github.com/tmux-plugins/tpm
