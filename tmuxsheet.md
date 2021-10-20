@@ -63,6 +63,7 @@ Commands starting with prefix can sometimes be run from the terminal replacing
 | prefix + D (capital)          | Shows a list to choose which client to detach.  |
 | prefix + &                    | Kill window.                                    |
 | prefix + space                | Swap layout of panes (horizontal <==> vertical) |
+| prefix + [                    | Switch to scroll mode (exit using q)            |
 
 
 [1]: https://github.com/tmux-plugins/tpm
