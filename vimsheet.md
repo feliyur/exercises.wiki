@@ -9,6 +9,7 @@
 | Shift+u / u (in visual mode)                                                                                                                                                | to upper / lower                                                                                                                                  |
 | :set number, :set nonumber, :set number!, :set nu!                                                                                                                          | Show / hide / toggle line numbers.                                                                                                                |
 | :set ro | switch to readonly mode (deletes .swp file). |
+| :e! :edit! | Discard changes and reload current file. |
 
 
 ## vimdiff 
