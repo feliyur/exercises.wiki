@@ -1,4 +1,4 @@
-
+# Docker
 
 |                        |                 |
 | ---------------------- | --------------- |
@@ -26,3 +26,9 @@ Either do a `newgrp docker` or log out/in to activate the changes to groups.
 docker run hello-world
 ```
 to check if can run docker without sudo.
+
+
+# Cleaml
+
+Setting up a server (using docker): https://clear.ml/docs/latest/docs/deploying_clearml/clearml_server_linux_mac + bringing it up
+
