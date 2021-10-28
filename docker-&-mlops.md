@@ -30,5 +30,14 @@ to check if can run docker without sudo.
 
 # Cleaml
 
-Setting up a server (using docker): https://clear.ml/docs/latest/docs/deploying_clearml/clearml_server_linux_mac + bringing it up
+Setting up a server (using docker): https://clear.ml/docs/latest/docs/deploying_clearml/clearml_server_linux_mac + bringing it up. 
+
+Server starts on http://localhost:8080. Go to the profile page (right top button or http://localhost:8080/profile) ==> add credentials ==> copy as input into `clearml-init` (below).
+
+Locally: 
+```
+pip install clearml
+clearml-init
+```
+
 
