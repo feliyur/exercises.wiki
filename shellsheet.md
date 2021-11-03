@@ -6,7 +6,7 @@
 | Add user to group | `sudo usermod -a -G groupName userName` |
 | Location of config/permissions on Ubuntu | `/etc/sudoers`, `/etc/groups` |
 | Generate ssh key | `ssh-keygen -t ed25519 -C "your_email@example.com"` <br/> Or `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"` |
-| Add local ssh key to remote authorized_keys | `ssh-copy-id <username@remote>`. On Windows: type <key .pub file> | ssh <user@remote> "cat >> .ssh/authorized_keys" |
+| Add local ssh key to remote authorized_keys | `ssh-copy-id <username@remote>`. On Windows: `type <key .pub file> \| ssh <user@remote> "cat >> .ssh/authorized_keys"` |
 | Show storage devices and UUID | `lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,UUID` |
 | Execute monitoring command every n seconds | `watch -n <sec> <command> <command args>` |
 | Compute directory size, show filesystem info. | `du`, `df` |
