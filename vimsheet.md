@@ -24,8 +24,10 @@
 | :wa, :xa, :qa | write / save and exit / quit all |
 | :diffupdate | recompute diff | 
 
+Color schemes: [link][3]
 
 
 
 [1]: https://stackoverflow.com/questions/2054627/how-do-i-change-tab-size-in-vim
 [2]: https://www.linux.com/training-tutorials/vim-tips-basics-search-and-replace/
+[3]: https://stackoverflow.com/questions/2019281/load-different-colorscheme-when-using-vimdiff
