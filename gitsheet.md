@@ -8,6 +8,10 @@
 | git diff --cached <file1> <file2> | --cached flag allows diff of a staged file.                |
 | git push [-u origin branch]       | -u flag creates remote branch. Use after e.g. checkout -b. |
 
+### Configs
+|                                   |                                                            |
+| --------------------------------- | ---------------------------------------------------------- |
+| Set vim as text editor.           | `git config --global core.editor "vim"`                    |
 
 
 ### Coloring git output: 
