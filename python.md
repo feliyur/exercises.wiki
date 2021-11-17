@@ -11,6 +11,20 @@ Default port: 6006. To remote connect use the `--bind_all` argument, and either 
 
 ## Jupyter lab 
 
+```
+pip install jupyterlab 
+```
+
+#### Adding virtual environment kernel
+
+```
+pip install ipykernel
+python -m ipykernel install --user
+```
+
+
+#### Remote connection
+
 Default port: 8888. To remote connect, must use port mapping through ssh: 
 ```
 ssh <jupyterlab server ip> -L<local-port>:localhost:8888
