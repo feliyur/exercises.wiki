@@ -25,7 +25,7 @@
 | :diffupdate | recompute diff | 
 
 ### Color schemes: 
-Add to `${HOME}/.vimrc` (\" is a comment):
+Default vimdiff colorscheme often shows lousily (e.g. diff text invisible). To change that, can add to `${HOME}/.vimrc` (\" is a comment):
 
 ``` vim
 if &diff
@@ -35,8 +35,9 @@ if &diff
 endif
 ```
 
+(or just run `:colorscheme xxx` inside vimdiff). 
 
-[More on stackoverflow][3].
+[(Much) more details on stackoverflow][3].
 
 
 
