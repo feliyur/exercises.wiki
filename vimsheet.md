@@ -24,7 +24,19 @@
 | :wa, :xa, :qa | write / save and exit / quit all |
 | :diffupdate | recompute diff | 
 
-Color schemes: [link][3]
+### Color schemes: 
+Add to `${HOME}/.vimrc` (\" is a comment):
+
+``` vim
+if &diff
+"   colorscheme github
+"   colorscheme molokai
+    colorscheme evening
+endif
+```
+
+
+[More on stackoverflow][3].
 
 
 
