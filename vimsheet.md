@@ -24,7 +24,7 @@
 | :wa, :xa, :qa | write / save and exit / quit all |
 | :diffupdate | recompute diff | 
 
-### Color schemes: 
+#### Color schemes
 Default vimdiff colorscheme often shows lousily (e.g. diff text invisible). To change that, can add to `${HOME}/.vimrc` (\" is a comment):
 
 ``` vim
