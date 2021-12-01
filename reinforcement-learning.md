@@ -72,7 +72,6 @@ $$
 
 
 ```
-
 sudo apt install libosmesa6-dev libgl1-mesa-glx libglfw3
 sudo apt install patchelf
 ```
