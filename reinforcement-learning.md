@@ -64,3 +64,22 @@ Objective:
 $$
 J(a_{k:k+L}) = \mathbb{E}_{z_{k+1:k+L}}\left[ \sum_{l=1}^L c_l(b[k+l]) \right]
 $$
+
+
+# Simulators
+
+### Mujoco on Ubuntu 18.04
+
+
+```
+
+sudo apt install libosmesa6-dev libgl1-mesa-glx libglfw3
+sudo apt install patchelf
+```
+
+```
+ls -al /usr/lib/x86_64-linux-gnu/libG*
+```
+```
+sudo ln -s /usr/lib/x86_64-linux-gnu/libGL.so.1 /usr/lib/x86_64-linux-gnu/libGL.so
+```
