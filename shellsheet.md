@@ -5,8 +5,6 @@
 | --- | --- |
 | Add user to group | `sudo usermod -a -G groupName userName` |
 | Location of config/permissions on Ubuntu | `/etc/sudoers`, `/etc/groups` |
-| Generate ssh key | `ssh-keygen -t ed25519 -C "your_email@example.com"` <br/> Or `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"` |
-| Add local ssh key to remote authorized_keys | `ssh-copy-id <username@remote>`. On Windows: `type <key .pub file> \| ssh <user@remote> "cat >> .ssh/authorized_keys"` |
 | Show storage devices and UUID | `lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,UUID` |
 | Execute monitoring command every n seconds | `watch -n <sec> <command> <command args>` |
 | Compute directory size, show filesystem info. | `du`, `df` |
@@ -28,6 +26,29 @@ Convert PDF into (true) black-and-white (good for sending as fax):
 gs -sDEVICE=bmpgray -dNOPAUSE -dBATCH -r300x300 -sOutputFile=./Payement-confirmation.pdf ./Payement-confirmation.pdf
 
 gs -o ./Payement-confirmation-bw.pdf -sDEVICE=pdfwrite -c "/osetrgbcolor {/setrgbcolor} bind def /setrgbcolor {pop [0 0 0] osetrgbcolor} def" -f ./Payement-confirmation-b\&w.pdf
+```
+
+### SSH Config
+
+| | |
+| --- | --- |
+| Generate ssh key | `ssh-keygen -t ed25519 -C "your_email@example.com"` <br/> Or `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"` |
+| Add local ssh key to remote authorized_keys | `ssh-copy-id <username@remote>`. On Windows: `type <key .pub file> \| ssh <user@remote> "cat >> .ssh/authorized_keys"` |
+
+`~/.ssh/config` file format:
+
+``` ssh-config
+Host <my_alias>
+HostName <ip>
+User <remote username>
+# To connect through proxy, do
+# ProxyCommand ssh yurif@csm nc %h %p
+# or 
+# ProxyJump pi
+
+# To execute a remote command on connect (e.g., `cd` to some directory)
+RequestTTY yes
+RemoteCommand cd /home/katya/yuri; exec /bin/bash
 ```
 
 ### remote file transfer
