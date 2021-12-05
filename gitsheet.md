@@ -12,7 +12,7 @@
 |                                   |                                                            |
 | --------------------------------- | ---------------------------------------------------------- |
 | Set vim as text editor.           | `git config --global core.editor "vim"`                    |
-
+| Store credentials.                | `git config --global credential.helper store`. <BR/> Generate access token through `Settings/Developer Settings`.          |
 
 ### Coloring git output: 
 Add to `~/.gitconfig`:
