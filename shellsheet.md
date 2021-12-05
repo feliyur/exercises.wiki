@@ -1,3 +1,20 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+	- [Ubuntu (Debian?) specific](#ubuntu-debian-specific)
+		- [SSH Config](#ssh-config)
+- [To connect through proxy, do](#to-connect-through-proxy-do)
+- [ProxyCommand ssh yurif@csm nc %h %p](#proxycommand-ssh-yurifcsm-nc-h-p)
+- [or](#or)
+- [ProxyJump pi](#proxyjump-pi)
+- [To execute a remote command on connect (e.g., `cd` to some directory)](#to-execute-a-remote-command-on-connect-eg-cd-to-some-directory)
+		- [Application shortcuts](#application-shortcuts)
+		- [remote file transfer](#remote-file-transfer)
+		- [archive files](#archive-files)
+		- [pdf files](#pdf-files)
+		- [Special keys with AltGr Int'l keyboard](#special-keys-with-altgr-intl-keyboard)
+
+<!-- /TOC -->
+
 ## Ubuntu (Debian?) specific
 
 
@@ -9,20 +26,20 @@
 | Execute monitoring command every n seconds | `watch -n <sec> <command> <command args>` |
 | Compute directory size, show filesystem info. | `du`, `df` |
 | Get / change hostname | `hostname` to get, `sudo hostnamectl set-hostname` to set (or `sudo` edit `/etc/hostname`) |
-| Get ip address | `ifconfig -a` old style. New: `ip address`. | 
-| Who is logged on | `who -H`, `who -u`, `w`, `users`, `ps au` the latter shows processes for each user. | 
-| Processes info | `ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem \| head` | 
+| Get ip address | `ifconfig -a` old style. New: `ip address`. |
+| Who is logged on | `who -H`, `who -u`, `w`, `users`, `ps au` the latter shows processes for each user. |
+| Processes info | `ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem \| head` |
 
 Backup raspberry pi:
 ```
 ssh pi "sudo dd if=/dev/mmcblk0 bs=1M | gzip -" | dd of=~/Desktop/pibackup.gz
 ```
 
-Safe fstab line: 
+Safe fstab line:
 `UUID=<device UUID> <mountpoint> none auto,nofail,noatime,nolock,intr,bind 0 0`
 Mountpoint must exist. Can check UUID with lsmlk
 
-Convert PDF into (true) black-and-white (good for sending as fax): 
+Convert PDF into (true) black-and-white (good for sending as fax):
 ```
 gs -sDEVICE=bmpgray -dNOPAUSE -dBATCH -r300x300 -sOutputFile=./Payement-confirmation.pdf ./Payement-confirmation.pdf
 
@@ -44,7 +61,7 @@ HostName <ip>
 User <remote username>
 # To connect through proxy, do
 # ProxyCommand ssh yurif@csm nc %h %p
-# or 
+# or
 # ProxyJump pi
 
 # To execute a remote command on connect (e.g., `cd` to some directory)
@@ -52,36 +69,42 @@ RequestTTY yes
 RemoteCommand cd /home/katya/yuri; exec /bin/bash
 ```
 
+### Application shortcuts
+
+`.desktop` files located at `/usr/share/applications`. Can link also to remote folders through sftp.
+
+To create a desktop shortuct, need to create a `.desktop` file at ~/Desktop.
+
 ### remote file transfer
 ```
 rsync --partial --progress myfile username@server:/path/to/destination
 ```
-Transfer file. `--partial` flag allows to resume an interrupted transfer. 
+Transfer file. `--partial` flag allows to resume an interrupted transfer.
 
 ```
 scp
 ```
 TODO: Description
 
-Useful Programs: 
+Useful Programs:
 | | |
 | --- | --- |
 | fail2ban | Service to block repeated accesses to computer/server. |
-| imagemagick | Set of cli tools for manipulation of images. | 
+| imagemagick | Set of cli tools for manipulation of images. |
 
 ### archive files
-| | | 
+| | |
 | --- | --- |
 | unzip file.zip -d destination_folder | |
 | unzip -t test.zip | test if an archive is valid |
-| unzip -l file.zip | list contents | 
+| unzip -l file.zip | list contents |
 | unzip file.zip -x a_particular_file | exclude file |
 | tar -xvf | Extracts (verbose) |
 | tar -czvf file.tar.gz file-or-dir | Compresses (-c) using gzip to file (-f). |
 | 7z x file | Extracts. Need to `sudo apt-get install p7zip-full` to get 7z. |
 
 ### pdf files
-| | | 
+| | |
 | --- | --- |
 | pdftk myfile.pdf cat 1-3 5 7-end output outfile.pdf | Output portions of pdf |
 
@@ -90,13 +113,13 @@ Problem: AltGr special keys not function Ubuntu 18.04. Solution: Keyboard shortc
 
 prefix = right alt
 
-| Key | Shortcut | 
+| Key | Shortcut |
 | --- | --- |
 | é |  prefix+', e  |
 | è |  prefix+`, e  |
-| á, à  | idem. | 
+| á, à  | idem. |
 | ç, Ç | prefix+, (hold prefix) c / shift+c |
-| ï | " + i | 
+| ï | " + i |
 | ĉ | ^+c |
 
 Also see [here](https://cheatography.com/davechild/cheat-sheets/ubuntu-compose-key-combinations/)
