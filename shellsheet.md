@@ -1,5 +1,6 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
+- [Shellsheet](#shellsheet)
 	- [Ubuntu (Debian?) specific](#ubuntu-debian-specific)
 		- [SSH Config](#ssh-config)
 - [To connect through proxy, do](#to-connect-through-proxy-do)
@@ -14,6 +15,8 @@
 		- [Special keys with AltGr Int'l keyboard](#special-keys-with-altgr-intl-keyboard)
 
 <!-- /TOC -->
+
+# Shellsheet
 
 ## Ubuntu (Debian?) specific
 
