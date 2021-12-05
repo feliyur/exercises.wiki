@@ -3,11 +3,10 @@
 - [Shellsheet](#shellsheet)
 	- [Ubuntu (Debian?) specific](#ubuntu-debian-specific)
 		- [SSH Config](#ssh-config)
-- [To execute a remote command on connect (e.g., `cd` to some directory)](#to-execute-a-remote-command-on-connect-eg-cd-to-some-directory)
 		- [Application shortcuts](#application-shortcuts)
-		- [remote file transfer](#remote-file-transfer)
-		- [archive files](#archive-files)
-		- [pdf files](#pdf-files)
+		- [Remote File Transfer](#remote-file-transfer)
+		- [Archive Files](#archive-files)
+		- [PDF Files](#pdf-files)
 		- [Special keys with AltGr Int'l keyboard](#special-keys-with-altgr-intl-keyboard)
 
 <!-- /TOC -->
@@ -63,7 +62,7 @@ ProxyCommand ssh yurif@csm nc %h %p
 or
 ProxyJump pi
 
-# To execute a remote command on connect (e.g., `cd` to some directory)
+To execute a remote command on connect (e.g., `cd` to some directory)
 RequestTTY yes
 RemoteCommand cd /home/katya/yuri; exec /bin/bash
 ```
@@ -74,7 +73,7 @@ RemoteCommand cd /home/katya/yuri; exec /bin/bash
 
 To create a desktop shortuct, need to create a `.desktop` file at ~/Desktop.
 
-### remote file transfer
+### Remote File Transfer
 ```
 rsync --partial --progress myfile username@server:/path/to/destination
 ```
@@ -91,7 +90,7 @@ Useful Programs:
 | fail2ban | Service to block repeated accesses to computer/server. |
 | imagemagick | Set of cli tools for manipulation of images. |
 
-### archive files
+### Archive Files
 | | |
 | --- | --- |
 | unzip file.zip -d destination_folder | |
@@ -102,7 +101,7 @@ Useful Programs:
 | tar -czvf file.tar.gz file-or-dir | Compresses (-c) using gzip to file (-f). |
 | 7z x file | Extracts. Need to `sudo apt-get install p7zip-full` to get 7z. |
 
-### pdf files
+### PDF Files
 | | |
 | --- | --- |
 | pdftk myfile.pdf cat 1-3 5 7-end output outfile.pdf | Output portions of pdf |
