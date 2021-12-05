@@ -3,10 +3,6 @@
 - [Shellsheet](#shellsheet)
 	- [Ubuntu (Debian?) specific](#ubuntu-debian-specific)
 		- [SSH Config](#ssh-config)
-- [To connect through proxy, do](#to-connect-through-proxy-do)
-- [ProxyCommand ssh yurif@csm nc %h %p](#proxycommand-ssh-yurifcsm-nc-h-p)
-- [or](#or)
-- [ProxyJump pi](#proxyjump-pi)
 - [To execute a remote command on connect (e.g., `cd` to some directory)](#to-execute-a-remote-command-on-connect-eg-cd-to-some-directory)
 		- [Application shortcuts](#application-shortcuts)
 		- [remote file transfer](#remote-file-transfer)
@@ -62,10 +58,10 @@ gs -o ./Payement-confirmation-bw.pdf -sDEVICE=pdfwrite -c "/osetrgbcolor {/setrg
 Host <my_alias>
 HostName <ip>
 User <remote username>
-# To connect through proxy, do
-# ProxyCommand ssh yurif@csm nc %h %p
-# or
-# ProxyJump pi
+To connect through proxy, do
+ProxyCommand ssh yurif@csm nc %h %p
+or
+ProxyJump pi
 
 # To execute a remote command on connect (e.g., `cd` to some directory)
 RequestTTY yes
