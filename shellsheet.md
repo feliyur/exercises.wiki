@@ -121,3 +121,9 @@ prefix = right alt
 | ĉ | ^+c |
 
 Also see [here](https://cheatography.com/davechild/cheat-sheets/ubuntu-compose-key-combinations/)
+
+### Libraries installations
+```
+sudo apt install libopencv-dev 
+sudo apt install libpcl-dev
+```
