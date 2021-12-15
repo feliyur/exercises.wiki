@@ -50,3 +50,8 @@ setup(
 )
 ```
 
+
+### Nice tools / tricks
+
+- [Generate an animated GIF with Pillow](https://www.blog.pythonlibrary.org/2021/06/23/creating-an-animated-gif-with-python/)
+
