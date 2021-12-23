@@ -35,17 +35,14 @@ if &diff
 endif
 ```
 
+(or just run `:colorscheme xxx` inside vimdiff). 
 Might need to download the theme first, e.g. 
 ```
 curl -fLo ~/.vim/colors/molokai.vim --create-dirs https://raw.githubusercontent.com/tomasr/molokai/master/colors/molokai.vim
 curl -fLo ~/.vim/colors/github.vim --create-dirs https://raw.githubusercontent.com/endel/vim-github-colorscheme/master/colors/github.vim
 ```
 
-(or just run `:colorscheme xxx` inside vimdiff). 
-
 [(Much) more details on stackoverflow][3].
-
-
 
 [1]: https://stackoverflow.com/questions/2054627/how-do-i-change-tab-size-in-vim
 [2]: https://www.linux.com/training-tutorials/vim-tips-basics-search-and-replace/
