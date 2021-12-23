@@ -35,6 +35,12 @@ if &diff
 endif
 ```
 
+Might need to download the theme first, e.g. 
+```
+curl -fLo ~/.vim/colors/molokai.vim --create-dirs https://raw.githubusercontent.com/tomasr/molokai/master/colors/molokai.vim
+curl -fLo ~/.vim/colors/github.vim --create-dirs https://raw.githubusercontent.com/endel/vim-github-colorscheme/master/colors/github.vim
+```
+
 (or just run `:colorscheme xxx` inside vimdiff). 
 
 [(Much) more details on stackoverflow][3].
