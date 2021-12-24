@@ -140,3 +140,5 @@ sudo apt-get install mc
 | <kbd>Ctrl</kbd>+<kbd>o</kbd> | Back to shell |
 | <kbd>Tab</kbd>| Switch pane |
 | `%d/%f`, `%D/%F` | Refers to left dir/file and right dir/file respectively |
+
+More information about macros etc. [here](https://www.linuxcommand.org/lc3_adv_mc.php)
