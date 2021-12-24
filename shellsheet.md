@@ -127,3 +127,15 @@ Also see [here](https://cheatography.com/davechild/cheat-sheets/ubuntu-compose-k
 sudo apt install libopencv-dev 
 sudo apt install libpcl-dev
 ```
+
+### Midnight Commander
+
+``` 
+sudo apt-get install mc
+```
+
+| | | 
+| --- | --- |
+| `mc -x` | start with mouse |
+| <kbd>Ctrl</kbd>+<kbd>o</kbd> | Back to shell |
+| <kbd>Tab</kbd>| Switch pane |
