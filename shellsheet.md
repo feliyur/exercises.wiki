@@ -139,3 +139,4 @@ sudo apt-get install mc
 | `mc -x` | start with mouse |
 | <kbd>Ctrl</kbd>+<kbd>o</kbd> | Back to shell |
 | <kbd>Tab</kbd>| Switch pane |
+| `%d/%f`, `%D/%F` | Refers to left dir/file and right dir/file respectively |
