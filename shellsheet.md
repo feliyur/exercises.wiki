@@ -89,9 +89,11 @@ Useful Programs:
 | --- | --- |
 | fail2ban | Service to block repeated accesses to computer/server. |
 | imagemagick | Set of cli tools for manipulation of images. |
-| diffuse | Graphical comparison allowing manual  |
+| diffuse | Graphical comparison allowing manual alignment |
 | pdftk | Set of cli tools for dealing with pdfs |
 | xclip | Allows to redirect programs output to clipboard |
+| jq | command-line json manipulation |
+| curl, wget | download files |
 
 ### Archive Files
 | | |
