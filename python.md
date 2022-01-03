@@ -36,6 +36,8 @@ ssh <jupyterlab server ip> -L<local-port>:localhost:8888
 | --- | --- | 
 | [jupyterlab vim](https://pypi.org/project/jupyterlab-vim/)    |     |
 
+#### vim mode
+[Key bindings documentation](https://pypi.org/project/jupyterlab-vim/)
 
 ## Creating scripts / Entry points with distutils:
 https://python-packaging.readthedocs.io/en/latest/command-line-scripts.html
