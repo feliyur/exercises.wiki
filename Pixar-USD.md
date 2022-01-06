@@ -83,7 +83,21 @@ Can list scene contents using
 
 ```
 
-
-table_prim = stage.GetPrimAtPath('/Kitchen_set/Props_grp/DiningTable_grp/KitchenTable_1')
-
+We will now get the position of the kitchen table:
 ```
+> table_prim = stage.GetPrimAtPath('/Kitchen_set/Props_grp/DiningTable_grp/KitchenTable_1')
+> table_prim.GetAttributes()
+[Usd.Prim(</Kitchen_set/Props_grp/DiningTable_grp/KitchenTable_1>).GetAttribute('purpose'),
+ Usd.Prim(</Kitchen_set/Props_grp/DiningTable_grp/KitchenTable_1>).GetAttribute('visibility'),
+ Usd.Prim(</Kitchen_set/Props_grp/DiningTable_grp/KitchenTable_1>).GetAttribute('xformOp:translate'),
+ Usd.Prim(</Kitchen_set/Props_grp/DiningTable_grp/KitchenTable_1>).GetAttribute('xformOpOrder')]
+```
+
+To Get the position:
+```
+> from pxr import UsdGeom
+> op = UsdGeom.XformOp(tbl.GetAttribute('xformOp:translate'))
+> op.Get()
+Gf.Vec3d(148.60921478271484, -165.71975326538086, -0.1450519561767578)
+```
+
