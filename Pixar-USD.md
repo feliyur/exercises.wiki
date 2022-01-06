@@ -83,7 +83,7 @@ Can list scene contents using
 
 ```
 
-We will now get the position of the kitchen table:
+Get the kitchen table Prim(itive):
 ``` python
 > table_prim = stage.GetPrimAtPath('/Kitchen_set/Props_grp/DiningTable_grp/KitchenTable_1')
 > table_prim.GetAttributes()
