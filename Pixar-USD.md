@@ -84,7 +84,7 @@ Can list scene contents using
 ```
 
 We will now get the position of the kitchen table:
-```
+``` python
 > table_prim = stage.GetPrimAtPath('/Kitchen_set/Props_grp/DiningTable_grp/KitchenTable_1')
 > table_prim.GetAttributes()
 [Usd.Prim(</Kitchen_set/Props_grp/DiningTable_grp/KitchenTable_1>).GetAttribute('purpose'),
@@ -94,7 +94,7 @@ We will now get the position of the kitchen table:
 ```
 
 To Get the position:
-```
+``` python
 > from pxr import UsdGeom
 > op = UsdGeom.XformOp(tbl.GetAttribute('xformOp:translate'))
 > op.Get()
