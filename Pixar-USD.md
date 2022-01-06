@@ -101,7 +101,7 @@ To Get the position:
 Gf.Vec3d(148.60921478271484, -165.71975326538086, -0.1450519561767578)
 ```
 Or
-```
+``` python
 > table_prim.GetAttribute('xformOp:translate').Get()
 Gf.Vec3d(148.60921478271484, -165.71975326538086, -0.1450519561767578)
 ```
