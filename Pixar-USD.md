@@ -96,8 +96,13 @@ Get the kitchen table Prim(itive):
 To Get the position:
 ``` python
 > from pxr import UsdGeom
-> op = UsdGeom.XformOp(tbl.GetAttribute('xformOp:translate'))
+> op = UsdGeom.XformOp(table_prim.GetAttribute('xformOp:translate'))
 > op.Get()
+Gf.Vec3d(148.60921478271484, -165.71975326538086, -0.1450519561767578)
+```
+Or
+```
+> table_prim.GetAttribute('xformOp:translate').Get()
 Gf.Vec3d(148.60921478271484, -165.71975326538086, -0.1450519561767578)
 ```
 
