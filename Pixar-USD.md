@@ -101,3 +101,14 @@ To Get the position:
 Gf.Vec3d(148.60921478271484, -165.71975326538086, -0.1450519561767578)
 ```
 
+Another way to achieve the same thing + get also the orientation:
+```
+> xform = UsdGeom.Xform(table_prim)
+> xform.ComputeLocalToWorldTransform(time=0)
+Gf.Matrix4d(1.0, 0.0, 0.0, 0.0,
+            0.0, 1.0, 0.0, 0.0,
+            0.0, 0.0, 1.0, 0.0,
+            148.60921478271484, -165.71975326538086, -0.1450519561767578, 1.0)
+```
+
+
