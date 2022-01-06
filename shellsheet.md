@@ -84,7 +84,16 @@ scp
 ```
 TODO: Description
 
-Useful Programs:
+### Managing Processes
+
+| | |
+| --- | --- | 
+| <kbd>Ctrl</kbd> + <kbd>z</kbd> | Puts current process in the background |
+| `jobs` | Lists current session jobs. |
+| `fg <id>` | Brings process `<id>` (from `jobs` output) to foreground. |
+| `ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem \| head` | Processes info |
+
+### Useful Programs
 | | |
 | --- | --- |
 | fail2ban | Service to block repeated accesses to computer/server. |
