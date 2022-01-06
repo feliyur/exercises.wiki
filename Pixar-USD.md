@@ -8,3 +8,8 @@ pip install pyside2
 pip install PyOpenGL
 ```
 
+# Tutorials
+
+NVIDIA tutorial for ISAAC: https://developer.nvidia.com/usd/tutorials
+PIXAR tutorials: https://graphics.pixar.com/usd/release/tut_usd_tutorials.html
+
