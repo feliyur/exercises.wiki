@@ -93,7 +93,7 @@ Useful Programs:
 | pdftk | Set of cli tools for dealing with pdfs |
 | xclip | Allows to redirect programs output to clipboard |
 | jq | command-line json manipulation |
-| curl, wget | download files |
+| curl, wget | download files. Syntax: `wget url -O filename`, `curl url -o filename`. <br />Curl writes to stdout by default. |
 
 ### Archive Files
 | | |
