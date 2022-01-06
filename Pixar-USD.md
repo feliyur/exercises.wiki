@@ -8,7 +8,7 @@ pip install pyside2
 pip install PyOpenGL
 ```
 Then clone and run the installation
-```
+``` bash
 > git clone https://github.com/PixarAnimationStudios/USD
 Cloning into 'USD'...
 
