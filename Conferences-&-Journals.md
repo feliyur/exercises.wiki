@@ -8,13 +8,13 @@
 | NIPS       |               |         |
 | ICML       |               |         |
 | BMVC       |               |         |
-| ICRA(+RAL) | Mid-September | Spring  |
+| ICRA(+RAL) | 15  September | May     |
 | IROS(+RAL) |               |         |
-| CORL       |               |         |
-| RSS        |               | Spring  |
+| CORL       |   15 June     | 15 Dec  |
+| RSS        | End of January | End of June  |
 | WAFR       |               |         |
 | ISER       |               |         |
-| RSS Pioneers | |
+| RSS Pioneers | Mid-March |  June  |
 
 ### Journals
 IJRR, RAL, ARJ
