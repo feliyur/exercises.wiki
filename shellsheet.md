@@ -104,6 +104,7 @@ TODO: Description
 | xclip | Allows to redirect programs output to clipboard |
 | jq | command-line json manipulation |
 | curl, wget | download files. Syntax: `wget url -O filename`, `curl url -o filename`. <br />Curl writes to stdout by default. |
+| tmux, screen | Terminal multiplexers. Allow to run programs persistently without being connected. [tmux cheatsheet](https://github.com/feliyur/exercises/wiki/tmuxsheet), [screen cheatsheet](https://gist.github.com/jctosta/af918e1618682638aa82)|
 
 ### Archive Files
 | | |
