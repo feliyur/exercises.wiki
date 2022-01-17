@@ -159,5 +159,6 @@ sudo apt-get install mc
 | `%d/%f`, `%D/%F` | Refers to left dir/file and right dir/file respectively |
 | <kbd>Alt</kbd>+<kbd>I</kbd> | `cd` the other pane to the same directory as the current pane. |
 | <kbd>Alt</kbd>+<kbd>A</kbd> | Copy the cwd of the current pane to the command line. |
+| <kbd>Ctrl</kbd>+<kbd>R</kbd> | Refresh file list in pane. |
 
 More information about macros etc. [here](https://www.linuxcommand.org/lc3_adv_mc.php)
