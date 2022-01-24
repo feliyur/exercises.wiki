@@ -10,6 +10,8 @@
 | `git -C <directory> <command>`      | run <command> as if current directory is <directory>.      |
 
 #### git remote
+|                                       |                                                                 |
+| ------------------------------------- | --------------------------------------------------------------- |
 | `git remote -v`                       | show all remote urls                                            |
 | `git remote add <alias> <url>`        | add a remote (can be used with `pull alias` and other commands) |
 | `git remote show <alias>`             | show info about a remote                                        |
