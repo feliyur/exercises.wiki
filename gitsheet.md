@@ -1,12 +1,20 @@
-|                                   |                                                            |
-| --------------------------------- | ---------------------------------------------------------- |
-| git rev-parse --show-toplevel     | Show repository root dir.                                  |
-| git rev-parse --abbrev-ref HEAD   | Show current branch.                                       |
-| git checkout <branch>             | verbatim                                                   |
-| git branch <new name>             | create branch                                              |
-| git checkout -b <new name>        | Create and checkout                                        |
-| git diff --cached <file1> <file2> | --cached flag allows diff of a staged file.                |
-| git push [-u origin branch]       | -u flag creates remote branch. Use after e.g. checkout -b. |
+|                                     |                                                            |
+| ----------------------------------- | ---------------------------------------------------------- |
+| `git rev-parse --show-toplevel`     | Show repository root dir.                                  |
+| `git rev-parse --abbrev-ref HEAD`   | Show current branch.                                       |
+| `git checkout <branch>`             | verbatim                                                   |
+| `git branch <new name>`             | create branch                                              |
+| `git checkout -b <new name>`        | Create and checkout                                        |
+| `git diff --cached <file1> <file2>` | --cached flag allows diff of a staged file.                |
+| `git push [-u origin branch]`       | -u flag creates remote branch. Use after e.g. checkout -b. |
+| `git -C <directory> <command>`      | run <command> as if current directory is <directory>.      |
+
+#### git remote
+| `git remote -v`                       | show all remote urls                                            |
+| `git remote add <alias> <url>`        | add a remote (can be used with `pull alias` and other commands) |
+| `git remote show <alias>`             | show info about a remote                                        |
+| `git remote set-url <alias> <url>`    | update url                                                      |
+| `git config --get remote.<alias>.url` | Get just the url.                                               |
 
 ### Configs
 |                                   |                                                            |
