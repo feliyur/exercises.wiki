@@ -52,6 +52,10 @@ setup(
 )
 ```
 
+### Quirks
+
+When using `pip install -e` the installed path is added to a certain file `./lib/python3.8/site-packages/easy-install.pth` (if inside a venv, under its root) - and subsequently turns out in `sys.path`. 
+
 
 ### Nice tools / tricks
 
