@@ -8,6 +8,7 @@
 | `git diff --cached <file1> <file2>` | --cached flag allows diff of a staged file.                |
 | `git push [-u origin branch]`       | -u flag creates remote branch. Use after e.g. checkout -b. |
 | `git -C <directory> <command>`      | run <command> as if current directory is <directory>.      |
+| `git show <revision>:<file>`        | (e.g. revision=HEAD~4), outputs a previous version of file.|
 
 #### git remote
 |                                       |                                                                 |
