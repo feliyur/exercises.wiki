@@ -52,12 +52,28 @@ setup(
 )
 ```
 
-### Quirks
+## Optuna
+
+### Running remote
+
+MySQL default port: 3306
+
+``` bash
+sudo apt-get install mysql-client
+ssh -N -L<local port>:localhost:3306 <sql server host>
+```
+Then check that can connect
+```
+mysql -u <sql database user> -p -h 127.0.0.1 -P <local port>
+```
+
+
+## Quirks
 
 When using `pip install -e` the installed path is added to a certain file `./lib/python3.8/site-packages/easy-install.pth` (if inside a venv, under its root) - and subsequently turns out in `sys.path`. 
 
 
-### Nice tools / tricks
+## Nice tools / tricks
 
 - [Generate an animated GIF with Pillow](https://www.blog.pythonlibrary.org/2021/06/23/creating-an-animated-gif-with-python/)
 
