@@ -45,7 +45,17 @@ gs -sDEVICE=bmpgray -dNOPAUSE -dBATCH -r300x300 -sOutputFile=./Payement-confirma
 gs -o ./Payement-confirmation-bw.pdf -sDEVICE=pdfwrite -c "/osetrgbcolor {/setrgbcolor} bind def /setrgbcolor {pop [0 0 0] osetrgbcolor} def" -f ./Payement-confirmation-b\&w.pdf
 ```
 
-### SSH Config
+### SSH 
+
+| | |
+| --- | --- |
+| `ssh <server> -C '<command>'` | Run command remotely and disconnect. |
+| `ssh <server> -L<local-port>:localhost:<remote-port> | maps local port to remote |
+| `ssh <server> -R<local-port>:localhost:<remote-port> | maps remote port to local (reverse tunnel) |
+| `ssh <params> -N` | Do not execute a remote command (useful for port forwarding). |
+
+
+#### SSH Config 
 
 | | |
 | --- | --- |
