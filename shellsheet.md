@@ -136,7 +136,7 @@ gs -o ./Payement-confirmation-bw.pdf -sDEVICE=pdfwrite -c "/osetrgbcolor {/setrg
 
 Convert PDF to png:
 ``` bash
-convert -density 150 input.pdf -quality 90 output.png
+convert -density 700 input.pdf -quality 90 output.png
 ```
 
 
