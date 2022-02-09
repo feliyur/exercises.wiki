@@ -38,12 +38,6 @@ Safe fstab line:
 `UUID=<device UUID> <mountpoint> none auto,nofail,noatime,nolock,intr,bind 0 0`
 Mountpoint must exist. Can check UUID with lsmlk
 
-Convert PDF into (true) black-and-white (good for sending as fax):
-```
-gs -sDEVICE=bmpgray -dNOPAUSE -dBATCH -r300x300 -sOutputFile=./Payement-confirmation.pdf ./Payement-confirmation.pdf
-
-gs -o ./Payement-confirmation-bw.pdf -sDEVICE=pdfwrite -c "/osetrgbcolor {/setrgbcolor} bind def /setrgbcolor {pop [0 0 0] osetrgbcolor} def" -f ./Payement-confirmation-b\&w.pdf
-```
 
 ### SSH 
 
@@ -132,6 +126,19 @@ TODO: Description
 | | |
 | --- | --- |
 | pdftk myfile.pdf cat 1-3 5 7-end output outfile.pdf | Output portions of pdf |
+
+Convert PDF into (true) black-and-white (good for sending as fax):
+``` bash
+gs -sDEVICE=bmpgray -dNOPAUSE -dBATCH -r300x300 -sOutputFile=./Payement-confirmation.pdf ./Payement-confirmation.pdf
+
+gs -o ./Payement-confirmation-bw.pdf -sDEVICE=pdfwrite -c "/osetrgbcolor {/setrgbcolor} bind def /setrgbcolor {pop [0 0 0] osetrgbcolor} def" -f ./Payement-confirmation-b\&w.pdf
+```
+
+Convert PDF to png:
+``` bash
+convert -density 150 input.pdf -quality 90 output.png
+```
+
 
 ### Special keys with AltGr Int'l keyboard
 Problem: AltGr special keys not function Ubuntu 18.04. Solution: Keyboard shortcuts ==> Restore keyboard shortcuts (Super+Escape default).
