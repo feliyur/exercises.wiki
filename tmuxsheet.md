@@ -60,13 +60,14 @@ Commands starting with prefix can sometimes be run from the terminal replacing
 | Command                       | Effect                                          |
 | ----------------------------- | ----------------------------------------------- |
 | prefix + kill-session [-t id] | Take a wild guess ;)                            |
-| prefix + D (capital)          | Shows a list to choose which client to detach.  |
-| prefix + x                    | Close pane (prefix + ! close other panes).      |
-| prefix + &                    | Kill window.                                    |
-| prefix + space                | Swap layout of panes (horizontal <==> vertical) |
-| prefix + [                    | Switch to scroll mode (exit using q)            |
-| prefix + ,                    | Rename pane                                     |
-| prefix + n / p / [number]     | Switch to next/previous/[number] pane.          |
+| prefix + <kbd>D</kbd> (capital)          | Shows a list to choose which client to detach.  |
+| prefix + <kbd>x</kbd>                    | Close pane (prefix + ! close other panes).      |
+| prefix + <kbd>&</kbd>                    | Kill window.                                    |
+| prefix + <kbd>space</kbd>                | Swap layout of panes (horizontal <==> vertical) |
+| prefix + <kbd>[</kbd>                    | Switch to scroll mode (exit using q)            |
+| prefix + <kbd>,</kbd>                    | Rename window.                                     |
+| prefix + <kbd>n</kbd> / <kbd>p</kbd> / [number]     | Switch to next/previous/[number] pane.          |
+| prefix + <kbd>q</kbd>                    | Show pane numbers.                                     |
 
 
 [1]: https://github.com/tmux-plugins/tpm
