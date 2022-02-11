@@ -139,6 +139,18 @@ Convert PDF to png:
 convert -density 700 input.pdf -quality 90 output.png
 ```
 
+### crontab
+
+Crons are stored at `/var/spool/cron/crontabs`.
+
+| | |
+| --- | --- |
+| `[sudo] crontab -l` | lists crons. `sudo` lists root's crons.  |
+| `[sudo] crontab -e` | edit. `sudo` edits root's crons. |
+| `@reboot command` | Run command on startup. Probably should add as root. |
+| `01 04 1 1 1 <command path>` | The five time-and-date fields are as follows: <br/>minute (0-59), hour (0-23, 0 = midnight), day (1-31),<br/> month (1-12), weekday (0-6, 0 = Sunday). <br/>[Further line format options and docs](https://help.ubuntu.com/community/CronHowto#Crontab_Lines). |  
+| | [Further documentation](https://help.ubuntu.com/community/CronHowto) |
+
 
 ### Special keys with AltGr Int'l keyboard
 Problem: AltGr special keys not function Ubuntu 18.04. Solution: Keyboard shortcuts ==> Restore keyboard shortcuts (Super+Escape default).
