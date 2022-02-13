@@ -48,6 +48,7 @@ setup(
     entry_points = {
         'console_scripts': ['funniest-joke=my.module:function'],
     }
+    scripts = ['path/to/script/file.sh'] # (path w.r.t. setup.py)
     ...
 )
 ```
