@@ -48,6 +48,7 @@ Mountpoint must exist. Can check UUID with lsmlk
 | `ssh <server> -R<local-port>:localhost:<remote-port>` | maps remote port to local (reverse tunnel) |
 | `ssh <params> -N` | Do not execute a remote command (useful for port forwarding). |
 
+[Running ssh in the background](https://mpharrigan.com/2016/05/17/background-ssh.html) (e.g. port-forwarding). 
 
 #### SSH Config 
 
