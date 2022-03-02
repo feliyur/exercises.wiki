@@ -11,6 +11,22 @@
 | :set ro | switch to readonly mode (deletes .swp file). |
 | :e! :edit! | Discard changes and reload current file. |
 
+### Unicode support
+
+```
+" switch to right-to-left mode 
+:set rl
+" switch to left-to-right mode
+:set norl
+```
+
+Can also tell vim that the terminal is in charge of text direction, 
+if the terminal supports bidi(rectional).
+```
+:set termbidi
+```
+
+When using inside `tmux` may need to run with `tmux -u` for unicode to display correctly.
 
 ## vimdiff 
 
