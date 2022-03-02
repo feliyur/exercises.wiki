@@ -28,6 +28,7 @@
 | Who is logged on | `who -H`, `who -u`, `w`, `users`, `ps au` the latter shows processes for each user. |
 | Processes info | `ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem \| head` |
 | Copy symlink | `cp -R --preserve=links` |
+| Clean up system logs | `sudo journalctl --vacuum-size=100M` |
 
 Backup raspberry pi:
 ```
