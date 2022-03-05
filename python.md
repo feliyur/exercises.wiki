@@ -69,7 +69,10 @@ Then check that can connect
 ```
 mysql -u <sql database user> -p -h 127.0.0.1 -P <local port>
 ```
-
+The corresponding url should look like:
+```
+mysql://<sql database user>@127.0.0.1:<local port>/<database name>
+```
 
 ## Quirks
 
