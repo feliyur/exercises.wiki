@@ -37,7 +37,7 @@ ssh pi "sudo dd if=/dev/mmcblk0 bs=1M | gzip -" | dd of=~/Desktop/pibackup.gz
 
 Safe fstab line:
 `UUID=<device UUID> <mountpoint> none auto,nofail,noatime,nolock,intr,bind 0 0`
-Mountpoint must exist. Can check UUID with lsmlk
+Mountpoint must exist. Can check UUID with lsblk
 
 
 ### SSH 
