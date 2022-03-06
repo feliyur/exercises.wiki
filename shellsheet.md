@@ -156,6 +156,15 @@ Crons are stored at `/var/spool/cron/crontabs`.
 | `01 04 1 1 1 <command path>` | The five time-and-date fields are as follows: <br/>minute (0-59), hour (0-23, 0 = midnight), day (1-31),<br/> month (1-12), weekday (0-6, 0 = Sunday). <br/>[Further line format options and docs](https://help.ubuntu.com/community/CronHowto#Crontab_Lines). |  
 | | [Further documentation](https://help.ubuntu.com/community/CronHowto) |
 
+To schedule a command to run once can use the `at` command (might need to `apt-get install` it). For example
+``` bash
+echo 'mycommand' | at 16:00   # at now + 3 hours
+```
+or
+``` bash
+at 16:00 -f some_script.sh
+```
+References [1](https://askubuntu.com/questions/1170788/can-i-run-a-scheduled-task-once), [2](https://askubuntu.com/questions/339298/conveniently-schedule-a-command-to-run-later).
 
 ### Special keys with AltGr Int'l keyboard
 Problem: AltGr special keys not function Ubuntu 18.04. Solution: Keyboard shortcuts ==> Restore keyboard shortcuts (Super+Escape default).
