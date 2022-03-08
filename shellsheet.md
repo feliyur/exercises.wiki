@@ -144,6 +144,11 @@ Convert PDF to png:
 convert -density 700 input.pdf -quality 90 output.png
 ```
 
+### Manually install gpg keys
+curl -sSL \
+'http://keyserver.ubuntu.com/pks/lookup?op=get&search=0xBBEBDCB318AD50EC6865090613B00F1FD2C19886' \
+| sudo apt-key add -
+
 ### crontab
 
 Crons are stored at `/var/spool/cron/crontabs`.
