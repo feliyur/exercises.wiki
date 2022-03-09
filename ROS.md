@@ -5,6 +5,8 @@
 | `catkin build` | |
 | `catkin clean` | |
 | `rostopic list` | | 
+| `rosbag record TOPIC1 [TOPIC2 TOPIC3 ...] -l<NUM> -O <output_name.bag>` | Record up to NUM messages on given topics. | 
+
 
 ### Utils
 | | |
