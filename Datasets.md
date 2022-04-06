@@ -23,7 +23,8 @@
 |          [ScanNet][39]           | RGB-D (indoor) video dataset annotated with 3D camera poses, surface reconstructions, and instance-level semantic segmentations.                     |
 |          [SceneNet][40]          | Photorealistic synthethic indoor trajectories with ShapeNet objects.                                                                                 |
 |          [ShapeNet][41]          | Richly-annotated, large-scale dataset of 3D shapes.                                                                                                  |
-|                                  |                                                                                                                                                      |
+|                                  |   
+| [Oxford RobotCar][42] | RGB, Lidar, Radar |                                                                                                                                                   |
 |      Driving Video Datasets      |                                                                                                                                                      |
 |   [BDD100K][33]  and [BDD][34]   | Annotated driving videos from Berkeley.                                                                                                              |
 |                                  |                                                                                                                                                      |
@@ -99,3 +100,4 @@
 [39]: http://www.scan-net.org/
 [40]: https://robotvault.bitbucket.io/scenenet-rgbd.html
 [41]: https://www.shapenet.org/
+[42]: https://ori.ox.ac.uk/publications/datasets/
