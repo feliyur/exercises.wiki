@@ -19,6 +19,17 @@
 | `git remote set-url <alias> <url>`    | update url                                                      |
 | `git config --get remote.<alias>.url` | Get just the url.                                               |
 
+
+#### tricks
+
+**Clone a local repository**: 
+Make sure to replicate remote origin url. 
+
+``` bash
+git clone <local dir> <new dir>
+git -C <new dir> remote set-url origin `git -C <local dir> remote get-url origin`
+```
+
 ### Configs
 |                                   |                                                            |
 | --------------------------------- | ---------------------------------------------------------- |
