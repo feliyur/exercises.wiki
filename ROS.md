@@ -17,6 +17,8 @@
 | `rostopic` | |
 | `rosmsg` | |
 | `rosbag` | |
+| `rospack` | |
+| `rviz` | |
 
 
 
