@@ -74,6 +74,8 @@ RequestTTY yes
 RemoteCommand cd /home/katya/yuri; exec /bin/bash
 ```
 
+`.ssh/config` file permissions need to be `644`. 
+
 ### Application shortcuts
 
 `.desktop` files located at `/usr/share/applications`. Can link also to remote folders through sftp.
