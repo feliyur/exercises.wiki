@@ -25,7 +25,7 @@
 | ------------------------------------- | --------------------------------------------------------------- |
 | `git worktree add [--checkout] [-b <new-branch>] <path> [<commit-ish>]` | Add folder with tracked repo. |
 | `git worktree list` |  |
-| `git worktree remove <worktree>` |
+| `git worktree remove <directory>` |
 
 Full [docs here](https://git-scm.com/docs/git-worktree).
 
