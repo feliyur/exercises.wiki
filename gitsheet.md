@@ -19,7 +19,9 @@
 | `git remote set-url <alias> <url>`    | update url                                                      |
 | `git config --get remote.<alias>.url` | Get just the url.                                               |
 
-#### git worktree|                                       |                                                                 |
+#### git worktree
+
+|                                       |                                                                 |
 | ------------------------------------- | --------------------------------------------------------------- |
 | `git worktree add [--checkout] [-b <new-branch>] <path> [<commit-ish>]` | Add folder with tracked repo. |
 | `git worktree list` |  |
