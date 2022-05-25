@@ -2,7 +2,8 @@
 
 | | |
 | --- | --- |
-| `catkin build` | |
+| `source /opt/ros/noetic/setup.bash` | or `<workspace_dir>/devel/setup.bash`. |
+| `catkin build` | (prefer over `catkin make` which is the older version). |
 | `catkin clean` | |
 | `rostopic list` | |
 | `rostopic echo TOPIC [-b bagfile] [-n num_messages]`| |  
