@@ -78,6 +78,8 @@ mysql://<sql database user>@127.0.0.1:<local port>/<database name>
 
 When using `pip install -e` the installed path is added to a certain file `./lib/python3.8/site-packages/easy-install.pth` (if inside a venv, under its root) - and subsequently turns out in `sys.path`. 
 
+In Jupyter notebook, when running system commands with `!` note that commands run inside the environment jupyter lab had been launched in (and not necessarily in the environment of the selected kernel).
+
 
 ## Nice tools / tricks
 
