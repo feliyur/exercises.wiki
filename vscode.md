@@ -13,5 +13,9 @@ Can check the commit id in vscode Help -> About.
 Copy it to your machine through ssh.
 
 Unpack to ~/.vscode-server/bin/c3f126316369cd610563c75b1b1725e0679adfb3
+``` bash
+tar -xvf stable -C ~/.vscode-server/bin/c3f126316369cd610563c75b1b1725e0679adfb3
+rm stable
+```
 
 Solution taken [from here](https://stackoverflow.com/questions/56073276/how-can-i-install-vs-code-server-manually-and-tell-vs-code-remote).
