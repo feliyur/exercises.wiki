@@ -12,9 +12,9 @@ Can check the commit id in vscode Help -> About.
 
 Copy it to your machine through ssh.
 
-Unpack to ~/.vscode-server/bin/c3f126316369cd610563c75b1b1725e0679adfb3
+Unpack to `~/.vscode-server/bin/c3f126316369cd610563c75b1b1725e0679adfb3`
 ``` bash
-target_dir = ~/.vscode-server/bin/c3f126316369cd610563c75b1b1725e0679adfb3
+target_dir=~/.vscode-server/bin/c3f126316369cd610563c75b1b1725e0679adfb3
 mkdir -p $target_dir 
 tar -xvf stable -C $target_dir    # target_dir must exist
 pushd $target_dir
