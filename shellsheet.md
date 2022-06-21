@@ -125,7 +125,7 @@ TODO: Description
 | unzip -l file.zip | list contents |
 | unzip file.zip -x a_particular_file | exclude file |
 | zip -r file.zip list of files and directories | Compresses recursively. |
-| tar -xvf | Extracts (verbose) |
+| tar -xvf | Extracts (verbose) `-C` or `--directory` destination dir |
 | tar -czvf file.tar.gz file-or-dir | Compresses (-c) using gzip to file (-f). |
 | 7z x file | Extracts. Need to `sudo apt-get install p7zip-full` to get 7z. |
 
