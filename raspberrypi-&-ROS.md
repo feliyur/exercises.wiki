@@ -1,3 +1,9 @@
+## Reset Raspbian password
+
+Instructions taken [from here](https://www.xfelix.com/2019/08/how-to-reset-raspbian-forgotten-password-if-you-still-have-ssh-login/).
+
+Password is stored in `/etc/shadow` file. Removing user's `pi` password then running `sudo pi` will allow to change it without inputting the old one. 
+
 ## Using Raspi camera
 
 Enable camera via Preferences ==> Raspberry Pi Configuration ==> Interfaces ==> Camera
