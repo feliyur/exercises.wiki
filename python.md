@@ -55,6 +55,23 @@ setup(
 
 Further docs [here](https://stackoverflow.com/questions/774824/explain-python-entry-points).
 
+## Tensorflow 
+
+### Debugging
+
+To step into a model, look into `eager_execution` parameter of `model.compile()`. 
+
+To step into a dataloader, do:
+
+```
+import pydevd
+
+def dataloader_function_to_debug():
+    pydev.settrace(suspend=False)
+```
+
+possibly need also to set number of workers = 0 when creating the dataloader. 
+
 ## Optuna
 
 ### Running remote
