@@ -91,6 +91,19 @@ The corresponding url should look like:
 mysql://<sql database user>@127.0.0.1:<local port>/<database name>
 ```
 
+## pandas
+
+```
+import pandas as pd
+df = pd.DataFrame(...)
+```
+
+| | |
+| --- | --- |
+| `df.iterrows()` |  |
+| `df.iteritems()` | Iterate over columns. |
+| `pd.concat([df_a, df_b], axis=1)` | Concatenate rows / horizontally (`axis=1`) or columns / vertically (`axis=0`). |
+
 ## Quirks
 
 When using `pip install -e` the installed path is added to a certain file `./lib/python3.8/site-packages/easy-install.pth` (if inside a venv, under its root) - and subsequently turns out in `sys.path`. 
