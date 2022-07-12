@@ -103,6 +103,8 @@ df = pd.DataFrame(...)
 | `df.iterrows()` |  |
 | `df.iteritems()` | Iterate over columns. |
 | `pd.concat([df_a, df_b], axis=1)` | Concatenate rows / horizontally (`axis=1`) or columns / vertically (`axis=0`). |
+| `df.loc[<condition>]` | Select rows by condition (binary vector) |
+| `df.iloc[indexes]` | Select rows by integer index |
 
 ## Quirks
 
