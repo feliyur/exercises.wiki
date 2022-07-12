@@ -105,6 +105,10 @@ df = pd.DataFrame(...)
 | `pd.concat([df_a, df_b], axis=1)` | Concatenate rows / horizontally (`axis=1`) or columns / vertically (`axis=0`). |
 | `df.loc[<condition>]` | Select rows by condition (binary vector) |
 | `df.iloc[indexes]` | Select rows by integer index |
+| `pd.read_csv(<filename>)` | Read csv as a dataframe |
+| `df.to_csv(<filename>)` | Save dataframe to csv |
+| `df.transpose()` | |
+| `df.to_list()`, `df.to_numpy()` | |
 
 ## Quirks
 
