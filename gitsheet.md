@@ -4,11 +4,20 @@
 | `git rev-parse --abbrev-ref HEAD`   | Show current branch.                                       |
 | `git checkout <branch>`             | verbatim                                                   |
 | `git branch <new name>`             | create branch                                              |
-| `git checkout -b <new name>`        | Create and checkout                                        |
+| `git checkout -b <new name>`        | Create and checkout branch                                        |
 | `git diff --cached <file1> <file2>` | --cached flag allows diff of a staged file.                |
 | `git push [-u origin branch]`       | -u flag creates remote branch. Use after e.g. checkout -b. |
 | `git -C <directory> <command>`      | run <command> as if current directory is <directory>.      |
 | `git show <revision>:<file>`        | (e.g. revision=HEAD~4), outputs a previous version of file.|
+
+#### git branch
+|                                       |                                                                 |
+| ------------------------------------- | --------------------------------------------------------------- |
+| `git branch --help`                       |                                             |
+| `git branch <new name>`                       | create new branch                                            |
+| `git branch -a`                       | List all local and remote branches (use `-r`, `-l` for remote/local only)                                            |
+| `git show-branch`                       | List branches with extended information                                            |
+| `git branch -d`                       | delete (`-D` - force delete)                                            |
 
 #### git remote
 |                                       |                                                                 |
