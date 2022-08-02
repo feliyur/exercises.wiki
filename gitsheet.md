@@ -1,23 +1,23 @@
-|                                     |                                                            |
-| ----------------------------------- | ---------------------------------------------------------- |
-| `git rev-parse --show-toplevel`     | Show repository root dir.                                  |
-| `git rev-parse --abbrev-ref HEAD`   | Show current branch.                                       |
-| `git checkout <branch>`             | verbatim                                                   |
-| `git branch <new name>`             | create branch                                              |
-| `git checkout -b <new name>`        | Create and checkout branch                                        |
-| `git diff --cached <file1> <file2>` | --cached flag allows diff of a staged file.                |
-| `git push [-u origin branch]`       | -u flag creates remote branch. Use after e.g. checkout -b. |
-| `git -C <directory> <command>`      | run <command> as if current directory is <directory>.      |
-| `git show <revision>:<file>`        | (e.g. revision=HEAD~4), outputs a previous version of file.|
+|                                     |                                                             |
+| ----------------------------------- | ----------------------------------------------------------- |
+| `git rev-parse --show-toplevel`     | Show repository root dir.                                   |
+| `git rev-parse --abbrev-ref HEAD`   | Show current branch.                                        |
+| `git checkout <branch>`             | verbatim                                                    |
+| `git branch <new name>`             | create branch                                               |
+| `git checkout -b <new name>`        | Create and checkout branch                                  |
+| `git diff --cached <file1> <file2>` | --cached flag allows diff of a staged file.                 |
+| `git push [-u origin branch]`       | -u flag creates remote branch. Use after e.g. checkout -b.  |
+| `git -C <directory> <command>`      | run <command> as if current directory is <directory>.       |
+| `git show <revision>:<file>`        | (e.g. revision=HEAD~4), outputs a previous version of file. |
 
 #### git branch
-|                                       |                                                                 |
-| ------------------------------------- | --------------------------------------------------------------- |
-| `git branch --help`                       |                                             |
-| `git branch <new name>`                       | create new branch                                            |
-| `git branch -a`                       | List all local and remote branches (use `-r`, `-l` for remote/local only)                                            |
-| `git show-branch`                       | List branches with extended information                                            |
-| `git branch -d`                       | delete (`-D` - force delete)                                            |
+|                         |                                                                           |
+| ----------------------- | ------------------------------------------------------------------------- |
+| `git branch --help`     |                                                                           |
+| `git branch <new name>` | create new branch                                                         |
+| `git branch -a`         | List all local and remote branches (use `-r`, `-l` for remote/local only) |
+| `git show-branch`       | List branches with extended information                                   |
+| `git branch -d`         | delete (`-D` - force delete)                                              |
 
 #### git remote
 |                                       |                                                                 |
@@ -30,11 +30,11 @@
 
 #### git worktree
 
-|                                       |                                                                 |
-| ------------------------------------- | --------------------------------------------------------------- |
+|                                                                         |                               |
+| ----------------------------------------------------------------------- | ----------------------------- |
 | `git worktree add [--checkout] [-b <new-branch>] <path> [<commit-ish>]` | Add folder with tracked repo. |
-| `git worktree list` |  |
-| `git worktree remove <directory>` |
+| `git worktree list`                                                     |                               |
+| `git worktree remove <directory>`                                       |                               |
 
 Full [docs here](https://git-scm.com/docs/git-worktree).
 
@@ -48,11 +48,21 @@ git clone <local dir> <new dir>
 git -C <new dir> remote set-url origin `git -C <local dir> remote get-url origin`
 ```
 
+**Recover from a hard action / reset**:
+[Following this](https://stackoverflow.com/questions/5473/how-can-i-undo-git-reset-hard-head1).
+
+``` bash
+git reflog 
+# find the relevant commit id to recover to
+
+git reset --hard <commit id> # Recovers the files
+```
+
 ### Configs
-|                                   |                                                            |
-| --------------------------------- | ---------------------------------------------------------- |
-| Set vim as text editor.           | `git config --global core.editor "vim"`                    |
-| Store credentials.                | `git config --global credential.helper store`. <BR/> Generate (github) access token through `Settings/Developer Settings`.          |
+|                         |                                                                                                                            |
+| ----------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Set vim as text editor. | `git config --global core.editor "vim"`                                                                                    |
+| Store credentials.      | `git config --global credential.helper store`. <BR/> Generate (github) access token through `Settings/Developer Settings`. |
 
 ### Coloring git output: 
 Add to `~/.gitconfig`:
