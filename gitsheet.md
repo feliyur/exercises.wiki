@@ -132,10 +132,6 @@ Then restart shell.
 | Symptom                                                                    | Solution                              |
 | -------------------------------------------------------------------------- | ------------------------------------- |
 | `git push -u origin branches` outputs "src refspec ... does not match any" | Use `git push -u origin HEAD:branch`. |
-| `remote: error: refusing to update checked out branch: ????
-remote: error: By default, updating the current branch in a non-bare repository
-remote: is denied, because it will make the index and work tree inconsistent
-remote: with what you pushed, and will require 'git reset --hard' to match
-remote: the work tree to HEAD.` | Cannot push to a branch that is checked out in push target. Switch target to another branch, or use a bare repo. |
+| `remote: error: refusing to update checked out branch: ???? <br />remote: error: By default, updating the current branch in a non-bare repository<br />remote: is denied, because it will make the index and work tree inconsistent<br />remote: with what you pushed, and will require 'git reset --hard' to match<br />remote: the work tree to HEAD.` | Cannot push to a branch that is checked out in push target. Switch target to another branch, or use a bare repo. |
 
 
