@@ -121,4 +121,4 @@ In Jupyter notebook, when running system commands with `!` note that commands ru
 
 - [Generate an animated GIF with Pillow](https://www.blog.pythonlibrary.org/2021/06/23/creating-an-animated-gif-with-python/)
 - [Visualization example snippets](https://dataviz.dylancastillo.co/)
-- `nvitop` / `nvtop`
+- `nvitop` / `nvtop`: top command for nvidia gpus
