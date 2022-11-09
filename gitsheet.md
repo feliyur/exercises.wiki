@@ -66,7 +66,39 @@ git reset --hard <commit id> # Recovers the files
 
 **Mirror a repository**:
 
-https://stackoverflow.com/questions/29952033/is-it-possible-to-fork-a-public-github-repo-into-an-enterprise-repository
+Copied from: https://stackoverflow.com/questions/29952033/is-it-possible-to-fork-a-public-github-repo-into-an-enterprise-repository
+
+While it isn't possible to fork from the public GitHub ***directly*** to your Enterprise installation, you can fork it on the public GitHub and then mirror that forked repository on your enterprise installation.
+
+**Steps**
+
+1. Create an empty repository on your enterprise GitHub:
+    ```
+    curl https://github.yourenterprise.com/api/v3/user/repos \
+      -u "yourUsername" \
+      -d "{\"name\": \"whatever-repository\", \"private\": true }"
+    ```
+1. Create a bare clone of your fork   
+    ```
+    git clone --bare https://github.com/publicGitHubUser/forked-repository.git
+    ```
+1. Change directories so you are inside the bare clones folder:
+    ```
+    cd ./whatever-repository.git/
+    ```
+1. Push the repository with the `--mirror` flag to your enterprise GitHub
+    ```
+    git push --mirror https://github.yourenterprise.com/enterpriseGitHubUser/forked-repository.git
+    ```
+    
+**More Information**
+
+https://help.github.com/articles/duplicating-a-repository/
+
+
+
+
+
 
 ### Configs
 |                         |                                                                                                                            |
