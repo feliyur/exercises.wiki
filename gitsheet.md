@@ -38,6 +38,12 @@
 
 Full [docs here](https://git-scm.com/docs/git-worktree).
 
+#### git submodule
+TODO. 
+
+Docs here https://git-scm.com/book/en/v2/Git-Tools-Submodules
+
+
 #### tricks
 
 **Clone a local repository**: 
@@ -57,6 +63,10 @@ git reflog
 
 git reset --hard <commit id> # Recovers the files
 ```
+
+**Mirror a repository**:
+
+https://stackoverflow.com/questions/29952033/is-it-possible-to-fork-a-public-github-repo-into-an-enterprise-repository
 
 ### Configs
 |                         |                                                                                                                            |
