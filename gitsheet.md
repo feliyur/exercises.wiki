@@ -76,7 +76,8 @@ While it isn't possible to fork from the public GitHub ***directly*** to your En
     ```
     curl https://github.yourenterprise.com/api/v3/user/repos \
       -u "yourUsername" \
-      -d "{\"name\": \"whatever-repository\", \"private\": true }"
+      -d "{\"name\": \"whatever-repository\", \"private\": true }" \
+      -H "Authorization: Bearer TOKEN"
     ```
 1. Create a bare clone of your fork   
     ```
