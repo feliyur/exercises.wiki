@@ -79,6 +79,9 @@ While it isn't possible to fork from the public GitHub ***directly*** to your En
       -d "{\"name\": \"whatever-repository\", \"private\": true }" \
       -H "Authorization: Bearer TOKEN"
     ```
+
+(use `api.github.com/user/repos` for public github).
+
 1. Create a bare clone of your fork   
     ```
     git clone --bare https://github.com/publicGitHubUser/forked-repository.git
