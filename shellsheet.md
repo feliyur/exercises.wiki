@@ -78,6 +78,11 @@ RemoteCommand cd /home/katya/yuri; exec /bin/bash
 
 `.ssh/config` file permissions need to be `644`. 
 
+#### Scan network
+
+The `nmap` utility scans for open ports, e.g. 
+`sudo nmap -p 22 192.168.1.0/24` scans for machines listening on port 22 (ssh). 
+
 ### Application shortcuts
 
 `.desktop` files located at `/usr/share/applications`. Can link also to remote folders through sftp.
