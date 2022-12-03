@@ -108,7 +108,7 @@ https://help.github.com/articles/duplicating-a-repository/
 |                         |                                                                                                                            |
 | ----------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Set vim as text editor. | `git config --global core.editor "vim"`                                                                                    |
-| Store credentials.      | `git config --global credential.helper store`. <BR/> Generate (github) access token through `Settings/Developer Settings`. |
+| Store credentials.      | `git config --global credential.helper store`. <BR/> Generate (github) access token through `Settings/Developer Settings`. On linux this stores credentials in `~/.git-credentials`. |
 
 ### Coloring git output: 
 Add to `~/.gitconfig`:
