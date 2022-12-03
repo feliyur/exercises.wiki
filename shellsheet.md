@@ -51,6 +51,8 @@ Mountpoint must exist. Can check UUID with lsblk
 
 [Running ssh in the background](https://mpharrigan.com/2016/05/17/background-ssh.html) (e.g. port-forwarding). 
 
+Installing: `sudo apt-get install openssh-server`
+
 #### SSH Config 
 
 | | |
