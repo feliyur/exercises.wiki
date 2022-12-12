@@ -9,6 +9,9 @@
 | `git push [-u origin branch]`       | -u flag creates remote branch. Use after e.g. checkout -b.  |
 | `git -C <directory> <command>`      | run <command> as if current directory is <directory>.       |
 | `git show <revision>:<file>`        | (e.g. revision=HEAD~4), outputs a previous version of file. |
+| `git pull . <local branch name>`    | pull from a local branch                                    |
+| `git show`                          | Show current commit info                                    |
+
 
 #### git branch
 |                         |                                                                           |
@@ -18,6 +21,7 @@
 | `git branch -a`         | List all local and remote branches (use `-r`, `-l` for remote/local only) |
 | `git show-branch`       | List branches with extended information                                   |
 | `git branch -d`         | delete (`-D` - force delete)                                              |
+| `git branch <branch_name> <commit-hash>` | Create a new branch from a given commit                  |
 
 #### git remote
 |                                       |                                                                 |
