@@ -41,6 +41,11 @@ When using inside `tmux` may need to run with `tmux -u` for unicode to display c
 | :wa, :xa, :qa | write / save and exit / quit all |
 | :diffupdate | recompute diff | 
 
+#### Set as git mergetool
+```
+git config --global merge.tool vimdiff
+```
+
 #### Color schemes
 Default vimdiff colorscheme often shows lousily (e.g. diff text invisible). To change that, can add to `${HOME}/.vimrc` (\" is a comment):
 
