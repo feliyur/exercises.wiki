@@ -1,3 +1,28 @@
+## Virtual environments
+
+[See here](https://stackoverflow.com/questions/41573587/what-is-the-difference-between-venv-pyvenv-pyenv-virtualenv-virtualenvwrappe/41573588) for an overview of various packages to manage virtual envs in python. 
+
+Starting with `python 3.3` there's a built-in module `venv` to manage virtual environments. It can create a virtual environment at a provided  location. 
+
+### Virtualenvwrapper
+The tool `virtualenvwrapper` builds over the above virtual environment capability. It stores virtual environments in a single pre-defined location and provides scripts to manipulate them - list, create and remove, activate, and more. 
+
+[Installation is desribed here](https://virtualenvwrapper.readthedocs.io/en/latest/install.html). Shortly, run 
+```
+pip install virtualenvwrapper
+```
+
+This would normally have installed `virtualenvwrapper` for your user (as it didn't get write permission to system site-packages). This creates scripts in `$HOME/.local/bin` which then needs to be added to path for the scripts to be found - which can be done in `.bashrc`. There it is also worth to specify the **full path** to python for which `virtualenvwrapper` has been installed. In all, need to add the following three lines to `.bashrc`, adapting them as required:
+
+```
+export PATH="$PATH:$HOME/.local/bin"
+export VIRTUALENVWRAPPER_PYTHON=/usr/local/bin/python3
+source virtualenvwrapper.sh
+```
+
+
+
+
 ## Tensorboard 
 
 Command to launch: 
