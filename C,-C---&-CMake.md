@@ -1,3 +1,5 @@
+## Building Boost
+
 ###### Description page created in December 2018, using boost 1.64.0 (version from 2017. Current version: 1.69.0), mingw-w64 7.1 and VS 2017 on Windows 10, gcc 5.4.0 on Ubuntu 16.04. 
 
 [Boost is a set of C++ libraries][1] extending the C++ standard library with [additional cross-platform functionality][6]. Boost is required in building from source of many established libraries. To link against boost, typically one needs to provide: 
@@ -7,7 +9,7 @@
 
 CMake has a built-in [FindBoost script][12] (invoked by `find_package(boost ...)`). 
 
-## Download Boost
+#### Download Boost
 To download prebuilt binaries, search for "boost prebuilt" + your platform and compiler. On Unix, often comes bundled in system, or can install though package manager (`brew`, `apt-get`, etc). boost-python (or boost-python3) package needs to be installed separately. 
 
 To download sources for build: 
@@ -16,7 +18,7 @@ To download sources for build:
 - Older versions (mind compiler support): https://www.boost.org/users/history/
 - Boost 1.64.0 (used for this description): [[Release Notes][9]] [[Download][10]] [[Documentation][11]]
 
-## Building Boost 
+#### Building Boost 
 
 Generally, building takes the following commands: 
 ``` bash
@@ -30,7 +32,7 @@ Typical (recommended) parameters for b2: `./b2 --address-model=64 --build-type=c
 
 Additional parameters can be configured in `project-config.jam` or `user-config.jam`. 
 
-### Unix
+#### Unix
 Invoke `bootstrap.sh`. To use `--build-type=complete`, need to specify `--layout=versioned` to `b2`. 
 Make sure to edit `project-config.jam` (after bootstrap but before b2) to use desired version of python, editing python configuration, around line 21, like so (_mind the spaces, semicolon!_): 
 ``` bjam
