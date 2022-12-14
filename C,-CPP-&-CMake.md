@@ -1,3 +1,8 @@
+## Static vs. Dynamic Linking on Linux
+https://opensource.com/article/20/6/linux-libraries#:~:text=so%20
+
+https://tldp.org/HOWTO/Program-Library-HOWTO/shared-libraries.html
+
 ## Building Boost
 
 ###### Description page created in December 2018, using boost 1.64.0 (version from 2017. Current version: 1.69.0), mingw-w64 7.1 and VS 2017 on Windows 10, gcc 5.4.0 on Ubuntu 16.04. 
