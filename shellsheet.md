@@ -30,10 +30,7 @@
 | Copy symlink | `cp -R --preserve=links` |
 | Clean up system logs | `sudo journalctl --vacuum-size=100M` |
 
-Backup raspberry pi:
-```
-ssh pi "sudo dd if=/dev/mmcblk0 bs=1M | gzip -" | dd of=~/Desktop/pibackup.gz
-```
+
 
 Safe fstab line:
 `UUID=<device UUID> <mountpoint> none auto,nofail,noatime,nolock,intr,bind 0 0`
