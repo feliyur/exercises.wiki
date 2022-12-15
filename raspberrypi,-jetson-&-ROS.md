@@ -1,3 +1,9 @@
+## Backup raspberry pi:
+
+```
+ssh pi "sudo dd if=/dev/mmcblk0 bs=1M | gzip -" | dd of=~/Desktop/pibackup.gz
+```
+
 ## Reset Raspbian password
 
 Instructions taken [from here](https://www.xfelix.com/2019/08/how-to-reset-raspbian-forgotten-password-if-you-still-have-ssh-login/).
