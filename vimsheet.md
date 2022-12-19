@@ -11,7 +11,7 @@
 | :set number, :set nonumber, :set number!, :set nu!                                                                                                                          | Show / hide / toggle line numbers.                                                                                                                |
 | :set ro | switch to readonly mode (deletes .swp file). |
 | :e! :edit! | Discard changes and reload current file. |
-| q<register><sequence>q | saves <sequence> as a macro in <register>. Macro can be invoked by @<register>. Last used macro can be repeated with @@ |
+| q\<register\>\<sequence\>q | saves <sequence> as a macro in <register>. Macro can be invoked by @<register>. Last used macro can be repeated with @@ |
 
 ### Unicode support
 
