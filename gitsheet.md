@@ -11,7 +11,8 @@
 | `git show <revision>:<file>`        | (e.g. revision=HEAD~4), outputs a previous version of file. |
 | `git pull . <local branch name>`    | pull from a local branch                                    |
 | `git show`                          | Show current commit info                                    |
-
+| `git mergetool`                     | Merge conflict (see config section on choosing mergetool)   |
+| `git difftool <commit> -- <path>`   | Show diff and merge w.r.t. commit                           |
 
 #### git branch
 |                         |                                                                           |
