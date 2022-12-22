@@ -36,10 +36,15 @@ Safe fstab line:
 `UUID=<device UUID> <mountpoint> none <options> 0 0`
 Mountpoint must exist. Can check UUID with lsblk
 
-Worth to almost always use `nofail` to allow the system to boot even if the drive cannot be mounted. 
+Worth to almost always use `nofail` to allow the system to boot even if the drive cannot be mounted. E.g. replace \<options\> with `defaults,nofail`.
 
 For network-facing systems, worth to use safe options `nosuid,nodev`.
 
+Mount ntfs filesystem:
+
+`UUID=F4E2C7FAE2C7BF5C  /media/Windows     ntfs   defaults,nofail,nls=utf8,umask=000,dmask=027,fmask=137,uid=1000,gid=1000,windows_names 0 0`
+
+Can use `lsblk -o NAME,MOUNTPOINT,SIZE,FSTYPE,UUID` command to list drives and found out UUID of an unmounted drive.
 
 ### SSH 
 
