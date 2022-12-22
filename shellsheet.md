@@ -33,7 +33,7 @@
 
 
 Safe fstab line:
-`UUID=<device UUID> <mountpoint> none auto,nofail,noatime,nolock,intr,bind 0 0`
+`UUID=<device UUID> <mountpoint> none nosuid,nodev,nofail 0 0`
 Mountpoint must exist. Can check UUID with lsblk
 
 
