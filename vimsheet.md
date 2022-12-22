@@ -12,6 +12,7 @@
 | :set ro | switch to readonly mode (deletes .swp file). |
 | :e! :edit! | Discard changes and reload current file. |
 | q\<register\>\<sequence\>q | saves \<sequence\> as a macro in \<register\>. Macro can be invoked by @\<register\>. Last used macro can be repeated with @@ |
+| [\<count\>]<kbd>ctrl</kbd>+<kbd>g</kbd> | Show current filename. If \<count\> > 1 is prepended, the entire path is shown. |
 
 ### Unicode support
 
