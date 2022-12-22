@@ -33,8 +33,12 @@
 
 
 Safe fstab line:
-`UUID=<device UUID> <mountpoint> none nosuid,nodev,nofail 0 0`
+`UUID=<device UUID> <mountpoint> none <options> 0 0`
 Mountpoint must exist. Can check UUID with lsblk
+
+Worth to almost always use `nofail` to allow the system to boot even if the drive cannot be mounted. 
+
+For network-facing systems, worth to use safe options `nosuid,nodev`.
 
 
 ### SSH 
