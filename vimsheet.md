@@ -14,6 +14,7 @@
 | q\<register\>\<sequence\>q | saves \<sequence\> as a macro in \<register\>. Macro can be invoked by @\<register\>. Last used macro can be repeated with @@ |
 | [\<count\>]<kbd>ctrl</kbd>+<kbd>g</kbd> | Show current filename. If \<count\> > 1 is prepended, the entire path is shown. |
 | <kbd>shift</kbd>+<kbd>k</kbd> | Show manpage of word under cursor |
+| q[:,/,?] | Open command / search history. <kbd>Ctrl</kbd>+<kbd>F</kbd> command history from command mode. <kbd>Ctrl</kbd>+<kbd>w</kbd>,<kbd>c</kbd> to close. [see \[4\]][4] |
 
 ### Unicode support
 
@@ -72,3 +73,4 @@ curl -fLo ~/.vim/colors/github.vim --create-dirs https://raw.githubusercontent.c
 [1]: https://stackoverflow.com/questions/2054627/how-do-i-change-tab-size-in-vim
 [2]: https://www.linux.com/training-tutorials/vim-tips-basics-search-and-replace/
 [3]: https://stackoverflow.com/questions/2019281/load-different-colorscheme-when-using-vimdiff
+[4]: https://blog.sanctum.geek.nz/vim-command-window/
