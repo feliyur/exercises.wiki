@@ -1,3 +1,5 @@
+### Basic functions
+
 | Key                                                                                                                                                                         | Functionality                                                                                                                                     |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | i/Esc                                                                                                                                                                       | Enter / exit edit mode                                                                                                                            |
@@ -16,6 +18,27 @@
 | [\<count\>]<kbd>ctrl</kbd>+<kbd>g</kbd> | Show current filename. If \<count\> > 1 is prepended, the entire path is shown. |
 | <kbd>shift</kbd>+<kbd>k</kbd> | Show manpage of word under cursor |
 | q[:,/,?] | Open command / search history. <kbd>Ctrl</kbd>+<kbd>F</kbd> command history from command mode. <kbd>Ctrl</kbd>+<kbd>w</kbd>,<kbd>c</kbd> to close. [see \[4\]][4] |
+
+### Tab pages and Windows
+[Taken from here][5] (also see for more commands). Note that it's enough to write just enough command characters for vim to disambiguate, e.g. `tabe` or `tabf` instead of `tabedit` or `tabfind`.
+
+|||
+|---|---|
+| `-p` argument when starting vim | opens each given file in a separate tab |
+| `:tabedit {file}` | edit specified file in a new tab |
+| `:tabfind {file}` | open a new tab with filename given, searching the 'path' to find it |
+| `:tabclose [{i}]` | Close current tab (if i not given) or i-th tab |
+| `:tabonly` | close all other tabs (shown only the current tab) |
+| `:sp {file}` | creates a new window in the current tab editing the specified file |
+| `:tab sp {file}` | opens above split in a new tab |
+| `:tab split` |        copy the current window to a new tab of its own |
+| `gt`, `gT`, `{i}gt` | Go to next / previous tab / tab in position i |
+| `tabs` | list all tabs including their displayed windows |
+| <kbd>Ctrl</kbd>+<kbd>w</kbd>,<kbd>c</kbd> | Closes current window |
+| `gf` | To open file under cursor. <kbd>Ctrl</kbd>+<kbd>w</kbd>, `gf` opens file in new tab |
+
+
+   
 
 ### Unicode support
 
@@ -75,3 +98,4 @@ curl -fLo ~/.vim/colors/github.vim --create-dirs https://raw.githubusercontent.c
 [2]: https://www.linux.com/training-tutorials/vim-tips-basics-search-and-replace/
 [3]: https://stackoverflow.com/questions/2019281/load-different-colorscheme-when-using-vimdiff
 [4]: https://blog.sanctum.geek.nz/vim-command-window/
+[5]: https://vim.fandom.com/wiki/Using_tab_pages
