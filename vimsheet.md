@@ -7,6 +7,7 @@
 | :[range] s/replace/with/gc &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Search and replace with confirmation. Range can be a pair of start,end line or % for entire file. Drop c for no confirmation. Also [see here][2]. |
 | :set tabstop=4 <br/>:set shiftwidth=4 <br/>:set expandtab                                                                                                                   | Set tab to 4 spaces. Following [this post][1]. Can add those commands to `$HOME/.vimrc` vertabim (without ':'). Can use `:retab` to update document to new setting.                                                                                                   |
 | h,j,k,l                                                                                                                                                                     | Movement, left, down, up, right respectively                                                                                                      |
+| `\`\`` or <kbd>Ctrl</kbd>+<kbd>o</kbd> | Jump back |
 | <kbd>Ctrl</kbd>+<kbd>d</kbd>,<kbd>u</kbd>,<kbd>e</kbd>,<kbd>y</kbd>| Move screen keeping cursor in place: half page down, up, one line down, up respectively. |
 | :!\<bash command\>                                                                                                                                                            | Executes shell command. |
 | :/\<search query string\>  | Search document (case sensitive). Can use `\c` before any character for case-insensitive search, at the end of the search for the entire string. |
@@ -18,6 +19,9 @@
 | [\<count\>]<kbd>ctrl</kbd>+<kbd>g</kbd> | Show current filename. If \<count\> > 1 is prepended, the entire path is shown. |
 | <kbd>shift</kbd>+<kbd>k</kbd> | Show manpage of word under cursor |
 | q[:,/,?] | Open command / search history. <kbd>Ctrl</kbd>+<kbd>F</kbd> command history from command mode. <kbd>Ctrl</kbd>+<kbd>w</kbd>,<kbd>c</kbd> to close. [see \[4\]][4] |
+
+Go to definition / search word under cursor docs: https://vim.fandom.com/wiki/Go_to_definition_using_g
+
 
 ### Tab pages and Windows
 Compiled from [here][5] (also see for more commands) and [here][6]. Note that it's enough to write just enough command characters for vim to disambiguate, e.g. `tabe` or `tabf` instead of `tabedit` or `tabfind`.
@@ -72,6 +76,7 @@ When using inside `tmux` may need to run with `tmux -u` for unicode to display c
 | ]c, [c  | move to next, previous diff |
 | :wa, :xa, :qa | write / save and exit / quit all |
 | :diffupdate | recompute diff | 
+| `:windo diffthis` and `:windo diffoff` | Enter / exit diff mode ([equivalent to][7] `(:diff, :diffopt, :scrollbind)`) |
 
 #### Set as git mergetool
 ```
@@ -104,3 +109,4 @@ curl -fLo ~/.vim/colors/github.vim --create-dirs https://raw.githubusercontent.c
 [4]: https://blog.sanctum.geek.nz/vim-command-window/
 [5]: https://vim.fandom.com/wiki/Using_tab_pages
 [6]: https://superuser.com/questions/486532/how-to-open-files-in-vertically-horizontal-split-windows-in-vim-from-the-command
+[7]: https://stackoverflow.com/questions/1092685/scrolling-down-both-parts-of-a-split-window-at-the-same-time-in-vim
