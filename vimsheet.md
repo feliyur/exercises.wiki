@@ -33,6 +33,7 @@ Compiled from [here][5] (also see for more commands) and [here][6]. Note that it
 | <kbd>Ctrl</kbd>+<kbd>w</kbd>,[s,v,q] | Splits window horizontally, vertically, closes window |
 | <kbd>Ctrl</kbd>+<kbd>w</kbd>,[<kbd>h</kbd>,<kbd>j</kbd>,<kbd>k</kbd>,<kbd>l</kbd>] | Switches windows in direction of movement |
 | <kbd>Ctrl</kbd>+<kbd>w</kbd>,<kbd>Ctrl</kbd>+<kbd>w</kbd> | Switches windows |
+| `:set [windo] scb` or `:set [windo] scrollbind` | Sets synchronized scrolling. Can do for desired windows separately, or use `windo` which applies for all open windows. Unset with `set no scb`. Can toggle with `scb!`. |
 | `:tab sp {file}` | opens above split in a new tab |
 | `:tab split` |        copy the current window to a new tab of its own |
 | `gt`, `gT`, `{i}gt` | Go to next / previous tab / tab in position i |
