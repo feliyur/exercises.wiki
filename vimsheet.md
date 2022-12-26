@@ -20,7 +20,7 @@
 | q[:,/,?] | Open command / search history. <kbd>Ctrl</kbd>+<kbd>F</kbd> command history from command mode. <kbd>Ctrl</kbd>+<kbd>w</kbd>,<kbd>c</kbd> to close. [see \[4\]][4] |
 
 ### Tab pages and Windows
-[Taken from here][5] (also see for more commands). Note that it's enough to write just enough command characters for vim to disambiguate, e.g. `tabe` or `tabf` instead of `tabedit` or `tabfind`.
+Compiled from [here][5] (also see for more commands) and [here][6]. Note that it's enough to write just enough command characters for vim to disambiguate, e.g. `tabe` or `tabf` instead of `tabedit` or `tabfind`.
 
 |||
 |---|---|
@@ -29,7 +29,10 @@
 | `:tabfind {file}` | open a new tab with filename given, searching the 'path' to find it |
 | `:tabclose [{i}]` | Close current tab (if i not given) or i-th tab |
 | `:tabonly` | close all other tabs (shown only the current tab) |
-| `:sp {file}` | creates a new window in the current tab editing the specified file |
+| `:sp {file}` | creates a new window (horizontal split) in the current tab editing the specified file. `vsp` creates vertical split |
+| <kbd>Ctrl</kbd>+<kbd>w</kbd>,[s,v,q] | Splits window horizontally, vertically, closes window |
+| <kbd>Ctrl</kbd>+<kbd>w</kbd>,[<kbd>h</kbd>,<kbd>j</kbd>,<kbd>k</kbd>,<kbd>l</kbd>] | Switches windows in direction of movement |
+| <kbd>Ctrl</kbd>+<kbd>w</kbd>,<kbd>Ctrl</kbd>+<kbd>w</kbd> | Switches windows |
 | `:tab sp {file}` | opens above split in a new tab |
 | `:tab split` |        copy the current window to a new tab of its own |
 | `gt`, `gT`, `{i}gt` | Go to next / previous tab / tab in position i |
@@ -99,3 +102,4 @@ curl -fLo ~/.vim/colors/github.vim --create-dirs https://raw.githubusercontent.c
 [3]: https://stackoverflow.com/questions/2019281/load-different-colorscheme-when-using-vimdiff
 [4]: https://blog.sanctum.geek.nz/vim-command-window/
 [5]: https://vim.fandom.com/wiki/Using_tab_pages
+[6]: https://superuser.com/questions/486532/how-to-open-files-in-vertically-horizontal-split-windows-in-vim-from-the-command
