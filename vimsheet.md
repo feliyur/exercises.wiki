@@ -19,6 +19,7 @@
 | [\<count\>]<kbd>ctrl</kbd>+<kbd>g</kbd> | Show current filename. If \<count\> > 1 is prepended, the entire path is shown. |
 | <kbd>shift</kbd>+<kbd>k</kbd> | Show manpage of word under cursor |
 | q[:,/,?] | Open command / search history. <kbd>Ctrl</kbd>+<kbd>F</kbd> command history from command mode. <kbd>Ctrl</kbd>+<kbd>w</kbd>,<kbd>c</kbd> to close. [see \[4\]][4] |
+| `:%!python -m json.tool` | Fix json file formatting |
 
 Go to definition / search word under cursor docs: https://vim.fandom.com/wiki/Go_to_definition_using_g
 
