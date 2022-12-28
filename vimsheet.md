@@ -20,7 +20,7 @@
 | <kbd>shift</kbd>+<kbd>k</kbd> | Show manpage of word under cursor |
 | q[:,/,?] | Open command / search history. <kbd>Ctrl</kbd>+<kbd>F</kbd> command history from command mode. <kbd>Ctrl</kbd>+<kbd>w</kbd>,<kbd>c</kbd> to close. [see \[4\]][4] |
 | `:%!python -m json.tool` | Fix json file formatting |
-| `set foldmethod=<method>` or `set fdm=...` | For `method` one of `syntax`, `indent` [and more][8]|
+| `set foldmethod=<method>` or `set fdm=...` | For `method` one of `syntax`, `indent` [and more][8]. Fold using `za` unfold using `zo`. |
 
 Go to definition / search word under cursor docs: https://vim.fandom.com/wiki/Go_to_definition_using_g
 
