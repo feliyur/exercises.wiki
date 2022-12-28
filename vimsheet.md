@@ -20,6 +20,7 @@
 | <kbd>shift</kbd>+<kbd>k</kbd> | Show manpage of word under cursor |
 | q[:,/,?] | Open command / search history. <kbd>Ctrl</kbd>+<kbd>F</kbd> command history from command mode. <kbd>Ctrl</kbd>+<kbd>w</kbd>,<kbd>c</kbd> to close. [see \[4\]][4] |
 | `:%!python -m json.tool` | Fix json file formatting |
+| `set foldmethod=<method>` or `set fdm=...` | For `method` one of `syntax`, `indent` [and more][8]|
 
 Go to definition / search word under cursor docs: https://vim.fandom.com/wiki/Go_to_definition_using_g
 
@@ -111,3 +112,4 @@ curl -fLo ~/.vim/colors/github.vim --create-dirs https://raw.githubusercontent.c
 [5]: https://vim.fandom.com/wiki/Using_tab_pages
 [6]: https://superuser.com/questions/486532/how-to-open-files-in-vertically-horizontal-split-windows-in-vim-from-the-command
 [7]: https://stackoverflow.com/questions/1092685/scrolling-down-both-parts-of-a-split-window-at-the-same-time-in-vim
+[8]: https://vim.fandom.com/wiki/Folding#Manual_folding
