@@ -32,6 +32,7 @@ Compiled from [here][5] (also see for more commands) and [here][6]. Note that it
 |---|---|
 | `-p` argument when starting vim | opens each given file in a separate tab |
 | `:tabedit {file}` | edit specified file in a new tab |
+| `:tabnew` | Open a new empty file (buffer) in a new tab |
 | `:tabfind {file}` | open a new tab with filename given, searching the 'path' to find it |
 | `:tabclose [{i}]` | Close current tab (if i not given) or i-th tab |
 | `:tabonly` | close all other tabs (shown only the current tab) |
@@ -41,6 +42,7 @@ Compiled from [here][5] (also see for more commands) and [here][6]. Note that it
 | <kbd>Ctrl</kbd>+<kbd>w</kbd>,<kbd>Ctrl</kbd>+<kbd>w</kbd> | Switches windows |
 | `:set [windo] scb` or `:set [windo] scrollbind` | Sets synchronized scrolling. Can do for desired windows separately, or use `windo` which applies for all open windows. Unset with `set no scb`. Can toggle with `scb!`. |
 | `:tab sp {file}` | opens above split in a new tab |
+| `:enew` | Open a new empty buffer in the current window. |
 | `:tab split` |        copy the current window to a new tab of its own |
 | `gt`, `gT`, `{i}gt` | Go to next / previous tab / tab in position i |
 | `tabs` | list all tabs including their displayed windows |
