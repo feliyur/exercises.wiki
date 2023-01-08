@@ -164,6 +164,18 @@ curl -sSL \
 'http://keyserver.ubuntu.com/pks/lookup?op=get&search=0xBBEBDCB318AD50EC6865090613B00F1FD2C19886' \
 | sudo apt-key add -
 
+### Parameter expansion
+
+Documentation [here](https://www.gnu.org/software/bash/manual/html_node/Shell-Parameter-Expansion.html).
+
+| | |
+| --- | --- |
+| `${parameter#pattern} | Deletes shortest (`##` for longest) match of pattern from beginning of parameter |
+| `${parameter%pattern} | Deletes shortest (`%%` for longest) match of pattern from end of parameter |
+| `${parameter/pattern/string}` | Replaces the first match of `pattern` with `string`. `//` for all matches, `#` and `%` for matches at beginning and end respectively |
+
+
+
 ### crontab
 
 Crons are stored at `/var/spool/cron/crontabs`.
