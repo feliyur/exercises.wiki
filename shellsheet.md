@@ -232,6 +232,7 @@ sudo apt-get install mc
 | `mc -x` | start with mouse |
 | <kbd>Ctrl</kbd>+<kbd>o</kbd> | Back to shell |
 | <kbd>Tab</kbd>| Switch pane |
+| <kbd>Shift</kbd>+<kbd>F6</kbd> | Renane file in place |
 | `%d/%f`, `%D/%F` | Refers to left dir/file and right dir/file respectively |
 | <kbd>Alt</kbd>+<kbd>I</kbd> | `cd` the other pane to the same directory as the current pane. |
 | <kbd>Alt</kbd>+<kbd>A</kbd> | Copy the cwd of the current pane to the command line. |
