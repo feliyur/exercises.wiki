@@ -240,3 +240,6 @@ sudo apt-get install mc
 | <kbd>Esc</kbd>+<kbd>Tab</kbd> | Bash auto-completion. |
 
 More information about macros etc. [here](https://www.linuxcommand.org/lc3_adv_mc.php)
+
+And [here](https://www.linode.com/docs/guides/how-to-install-midnight-commander/)
+
