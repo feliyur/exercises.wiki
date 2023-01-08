@@ -170,8 +170,8 @@ Documentation [here](https://www.gnu.org/software/bash/manual/html_node/Shell-Pa
 
 | | |
 | --- | --- |
-| `${parameter#pattern} | Deletes shortest (`##` for longest) match of pattern from beginning of parameter |
-| `${parameter%pattern} | Deletes shortest (`%%` for longest) match of pattern from end of parameter |
+| `${parameter#pattern}` | Deletes shortest (`##` for longest) match of pattern from beginning of parameter |
+| `${parameter%pattern}` | Deletes shortest (`%%` for longest) match of pattern from end of parameter |
 | `${parameter/pattern/string}` | Replaces the first match of `pattern` with `string`. `//` for all matches, `#` and `%` for matches at beginning and end respectively |
 
 
