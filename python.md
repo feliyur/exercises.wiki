@@ -141,9 +141,88 @@ When using `pip install -e` the installed path is added to a certain file `./lib
 
 In Jupyter notebook, when running system commands with `!` note that commands run inside the environment jupyter lab had been launched in (and not necessarily in the environment of the selected kernel).
 
+### Interfacing C and Python 
+
+### Interfacing Alternatives 
+Update January 2023: Standard options include pybind11, cython, SWIG, CPython, boost.python.
+
+`CPython` is Python's [native interfacing-to-C support][2]. All the rest build upon it.
+
+`pybind11` is a C++ library: interface is defined in C++, in a manner reminiscent of `boost.python`, but it's a newer library, and doesn't carry with it the weight of boost. 
+
+`Cython` is a python library: interface is defined in a very python-like language. Can contain python code which can be directly invoked or compiled to make it efficient, even without interfacing C. 
+
+In addition to the probably most widely used `pybind11` and `Cython` there is `SWIG` where interface is defined in its own C-like language, and it can generate interfaces also for languages other than python. Finally there is `boost.python` which is similar to `pybind11` but has been longer time around, on the downside it might have more limited support for some language features, and comes as part of boost.
+
+Older version: 
+
+Python has [native interfacing-to-C support][2]. Alternative, more powerful methods are mentioned [here][1] include ctypes, SWIG, boost.python, and [pybind11][3] (mentioned as a newer and actively developed alternative to boost.python). [This][4] discusses the differences of boost.python vs. SWIG. 
+
+
+Update Feb 2019: pybind11 seems superior to boost.python because it is much lighter, does not depend on boost (which was the reason to its development in the first place). SWIG supports interfacing C/C++ to other scripting languages as well.
+
+Update Aug 2019: cython provides a possibly fuller support of C++11 features than boost.python / SWIG. 
+
+### Interfacing using boost.python
+Requires boost.python binaries and CMake. For building/obtaining boost, can [see my wiki page][5]. 
+- Basic example: https://www.boost.org/doc/libs/1_67_0/libs/python/doc/html/tutorial/index.html
+- Exposing classes: https://www.boost.org/doc/libs/1_63_0/libs/python/doc/html/tutorial/tutorial/exposing.html
+    - Also, [excellent tutorial here][1]. 
+
+
+### On Ubuntu 16.04 (and older)
+For boost_python3 support need to upgrade to cmake 3.12 and newer. [Should not touch][6] the system's CMake (__removing it may erroneously delete some of ROS's files__). Instead, should install a newer CMake (in some private dir) and use it from there, [as described][6] and [here][7] (but without the `purge`).
+
+Download cmake: 
+``` bash 
+version=3.13
+build=2
+cd <installation directory>
+wget https://github.com/Kitware/CMake/releases/download/v3.13.2/cmake-$version.$build.tar.gz
+tar -xzvf cmake-$version.$build.tar.gz
+```
+
+Build and install to prefix: 
+``` bash
+cd cmake-$version.$build
+make 
+make install
+```
+
+Add to path (e.g. .bashrc): 
+``` bash
+export PATH=$HOME/cmake-install/bin:$PATH
+export CMAKE_PREFIX_PATH=$HOME/cmake-install:$CMAKE_PREFIX_PATH
+```
+
+### Troubleshooting
+
+| Error message / symptom | Solution | 
+| --- | --- |
+| _ImportError: Module not found/ no module named xxx_ |  possible cause - wrong filename extension. Must be `.pyd` on windows, `.so` on linux |
+| _ImportError: dynamic module does not define init function_ <BR /> ImportError: dynamic module does not define module export function (PyInit_xxx) |  filename different from module name declared by `BOOST_PYTHON_MODULE`. On Linux often caused by .so/.a files being prefixed with `lib`. Either add the `lib` prefix to `BOOST_PYTHON_MODULE`, or add `set_target_properties(xxx PROPERTIES PREFIX "")` to `CMakeLists.txt`. |
+| SystemError: initialization of &lt;library&gt; raised unreported exception | Need to import any depedent modules before. (e.g. if module uses gtsam library, which is also directly used from python, need to import gtsam before importing module. |
+| | Lacking export of identifier used in interface (BOOST_PYTHON_MODULE block). E.g. ClsModelFake1 exported class inherits from ClsModel, which is not exported.  |
+| |In python3 using boost.python a plethora of initialization-time errors are reported by python as "unreported exception". |
+| Segfault on library import | Incompatibility with dependent libraries. E.g. module uses a library compiled with a different/incompatible `Eigen` library version. |
+
+
+
+
+
+
 
 ## Nice tools / tricks
 
 - [Generate an animated GIF with Pillow](https://www.blog.pythonlibrary.org/2021/06/23/creating-an-animated-gif-with-python/)
 - [Visualization example snippets](https://dataviz.dylancastillo.co/)
 - `nvitop` / `nvtop`: top command for nvidia gpus
+
+
+[1]: http://www.flanusse.net/interfacing-c++-with-python.html
+[2]: https://docs.python.org/3.7/extending/extending.html
+[3]: https://pybind11.readthedocs.io/en/master/
+[4]: https://dev.lsstcorp.org/trac/wiki/SwigVsBoostPython
+[5]: https://github.com/feliyur/exercises/wiki/Building-Boost
+[6]: https://answers.ros.org/question/293119/how-can-i-updateremove-cmake-without-partially-deleting-my-ros-distribution/
+[7]: https://anglehit.com/how-to-install-the-latest-version-of-cmake-via-command-line/
