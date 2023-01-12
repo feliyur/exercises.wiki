@@ -217,6 +217,7 @@ export CMAKE_PREFIX_PATH=$HOME/cmake-install:$CMAKE_PREFIX_PATH
 - [Generate an animated GIF with Pillow](https://www.blog.pythonlibrary.org/2021/06/23/creating-an-animated-gif-with-python/)
 - [Visualization example snippets](https://dataviz.dylancastillo.co/)
 - `nvitop` / `nvtop`: top command for nvidia gpus
+- For parallel `setuptools` builds prepend `pip install` with `MAKEFLAGS=-j<XX>" where <XX> is the number of cores desired.
 
 
 [1]: http://www.flanusse.net/interfacing-c++-with-python.html
