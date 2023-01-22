@@ -8,11 +8,11 @@ https://tldp.org/HOWTO/Program-Library-HOWTO/shared-libraries.html
 ###### January 2023, boost 1.81.0
 
 > Now that VS 2022 is released and the version of Boost is boost_1_79_0 the process is simple.
-> Download the windows boost libraries from https://www.boost.org/users/history/version_1_79_0.html
-> Unzip to a path of your choice for eg E:\boost_1_79_0
-> Open Developer Command Prompt For VS 2022 and cd into extracted boost directory
-> Issue the command bootstrap vc143 hit Enter and wait
-> Next issue the command .\b2 hit Enter and grab tea or coffee.
+> 1. Download the windows boost libraries from https://www.boost.org/users/history/version_1_79_0.html
+> 2. Unzip to a path of your choice for eg E:\boost_1_79_0
+> 3. Open Developer Command Prompt For VS 2022 and cd into extracted boost directory
+> 4. Issue the command bootstrap vc143 hit Enter and wait
+> 5. Next issue the command .\b2 hit Enter and grab tea or coffee.
 > On successful completion the above procedure will build boost static libraries found in eg E:\boost_1_79_0\stage\lib
 
 Taken from [here](https://stackoverflow.com/a/72696051/2131957).
