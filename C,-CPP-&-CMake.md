@@ -5,6 +5,18 @@ https://tldp.org/HOWTO/Program-Library-HOWTO/shared-libraries.html
 
 ## Building Boost
 
+###### January 2023, boost 1.81.0
+
+> Now that VS 2022 is released and the version of Boost is boost_1_79_0 the process is simple.
+> Download the windows boost libraries from https://www.boost.org/users/history/version_1_79_0.html
+> Unzip to a path of your choice for eg E:\boost_1_79_0
+> Open Developer Command Prompt For VS 2022 and cd into extracted boost directory
+> Issue the command bootstrap vc143 hit Enter and wait
+> Next issue the command .\b2 hit Enter and grab tea or coffee.
+> On successful completion the above procedure will build boost static libraries found in eg E:\boost_1_79_0\stage\lib
+
+Taken from [here](https://stackoverflow.com/a/72696051/2131957).
+
 ###### Description page created in December 2018, using boost 1.64.0 (version from 2017. Current version: 1.69.0), mingw-w64 7.1 and VS 2017 on Windows 10, gcc 5.4.0 on Ubuntu 16.04. 
 
 [Boost is a set of C++ libraries][1] extending the C++ standard library with [additional cross-platform functionality][6]. Boost is required in building from source of many established libraries. To link against boost, typically one needs to provide: 
