@@ -219,6 +219,7 @@ export CMAKE_PREFIX_PATH=$HOME/cmake-install:$CMAKE_PREFIX_PATH
 - `nvitop` / `nvtop`: top command for nvidia gpus
 - For parallel `setuptools` builds prepend `pip install` with `MAKEFLAGS="-j<XX>"` where <XX> is the number of cores desired. Can also pass
   other arguments to make, e.g. `MAKEFLAGS="-j10 -std=c++17" pip install -e .`
+- Can use `setfacl -m d:g::rwx <directory>` to control access on unix through file access lists
 
 
 [1]: http://www.flanusse.net/interfacing-c++-with-python.html
