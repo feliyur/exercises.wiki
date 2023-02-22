@@ -243,3 +243,14 @@ More information about macros etc. [here](https://www.linuxcommand.org/lc3_adv_m
 
 And [here](https://www.linode.com/docs/guides/how-to-install-midnight-commander/)
 
+
+### File Access Control Lists
+
+A separate access permissions mechanism via access lists, complementary to permissions flags. 
+
+Docs here: https://linux.die.net/man/1/setfacl
+
+```
+chmod g+rwxs
+setfacl -m d:g::rwx
+```
