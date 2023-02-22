@@ -244,9 +244,9 @@ More information about macros etc. [here](https://www.linuxcommand.org/lc3_adv_m
 And [here](https://www.linode.com/docs/guides/how-to-install-midnight-commander/)
 
 
-### File Access Control Lists
+### File Access Control Lists (ACLs)
 
-A separate access permissions mechanism via access lists, complementary to permissions flags. 
+A separate access permissions mechanism for file systems via access lists, complementary to permissions flags. 
 
 Docs here: https://linux.die.net/man/1/setfacl
 
