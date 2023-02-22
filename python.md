@@ -44,7 +44,7 @@ pip install jupyterlab
 
 ```
 pip install ipykernel
-python -m ipykernel install --user --name myenv
+python -m ipykernel install --user --name ${VIRTUAL_ENV##*\/}
 ```
 
 
