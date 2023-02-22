@@ -47,7 +47,7 @@ Compiled from [here][5] (also see for more commands) and [here][6]. Note that it
 | `gt`, `gT`, `{i}gt` | Go to next / previous tab / tab in position i |
 | `tabs` | list all tabs including their displayed windows |
 | <kbd>Ctrl</kbd>+<kbd>w</kbd>,<kbd>c</kbd> | Closes current window |
-| `gf` | To open file under cursor. <kbd>Ctrl</kbd>+<kbd>w</kbd>, `gf` opens file in new tab |
+| `gf` | To open file under cursor. <kbd>Ctrl</kbd>+<kbd>w</kbd>, `gf` opens file in new tab. <kbd>Ctrl</kbd>+<kbd>w</kbd>, <kbd>Ctrl</kbd>+<kbd>f</kbd> opens in horizontal split. <kbd>Ctrl</kbd>+<kbd>w</kbd>, `vgf` opens in vertical split  [Reference][9] |
 
 
    
@@ -115,3 +115,4 @@ curl -fLo ~/.vim/colors/github.vim --create-dirs https://raw.githubusercontent.c
 [6]: https://superuser.com/questions/486532/how-to-open-files-in-vertically-horizontal-split-windows-in-vim-from-the-command
 [7]: https://stackoverflow.com/questions/1092685/scrolling-down-both-parts-of-a-split-window-at-the-same-time-in-vim
 [8]: https://vim.fandom.com/wiki/Folding#Manual_folding
+[9]: https://vi.stackexchange.com/questions/3364/open-filename-under-cursor-like-gf-but-in-a-new-tab-or-split
