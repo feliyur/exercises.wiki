@@ -186,5 +186,6 @@ Then restart shell.
 | `git push -u origin branches` outputs "src refspec ... does not match any" | Use `git push -u origin HEAD:branch`. |
 | `remote: error: refusing to update checked out branch: ???? <br />remote: error: By default, updating the current branch in a non-bare repository<br />remote: is denied, because it will make the index and work tree inconsistent<br />remote: with what you pushed, and will require 'git reset --hard' to match<br />remote: the work tree to HEAD.` | Cannot push to a branch that is checked out in push target. Switch target to another branch, or use a bare repo. |
 | git for windows does not work with powershell out of the box | Run `$Env:GIT_SSH=$((Get-Command -Name ssh).Source)` or set `GIT_SSH` env var accordingly for a permanent fix. |
+| Submodule in detached head state | Normal behavior - submodule does checkout of a particular commit. [See here][1] what to do. |
 
-
+[1]: https://stackoverflow.com/questions/18770545/why-is-my-git-submodule-head-detached-from-master
