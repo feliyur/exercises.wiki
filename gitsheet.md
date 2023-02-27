@@ -5,9 +5,9 @@
 | `git checkout <branch>`             | verbatim                                                    |
 | `git branch <new name>`             | create branch                                               |
 | `git checkout -b <new name>`        | Create and checkout branch                                  |
-| `git diff --cached <file1> <file2>` | --cached flag allows diff of a staged file.                 |
+| `git diff --cached [commit id] <file 1> ... <file n>` | --cached flag allows diff of a staged file.                 |
 | `git push [-u origin branch]`       | -u flag creates remote branch. Use after e.g. checkout -b.  |
-| `git -C <directory> <command>`      | run <command> as if current directory is <directory>.       |
+| `git -C <directory> <command>`      | run <command> as if current directory is \<directory\>.     |
 | `git show <revision>:<file>`        | (e.g. revision=HEAD~4), outputs a previous version of file. |
 | `git pull . <local branch name>`    | pull from a local branch                                    |
 | `git show`                          | Show current commit info                                    |
