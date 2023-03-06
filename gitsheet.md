@@ -114,7 +114,7 @@ https://help.github.com/articles/duplicating-a-repository/
 | ----------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Set vim as text editor. | `git config --global core.editor "vim"`                                                                                    |
 | Store credentials.      | `git config --global credential.helper store`. <BR/> Generate (github) access token through `Settings/Developer Settings`. On linux this stores credentials in `~/.git-credentials`. |
-| Set vimdiff as diff or merge tool | `git config --global merge.tool vimdiff`, `git config --global diff.tool vimdiff` |
+| Set vimdiff as diff or merge tool | `git config --global merge.tool vimdiff`, `git config --global diff.tool vimdiff`. Can set a different tool for `merge.guitool` and `diff.guitool` (e.g. kdiff3) |
 
 ### Coloring git output: 
 Add to `~/.gitconfig`:
