@@ -1,25 +1,28 @@
 ## Commands
 
-Prefix is usually <kbd>ctrl</kbd>+<kbd>b</kbd> (or sometimes <kbd>ctrl</kbd>+<kbd>a</kbd>).
+Prefix is usually <kbd>Ctrl</kbd>+<kbd>b</kbd> (or sometimes <kbd>Ctrl</kbd>+<kbd>a</kbd>).
 
 Commands starting with prefix can sometimes be run from the terminal replacing
 `prefix` with `tmux`.
 
 | Command                       | Effect                                          |
 | ----------------------------- | ----------------------------------------------- |
+| `tmux` | create new tmux session |
+| prefix + <kbd>d</kbd>           | Detach from session  |
 | `tmux ls` | list existing sessions  (recommendation: `alias tla=tmux ls`) |
 | `tmux attach-session -t <session id>` | attach to existing session (recommendation: `alias ta=tmux attach-session -t`) | 
 | prefix + <kbd>%</kbd>, prefix + <kbd>"</kbd> | Horizontal, vertical split pane  |
+| prefix + <kbd>&#8592;</kbd>, <kbd>&#8593;</kbd>, <kbd>&#8594;</kbd>, <kbd>&#8595;</kbd> | Switch to a different pane.  |
 | prefix + <kbd>c</kbd> | New window |
-| prefix + kill-session [-t id] | Take a wild guess ;)                            |
-| prefix + <kbd>D</kbd> (capital)          | Shows a list to choose which client to detach.  |
-| prefix + <kbd>x</kbd>                    | Close pane (prefix + ! close other panes).      |
-| prefix + <kbd>&</kbd>                    | Kill window.                                    |
-| prefix + <kbd>space</kbd>                | Swap layout of panes (horizontal <==> vertical) |
+| prefix + <kbd>n</kbd> / <kbd>p</kbd> / [number]     | Switch to next/previous/[number] window.          |
 | prefix + <kbd>[</kbd>                    | Switch to scroll mode (exit using q)            |
-| prefix + <kbd>,</kbd>                    | Rename window.                                     |
-| prefix + <kbd>n</kbd> / <kbd>p</kbd> / [number]     | Switch to next/previous/[number] pane.          |
 | prefix + <kbd>q</kbd>                    | Show pane numbers.                                     |
+| prefix + <kbd>space</kbd>                | Swap layout of panes (horizontal <==> vertical) |
+| prefix + <kbd>x</kbd>                    | Close pane (prefix + ! close other panes).      |
+| prefix + <kbd>,</kbd>                    | Rename window.                                     |
+| prefix + <kbd>&</kbd>                    | Kill window.                                    |
+| prefix + <kbd>D</kbd> (capital)          | Shows a list to choose which client to detach.  |
+| prefix + kill-session [-t id] | Take a wild guess ;)                            |
 
 ## tmux plugin manager
 
