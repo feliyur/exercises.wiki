@@ -2,9 +2,6 @@
 
 Prefix is usually <kbd>Ctrl</kbd>+<kbd>b</kbd> (or sometimes <kbd>Ctrl</kbd>+<kbd>a</kbd>).
 
-Commands starting with prefix can sometimes be run from the terminal replacing
-`prefix` with `tmux`.
-
 | Command                       | Effect                                          |
 | ----------------------------- | ----------------------------------------------- |
 | `tmux` | create new tmux session |
@@ -23,6 +20,8 @@ Commands starting with prefix can sometimes be run from the terminal replacing
 | prefix + <kbd>&</kbd>                    | Kill window.                                    |
 | prefix + <kbd>D</kbd> (capital)          | Shows a list to choose which client to detach.  |
 | prefix + kill-session [-t id] | Take a wild guess ;)                            |
+
+Some commands starting with prefix can be run from the terminal replacing `prefix` with `tmux`.
 
 ## tmux plugin manager
 
