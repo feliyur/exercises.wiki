@@ -1,4 +1,27 @@
-**tmux plugin manager**:
+## Commands
+
+Prefix is usually <kbd>ctrl</kbd>+<kbd>b</kbd> (or sometimes <kbd>ctrl</kbd>+<kbd>a</kbd>).
+
+Commands starting with prefix can sometimes be run from the terminal replacing
+`prefix` with `tmux`.
+
+| Command                       | Effect                                          |
+| ----------------------------- | ----------------------------------------------- |
+| `tmux ls` | list existing sessions  (recommendation: `alias tla=tmux ls`) |
+| `tmux attach-session -t <session id>` | attach to existing session (recommendation: `alias ta=tmux attach-session -t`) | 
+| prefix + <kbd>%</kbd>, prefix + <kbd>"</kbd> | Horizontal, vertical split pane  |
+| prefix + <kbd>c</kbd> | New window |
+| prefix + kill-session [-t id] | Take a wild guess ;)                            |
+| prefix + <kbd>D</kbd> (capital)          | Shows a list to choose which client to detach.  |
+| prefix + <kbd>x</kbd>                    | Close pane (prefix + ! close other panes).      |
+| prefix + <kbd>&</kbd>                    | Kill window.                                    |
+| prefix + <kbd>space</kbd>                | Swap layout of panes (horizontal <==> vertical) |
+| prefix + <kbd>[</kbd>                    | Switch to scroll mode (exit using q)            |
+| prefix + <kbd>,</kbd>                    | Rename window.                                     |
+| prefix + <kbd>n</kbd> / <kbd>p</kbd> / [number]     | Switch to next/previous/[number] pane.          |
+| prefix + <kbd>q</kbd>                    | Show pane numbers.                                     |
+
+## tmux plugin manager
 
 https://github.com/tmux-plugins/tpm
 
@@ -50,28 +73,7 @@ Hit `prefix + I` to fetch the plugin and source it. You should now be able to us
 
 
 
-## Commands
 
-Prefix is usually `ctrl+B` (or sometimes `ctrl+A`).
-
-Commands starting with prefix can sometimes be run from the terminal replacing
-`prefix` with `tmux`.
-
-| Command                       | Effect                                          |
-| ----------------------------- | ----------------------------------------------- |
-| `tmux ls` | list existing sessions  (recommendation: `alias tla=tmux ls`) |
-| `tmux attach-session -t <session id>` | attach to existing session (recommendation: `alias ta=tmux attach-session -t`) | 
-| prefix + <kbd>%</kbd>, prefix + <kbd>"</kbd> | Horizontal, vertical split pane  |
-| prefix + <kbd>c</kbd> | New window |
-| prefix + kill-session [-t id] | Take a wild guess ;)                            |
-| prefix + <kbd>D</kbd> (capital)          | Shows a list to choose which client to detach.  |
-| prefix + <kbd>x</kbd>                    | Close pane (prefix + ! close other panes).      |
-| prefix + <kbd>&</kbd>                    | Kill window.                                    |
-| prefix + <kbd>space</kbd>                | Swap layout of panes (horizontal <==> vertical) |
-| prefix + <kbd>[</kbd>                    | Switch to scroll mode (exit using q)            |
-| prefix + <kbd>,</kbd>                    | Rename window.                                     |
-| prefix + <kbd>n</kbd> / <kbd>p</kbd> / [number]     | Switch to next/previous/[number] pane.          |
-| prefix + <kbd>q</kbd>                    | Show pane numbers.                                     |
 
 
 [1]: https://github.com/tmux-plugins/tpm
