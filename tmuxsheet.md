@@ -59,8 +59,8 @@ Commands starting with prefix can sometimes be run from the terminal replacing
 
 | Command                       | Effect                                          |
 | ----------------------------- | ----------------------------------------------- |
-| `tmux ls` | list existing sessions |
-| `tmux attach-session -t <session id>` | attach to existing session  | 
+| `tmux ls` | list existing sessions  (recommendation: `alias tla=tmux ls`) |
+| `tmux attach-session -t <session id>` | attach to existing session (recommendation: `alias ta=tmux attach-session -t`) | 
 | prefix + <kbd>%</kbd>, prefix + <kbd>"</kbd> | Horizontal, vertical split pane  |
 | prefix + <kbd>c</kbd> | New window |
 | prefix + kill-session [-t id] | Take a wild guess ;)                            |
