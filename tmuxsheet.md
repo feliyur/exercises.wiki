@@ -59,6 +59,10 @@ Commands starting with prefix can sometimes be run from the terminal replacing
 
 | Command                       | Effect                                          |
 | ----------------------------- | ----------------------------------------------- |
+| `tmux ls` | list existing sessions |
+| `tmux attach-session -t <session id>` | attach to existing session  | 
+| prefix + <kbd>%</kbd>, prefix + <kbd>"</kbd> | Horizontal, vertical split pane  |
+| prefix + <kbd>c</kbd> | New window |
 | prefix + kill-session [-t id] | Take a wild guess ;)                            |
 | prefix + <kbd>D</kbd> (capital)          | Shows a list to choose which client to detach.  |
 | prefix + <kbd>x</kbd>                    | Close pane (prefix + ! close other panes).      |
