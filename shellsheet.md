@@ -238,6 +238,8 @@ sudo apt-get install mc
 | <kbd>Alt</kbd>+<kbd>A</kbd> | Copy the cwd of the current pane to the command line. |
 | <kbd>Ctrl</kbd>+<kbd>R</kbd> | Refresh file list in pane. |
 | <kbd>Esc</kbd>+<kbd>Tab</kbd> | Bash auto-completion. |
+| <kbd>F9</kbd> ==> Right ==> sftp link | ssh connection. Can use `~/ssh/config` hostnames |
+|<kbd>F9</kbd> ==> Options ==> Panel ==> Lynx-like motion  | Left/right arrow keys exit / enter directories. |
 
 More information about macros etc. [here](https://www.linuxcommand.org/lc3_adv_mc.php)
 
