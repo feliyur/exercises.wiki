@@ -139,7 +139,7 @@ TODO: Description
 | unzip file.zip -x a_particular_file | exclude file |
 | zip -r file.zip list of files and directories | Compresses recursively. |
 | tar -xvf | Extracts (verbose) `-C` or `--directory` destination dir |
-| tar -czvf file.tar.gz file-or-dir [-T list-of-files.txt] | Compresses (-c) using gzip to file (-f). Recurses into directories by default. |
+| tar -czvf file.tar.gz file-or-dir [-T list-of-files.txt] | Compresses (-c) using gzip to file (-f). Recurses into directories by default (prevent with `--no-recursion`). |
 | 7z x file | Extracts. Need to `sudo apt-get install p7zip-full` to get 7z. |
 
 ### PDF Files
