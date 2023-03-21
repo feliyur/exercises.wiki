@@ -256,3 +256,13 @@ Docs here: https://linux.die.net/man/1/setfacl
 chmod g+rwxs
 setfacl -m d:g::rwx
 ```
+
+### GPUs 
+
+| | |
+| --- | --- |
+| `nvidia-smi` | List gpu usage and processes. Good to combine with `watch -n` for continuous status.  |
+| `nvitop` / `nvtop` | Top command for nvidia gpus. Can install using python pip |
+| `sudo fuser -v /dev/nvidia*` | List all processes taking up the gpu. Without sudo will list just processes for the current user. |
+| | |
+
