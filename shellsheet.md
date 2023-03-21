@@ -262,9 +262,8 @@ setfacl -m d:g::rwx
 | | |
 | --- | --- |
 | `nvidia-smi` | List gpu usage and processes. Good to combine with `watch -n` for continuous status.  |
-| `nvidia-smi -L` | List gpu devices. (Other useful flags)[1]. |
+| `nvidia-smi -L` | List gpu devices. [Other useful flags][1]. |
 | `nvitop` / `nvtop` | Top command for nvidia gpus. Can install using python pip |
 | `sudo fuser -v /dev/nvidia*` | List all processes taking up the gpu. Without sudo will list just processes for the current user. |
-| | |
 
 [1]: https://nvidia.custhelp.com/app/answers/detail/a_id/3751/~/useful-nvidia-smi-queries
