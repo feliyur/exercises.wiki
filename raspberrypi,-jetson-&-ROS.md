@@ -5,11 +5,13 @@
 sudo dd if=<input image>.img of=/dev/<SD card device> bs=1M
 ```
 
-### Backup
+#### Backup
 
 ```
 ssh pi "sudo dd if=/dev/mmcblk0 bs=1M | gzip -" | dd of=~/Desktop/pibackup.gz
 ```
+
+to see progress, use either `pv` command (might need to install), or `dd ... status=progress` option.
 
 ## Reset Raspbian password
 
