@@ -11,7 +11,7 @@ sudo dd if=<input image>.img of=/dev/<SD card device> bs=1M
 ssh pi "sudo dd if=/dev/mmcblk0 bs=1M | gzip -" | dd of=~/Desktop/pibackup.gz
 ```
 
-to see progress, use either `pv` command (might need to install), or `dd ... status=progress` option.
+to see progress, use either `pv` command (might need to install), or `dd ... status=progress` option. See [here](https://askubuntu.com/questions/215505/how-do-you-monitor-the-progress-of-dd).
 
 ## Reset Raspbian password
 
@@ -45,4 +45,4 @@ Correctly copy entire tree, e.g. rootfs
 `cp -ax <src> <tgt>`
 
 Kill all processes using a given port
-`fuser -k /dev/ttyUSB9`
+`fuser -kv /dev/ttyUSB9`
