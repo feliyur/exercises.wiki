@@ -43,6 +43,21 @@
 
 Full [docs here](https://git-scm.com/docs/git-worktree).
 
+Create a bare-bones repository (required for using worktree):
+```
+git clone --bare /path/to/repo
+```
+**Convert an existing repository to bare-bones:**
+(taken from [here][2]).
+```
+cd repo
+mv .git ../repo.git # renaming just for clarity
+cd ..
+rm -fr repo
+cd repo.git
+git config --bool core.bare true
+```
+
 #### git submodule
 TODO. 
 
@@ -189,3 +204,4 @@ Then restart shell.
 | Submodule in detached head state | Normal behavior - submodule by default does checkout of a particular commit. [See excellent explanation and solution here][1]. |
 
 [1]: https://stackoverflow.com/a/55570998/2131957
+[2]: https://stackoverflow.com/questions/45491328/git-add-a-worktree-from-existing-remote-branch
