@@ -266,4 +266,14 @@ setfacl -m d:g::rwx
 | `nvitop` / `nvtop` | Top command for nvidia gpus. Can install using python pip |
 | `sudo fuser -v /dev/nvidia*` | List all processes taking up the gpu. Without sudo will list just processes for the current user. |
 
+## Ubuntu tweaks
+
+### LTS 22.04 show trash on desktop instead of dock
+
+``` bash
+gsettings set org.gnome.shell.extensions.ding show-trash true
+gsettings set org.gnome.shell.extensions.dash-to-dock show-trash false
+```
+
+
 [1]: https://nvidia.custhelp.com/app/answers/detail/a_id/3751/~/useful-nvidia-smi-queries
