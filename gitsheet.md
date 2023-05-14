@@ -37,7 +37,7 @@
 
 |                                                                         |                               |
 | ----------------------------------------------------------------------- | ----------------------------- |
-| `git worktree add [--checkout] [-b <new-branch>] <path> [<commit-ish>]` | Add folder with tracked repo. For nonexisting use `add --track -b <branch> <path> <remote>/<branch>` |
+| `git worktree add [--checkout] [-b <new-branch>] <path> [<commit-ish>]` | Add folder with tracked repo. For nonexisting branch use `add --track -b <branch> <path> <remote>/<branch>` |
 | `git worktree list`                                                     |                               |
 | `git worktree remove <directory>`                                       |                               |
 
