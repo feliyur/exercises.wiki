@@ -37,9 +37,15 @@
 
 |                                                                         |                               |
 | ----------------------------------------------------------------------- | ----------------------------- |
-| `git worktree add [--checkout] [-b <new-branch>] <path> [<commit-ish>]` | Add folder with tracked repo. For nonexisting branch use `add --track -b <branch> <path> <remote>/<branch>` |
+| `git worktree add [--checkout] [-b <new-branch>] <path> [<commit-ish>]` | Add folder with tracked repo. |
 | `git worktree list`                                                     |                               |
 | `git worktree remove <directory>`                                       |                               |
+
+To create a new branch within a worktree, do 
+```
+git branch --track <new branch>   # Optionally: <origin branch>
+git worktree add <new branch> <remote branch>
+```
 
 Full [docs here](https://git-scm.com/docs/git-worktree).
 
