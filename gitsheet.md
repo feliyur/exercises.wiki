@@ -208,6 +208,7 @@ Then restart shell.
 | `remote: error: refusing to update checked out branch: ???? <br />remote: error: By default, updating the current branch in a non-bare repository<br />remote: is denied, because it will make the index and work tree inconsistent<br />remote: with what you pushed, and will require 'git reset --hard' to match<br />remote: the work tree to HEAD.` | Cannot push to a branch that is checked out in push target. Switch target to another branch, or use a bare repo. |
 | git for windows does not work with powershell out of the box | Run `$Env:GIT_SSH=$((Get-Command -Name ssh).Source)` or set `GIT_SSH` env var accordingly for a permanent fix. |
 | Submodule in detached head state | Normal behavior - submodule by default does checkout of a particular commit. [See excellent explanation and solution here][1]. |
+| Authentication problems on Windows 10 and later | check Windows "Credential Manager", git might use it by default to store credentials. Can disable. | 
 
 [1]: https://stackoverflow.com/a/55570998/2131957
 [2]: https://stackoverflow.com/questions/45491328/git-add-a-worktree-from-existing-remote-branch
