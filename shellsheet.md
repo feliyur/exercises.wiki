@@ -22,13 +22,14 @@
 | Location of config/permissions on Ubuntu | `/etc/sudoers`, `/etc/groups` |
 | Show storage devices and UUID | `lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,UUID` |
 | Execute monitoring command every n seconds | `watch -n <sec> <command> <command args>` |
-| Compute directory size, show filesystem info. | `du`, `df` |
+| Compute directory size, show filesystem info. | `du`, `df`, `ncdu` |
 | Get / change hostname | `hostname` to get, `sudo hostnamectl set-hostname` to set (or `sudo` edit `/etc/hostname`) |
 | Get ip address | `ifconfig -a` old style. New: `ip address`. |
 | Who is logged on | `who -H`, `who -u`, `w`, `users`, `ps au` the latter shows processes for each user. |
 | Processes info | `ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem \| head` |
 | Copy symlink | `cp -R --preserve=links` |
 | Clean up system logs | `sudo journalctl --vacuum-size=100M` |
+
 
 
 
