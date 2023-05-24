@@ -18,7 +18,7 @@ https://<nas id>.quickconnect.to/webapi/query.cgi?api=SYNO.API.Info&version=1&me
 Login request:
 
 ``` bash
-https://<nas id>.quickconnect.to/webapi/query.cgi?api=SYNO.API.Auth&version=3&method=login&account=kradards&passwd=Kradar2022&session=FileStation&format=cookie
+https://<nas id>.quickconnect.to/webapi/query.cgi?api=SYNO.API.Auth&version=3&method=login&account=<username>&passwd=<password>&session=FileStation&format=cookie
 ```
 
 
