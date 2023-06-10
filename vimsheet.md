@@ -107,6 +107,12 @@ curl -fLo ~/.vim/colors/github.vim --create-dirs https://raw.githubusercontent.c
 
 [(Much) more details on stackoverflow][3].
 
+## Troubleshooting 
+
+| | |
+| --- | --- |
+| In terminator, can't copy text when editing with vim | Use `set mouse=v` in vim command mode or inside `.vimrc`. |
+
 [1]: https://stackoverflow.com/questions/2054627/how-do-i-change-tab-size-in-vim
 [2]: https://www.linux.com/training-tutorials/vim-tips-basics-search-and-replace/
 [3]: https://stackoverflow.com/questions/2019281/load-different-colorscheme-when-using-vimdiff
