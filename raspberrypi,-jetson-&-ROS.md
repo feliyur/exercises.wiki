@@ -17,9 +17,17 @@ to see progress, use either `pv` command (might need to install), or `dd ... sta
 
 Instructions taken [from here](https://www.xfelix.com/2019/08/how-to-reset-raspbian-forgotten-password-if-you-still-have-ssh-login/).
 
-Password is stored in `/etc/shadow` file. Removing user's `pi` password then running `sudo pi` will allow to change it without inputting the old one. 
+Password is stored in `/etc/shadow` file. Removing user's `pi` password then running `sudo pi` will allow to change it without inputting the old one. **Just delete the password, not the entire line!** like so: 
+
+pi:~~$wjeg2hgojglaghlkhj0349guoihdajsdgjo39jfjalajgljg~~:17178:0:99999:7:::
 
 more options [here](https://raspberrytips.com/forgot-raspberry-pi-password/)
+(tl; dr: either `raspi-config` from command line, or edit password in configuration GUI). 
+
+Can remove need for password by editing `/etc/passwd` file, deleting "x" for authentication:
+E.g. change `pi:x:1000:1000:,,,:/home/pi:/bin/bash` into `pi::1000:1000:,,,:/home/pi:/bin/bash`
+
+If any file got corrupted can fix by re-connecting the SD card to a working linux machine, then mounting it locally and making required fixes to the files.
 
 ## ROS 1
 
