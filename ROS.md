@@ -9,6 +9,7 @@
 | `rostopic echo TOPIC [-b bagfile] [-n num_messages]`| |  
 | `rosbag record TOPIC1 [TOPIC2 TOPIC3 ...] -l<NUM> -O <output_name.bag>` | Record NUM messages on each topic. | 
 | `rosrun rqt_reconfigure rqt_reconfigure` | Dynamic configure parameters. | 
+| `export ROS_MASTER_URI=http://192.168.1.158:11311` | Set URI of roscore |
 
 
 ### Utils
