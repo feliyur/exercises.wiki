@@ -29,6 +29,9 @@
 | Processes info | `ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem \| head` |
 | Copy symlink | `cp -R --preserve=links` |
 | Clean up system logs | `sudo journalctl --vacuum-size=100M` |
+| Find and delete empty directories | `find /path/to/directory -type d -empty -delete` |
+| Find and filter files | `find /path/to/directory -type [f,d] -name 'supports wildcards'` | 
+| List contents recursively | `tree [-L <max depth>]` | 
 
 
 
