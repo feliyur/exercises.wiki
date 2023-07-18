@@ -6,7 +6,7 @@ Prefix is usually <kbd>Ctrl</kbd>+<kbd>b</kbd> (or sometimes <kbd>Ctrl</kbd>+<kb
 | ----------------------------- | ----------------------------------------------- |
 | `tmux` | create new tmux session |
 | prefix + <kbd>d</kbd>           | Detach from session  |
-| `tmux ls` | list existing sessions  (recommendation: `alias tla=tmux ls`) |
+| `tmux ls` | list existing sessions  (recommendation: `alias tls=tmux ls`) |
 | `tmux attach-session -t <session id>` | attach to existing session (recommendation: `alias ta=tmux attach-session -t`) | 
 | prefix + <kbd>%</kbd>, prefix + <kbd>"</kbd> | Horizontal, vertical split pane  |
 | prefix + <kbd>&#8592;</kbd>, <kbd>&#8593;</kbd>, <kbd>&#8594;</kbd>, <kbd>&#8595;</kbd> | Switch to a different pane.  |
