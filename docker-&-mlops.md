@@ -28,7 +28,9 @@ docker run hello-world
 to check if can run docker without sudo.
 
 ## nvidia container toolkit
-Taken from [here](https://saturncloud.io/blog/how-to-install-pytorch-on-the-gpu-with-docker/).
+Taken from [here](https://saturncloud.io/blog/how-to-install-pytorch-on-the-gpu-with-docker/). 
+
+First - make sure that nvidia driver is installed and recognizes the gpu (e.g. by running `nvidia-smi`). 
 
 ``` bash
 $ distribution=$(. /etc/os-release;echo  $ID$VERSION_ID)  
@@ -38,7 +40,35 @@ $ curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add -
 $ curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | sudo tee /etc/apt/sources.list.d/nvidia-docker.list
 ```
 
+Install nvidia-docker2:
 
+```
+apt-get update
+apt-get install -y nvidia-docker2
+sudo systemctl restart docker
+```
+
+Run a base image
+```
+docker run -it --gpus all nvidia/cuda:11.0.3-base-ubuntu20.04 nvidia-smi
+```
+
+Image alternatives:
+- base: minimal option with essential cuda runtime
+- runtime: more fully-featured option that includes the CUDA math libraries and NCCL for cross-GPU communication
+- devel: everything from runtime as well as headers and development tools for creating custom CUDA images
+
+Can then use the image as the base in the dockerfile
+``` docker
+FROM nvidia/cuda:11.4.0-base-ubuntu20.04
+RUN apt update
+RUN apt-get install -y python3 python3-pip
+RUN pip install tensorflow-gpu
+COPY tensor-code.py .
+ENTRYPONT ["python3", "tensor-code.py"]
+```
+
+If need to use a different base, can manually add cuda support, see link above. 
 
 # Cleaml
 
