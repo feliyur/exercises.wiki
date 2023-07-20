@@ -27,6 +27,18 @@ docker run hello-world
 ```
 to check if can run docker without sudo.
 
+## nvidia container toolkit
+Taken from [here](https://saturncloud.io/blog/how-to-install-pytorch-on-the-gpu-with-docker/).
+
+``` bash
+$ distribution=$(. /etc/os-release;echo  $ID$VERSION_ID)  
+
+# NOTE: apt-key is deprecated and will produce a warning as of Ubuntu 22.04. Will need to modify this to use gpg command instead
+$ curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add -  
+$ curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+```
+
+
 
 # Cleaml
 
