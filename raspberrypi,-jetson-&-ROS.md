@@ -79,6 +79,44 @@ Source: [this tutorial](https://www.tomshardware.com/how-to/stream-live-video-ra
 To reduce disconnects, can try to add `--rtsp-timeout 10 --h264-fps=12` arguments to `cvlc`. Make sure that `fps` argument to `raspivid` matches that of `cvlc`, i.e. number of frames produced matches the number consumed.
 
 
+## Jetson
+
+### Make VNC remotely available
+
+```
+sudo vim /usr/share/glib-2.0/schemas/org.gnome.Vino.gschema.xml
+```
+
+Add key:
+```
+<key name='enabled' type='b'>
+    <summary>Enable remote access to the desktop</summary>
+    <description>
+        If true, allows remote access to the desktop via the RFB protocol. Users on remote machines may then connect to the desktop using a VNC viewer.
+    </description>
+    <default>true</default>
+</key>
+```
+Save and re-compile schemas:
+```
+sudo glib-compile-schemas /usr/share/glib-2.0/schemas
+```
+Now "Desktop Sharing" panel should have stopped. Open the app and tick checkboxes to allow access.
+
+Alternatively (or if the above still doesn't work), using the command line:
+```
+export DISPLAY=:0
+gsettings set org.gnome.Vino enabled true
+gsettings set org.gnome.Vino prompt-enabled false
+gsettings set org.gnome.Vino require-encryption false
+/usr/lib/vino/vino-server
+```
+Should launch and start listening now. Can verify that server is listening using
+```
+netstat -tuln
+```
+and look for LISTENING on port 5900 or 5901 which are the default VNC ports. 
+
 
 ## Tricks
 
