@@ -88,6 +88,15 @@ RemoteCommand cd /home/katya/yuri; exec /bin/bash
 
 `.ssh/config` file permissions need to be `644`. 
 
+### Change hostname
+
+Taken from [here](https://www.cyberciti.biz/faq/ubuntu-change-hostname-command/).
+``` bash
+sudo vim /etc/hostname
+sudo vim /etc/hosts
+sudo reboot
+```
+
 #### Scan network
 
 The `nmap` utility scans for open ports, e.g. 
