@@ -88,6 +88,11 @@ RemoteCommand cd /home/katya/yuri; exec /bin/bash
 
 `.ssh/config` file permissions need to be `644`. 
 
+#### Deal with connection drops
+
+ssh connection parameters can be configured in /etc/ssh/sshd_config (globally) and in the $HOME/.ssh/config (per host). 
+In particular, look at {Server,Client}Alive intervals which control how a connection is maintained alive. 
+
 ### Change hostname
 
 Taken from [here](https://www.cyberciti.biz/faq/ubuntu-change-hostname-command/).
