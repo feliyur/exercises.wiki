@@ -32,6 +32,7 @@
 | Find and delete empty directories | `find /path/to/directory -type d -empty -delete` |
 | Find and filter files | `find /path/to/directory -type [f,d] -name 'supports wildcards'` | 
 | List contents recursively | `tree [-L <max depth>]` | 
+| Set a timeout for a blocking command | `timeout <n_seconds> <command and arguments>` e.g. `timeout 100 ssh <host>` will close the ssh connection after 100 seconds. |
 
 
 
