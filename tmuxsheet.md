@@ -1,3 +1,5 @@
+Tmux terms: each machine can run multiple tmux **sessions**. Each session can have multiple **windows** ("tabs"). Each window can be split to multiple **panes**. 
+
 ## Commands
 
 Prefix is usually <kbd>Ctrl</kbd>+<kbd>b</kbd> (or sometimes <kbd>Ctrl</kbd>+<kbd>a</kbd>).
