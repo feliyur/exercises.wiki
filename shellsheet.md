@@ -33,6 +33,7 @@
 | Find and filter files | `find /path/to/directory -type [f,d] -name 'supports wildcards'` | 
 | List contents recursively | `tree [-L <max depth>]` | 
 | Set a timeout for a blocking command | `timeout <n_seconds> <command and arguments>` e.g. `timeout 100 ssh <host>` will close the ssh connection after 100 seconds. |
+| Format a partition to ext4 | `sudo mkfs.ext4 /dev/nvme0n1` |
 
 
 
