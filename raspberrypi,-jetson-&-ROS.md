@@ -123,6 +123,8 @@ netstat -tuln
 ```
 and look for LISTENING on port 5900 or 5901 which are the default VNC ports. 
 
+### Backup and restore
+https://docs.nvidia.com/jetson/archives/l4t-archived/l4t-3261/index.html#page/Tegra%20Linux%20Driver%20Package%20Development%20Guide/flashing.html#wwpID0E06P0HA
 
 ## Tricks
 
