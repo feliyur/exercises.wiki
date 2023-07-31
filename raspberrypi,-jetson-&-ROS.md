@@ -81,6 +81,11 @@ To reduce disconnects, can try to add `--rtsp-timeout 10 --h264-fps=12` argument
 
 ## Jetson
 
+### Boot from SSD
+
+http://www.yahboom.net/study/Jetson-TX2-NX
+https://www.waveshare.com/wiki/JETSON_NANO_TX2_NX
+
 ### Make VNC remotely available
 
 ```
