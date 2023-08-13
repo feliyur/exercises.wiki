@@ -68,7 +68,7 @@ COPY tensor-code.py .
 ENTRYPONT ["python3", "tensor-code.py"]
 ```
 
-If need to use a different base, can manually add cuda support, see link above. 
+If need to use a different base, can manually add cuda support, see link above / https://stackoverflow.com/questions/25185405/using-gpu-from-a-docker-container/64422438#64422438
 
 # Cleaml
 
