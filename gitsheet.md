@@ -13,6 +13,7 @@
 | `git show`                          | Show current commit info                                    |
 | `git mergetool`                     | Merge conflict (see config section on choosing mergetool)   |
 | `git difftool <commit> -- <path>`   | Show diff and merge w.r.t. commit                           |
+| `git reset --hard <commit id>` | Reset HEAD pointer to a previous commit, discarding changes (`--soft` keeps changes). `push -f` does the action remotely, e.g. undoes commits. |
 
 #### git branch
 |                         |                                                                           |
