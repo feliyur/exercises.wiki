@@ -235,6 +235,29 @@ prefix = right alt
 
 Also see [here](https://cheatography.com/davechild/cheat-sheets/ubuntu-compose-key-combinations/)
 
+### Bash command completion
+
+Example
+
+```
+conda-workon() {
+        module load conda; conda activate "$1"
+}
+
+_conda-workon_completions()
+{
+        if [ "${#COMP_WORDS[@]}" != "2" ]; then
+        return
+        fi
+
+        COMPREPLY=(`ls $HOME/.conda/envs`)
+}
+
+complete -F '_conda-workon_completions' 'conda-workon'
+```
+
+[See here](https://opensource.com/article/18/3/creating-bash-completion-script)
+
 ### Libraries installations
 ```
 sudo apt install libopencv-dev 
