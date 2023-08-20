@@ -256,6 +256,8 @@ _conda-workon_completions()
 complete -F '_conda-workon_completions' 'conda-workon'
 ```
 
+To enable for all users, add the completion script into `/etc/bash_completion.d/`
+
 [See here](https://opensource.com/article/18/3/creating-bash-completion-script)
 
 ### Libraries installations
