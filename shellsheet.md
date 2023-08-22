@@ -139,7 +139,7 @@ TODO: Description
 | | |
 | --- | --- |
 | `fail2ban` | Service to block repeated accesses to computer/server. |
-| `imagemagick` | Set of cli tools for manipulation of images. |
+| `imagemagick` | Set of cli tools for manipulation of images. In particular, `convert` converts formats and transforms, `display` opens image in a display window. |
 | `diffuse` | Graphical comparison allowing manual alignment |
 | `pdftk` | Set of cli tools for dealing with pdfs |
 | `xclip` | Allows to redirect programs output to clipboard |
@@ -149,6 +149,7 @@ TODO: Description
 | `htop`, `glances` | Display system resources / status. glances can be installed as a python package. [Glances reference](https://glances.readthedocs.io/en/latest/cmds.html#interactive-commands). | 
 | `iotop` | Display I/O system resources (`glances` does this as well). `iotop -oPa` |
 | `timeshift` | Does automatic system backups. Can be configured via shell through `/etc/timeshift.json`. |
+| `eog` | "Eye of GNOME", displays images. |
 
 ### Archive Files
 | | |
