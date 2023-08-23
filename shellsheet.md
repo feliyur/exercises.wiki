@@ -251,7 +251,8 @@ _conda-workon_completions()
         return
         fi
 
-        COMPREPLY=(`ls $HOME/.conda/envs`)
+        envs_options="`ls $HOME/.conda/envs`"
+        COMPREPLY=($(compgen -W "${envs_options}" "${COMP_WORDS[1]}"))
 }
 
 complete -F '_conda-workon_completions' 'conda-workon'
