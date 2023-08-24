@@ -274,6 +274,8 @@ sudo apt install libpcl-dev
 sudo apt-get install mc
 ```
 
+Can choose Lynx-like motion in Options (F9) -> Panel options,
+
 | | | 
 | --- | --- |
 | `mc -x` | start with mouse |
@@ -286,7 +288,7 @@ sudo apt-get install mc
 | <kbd>Ctrl</kbd>+<kbd>R</kbd> | Refresh file list in pane. |
 | <kbd>Esc</kbd>+<kbd>Tab</kbd> | Bash auto-completion. |
 | <kbd>F9</kbd> ==> Right ==> sftp link | ssh connection. Can use `~/ssh/config` hostnames |
-|<kbd>F9</kbd> ==> Options ==> Panel ==> Lynx-like motion  | Left/right arrow keys exit / enter directories. |
+|<kbd>F9</kbd> ==> Options ==> Panel ==> Lynx-like motion  | Left/right arrow keys exit / enter directories. To naje default set `navigate_with_arrows=true` in `$HOME/.config/mc/ini`. |
 
 More information about macros etc. [here](https://www.linuxcommand.org/lc3_adv_mc.php)
 
