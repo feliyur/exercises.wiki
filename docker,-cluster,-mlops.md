@@ -82,4 +82,20 @@ pip install clearml
 clearml-init
 ```
 
+# LSF
 
+| | |
+| --- | --- |
+| bsub | |
+| bjobs | List user jobs. `bjobs -l <job id>` display details about job. |
+| bkill | |
+| battach <job id> | |
+| blimits -u <username> | | 
+
+## Modules 
+
+| command | module | description | 
+| --- | --- | --- |
+| `iquota` | `quota` | |
+| `ncdu` | | |
+| `mc`, `tmux` | | | 
