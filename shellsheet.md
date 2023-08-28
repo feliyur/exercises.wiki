@@ -34,9 +34,16 @@
 | List contents recursively | `tree [-L <max depth>]` | 
 | Set a timeout for a blocking command | `timeout <n_seconds> <command and arguments>` e.g. `timeout 100 ssh <host>` will close the ssh connection after 100 seconds. |
 | Format a partition to ext4 | `sudo mkfs.ext4 /dev/nvme0n1` |
-| Search back in shell command history | <kbd>Ctrl</kbd>+<kbd>r</kbd>. `!<command prefix>` executes last command starting with prefix. `history` shows command history. |
 
 
+## Navigate Shell History
+
+To search back in shell command history use <kbd>Ctrl</kbd>+<kbd>r</kbd> (this is called "reverse-i-search"). Can use <kbd>Ctrl</kbd>+<kbd>s</kbd> to search forward, but possibly need to remap an overshadowing shortcut for this key combination ("stop terminal sequence"), adding `stty stop ^J` to `.bashrc` ([see here](https://askubuntu.com/questions/60071/how-to-forward-search-history-with-the-reverse-i-search-command-ctrlr)). 
+
+`!<command prefix>` executes last command starting with prefix. `history` shows command history. 
+
+
+## Edit fstab
 
 
 Safe fstab line:
