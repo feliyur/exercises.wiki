@@ -17,11 +17,12 @@ Prefix is usually <kbd>Ctrl</kbd>+<kbd>b</kbd> (or sometimes <kbd>Ctrl</kbd>+<kb
 | prefix + <kbd>[</kbd>                    | Switch to scroll mode (exit using q)            |
 | prefix + <kbd>q</kbd>                    | Show pane numbers.                                     |
 | prefix + <kbd>space</kbd>                | Swap layout of panes (horizontal <==> vertical) |
-| prefix + <kbd>x</kbd>                    | Close / kill pane (prefix + ! close other panes). (`kill-pane`).      |
+| prefix + <kbd>x</kbd>                    | Close / kill pane (`kill-pane` command).      |
 | prefix + <kbd>,</kbd>                    | Rename window.                                     |
 | prefix + <kbd>&</kbd>                    | Kill window.                                    |
 | prefix + <kbd>D</kbd> (capital)          | Shows a list to choose which simultaneously attached client to detach.  |
 | prefix + kill-session [-t id] | Take a wild guess ;)                            |
+| prefix + <kbd>!</kbd>                    | Break pane into a new window. |
 
 Some commands starting with prefix can be run from the terminal replacing `prefix` with `tmux`.
 
