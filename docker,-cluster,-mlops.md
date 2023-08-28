@@ -89,7 +89,7 @@ clearml-init
 | `bsub` | Submit job |
 | `bjobs` | List user jobs. `bjobs -l <job id>` display details about job. |
 | `bkill` | |
-| `battach <job id>` | |
+| `battach -L /bin/bash <job id>` | |
 | `blimits -u <username>` | | 
 | `bqueues`, `qstat` | |
 
