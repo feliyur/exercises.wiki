@@ -91,7 +91,7 @@ clearml-init
 | `bkill` | |
 | `battach <job id>` | |
 | `blimits -u <username>` | | 
-| `bqueues` | |
+| `bqueues`, `qstat` | |
 
 ## Modules 
 
@@ -99,4 +99,4 @@ clearml-init
 | --- | --- | --- |
 | `iquota` | `quota` | |
 | `ncdu` | | |
-| `mc`, `tmux` | | | 
+| `mc`, `tmux`, `boost`, `cuda`, `conda` | | | 
