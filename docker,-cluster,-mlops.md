@@ -97,6 +97,6 @@ clearml-init
 
 | command | module | description | 
 | --- | --- | --- |
-| `iquota` | `quota` | |
+| `iquota`, `quota_advisor` | `quota` | |
 | `ncdu` | | |
 | `mc`, `tmux`, `boost`, `cuda`, `conda` | | | 
