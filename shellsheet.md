@@ -151,13 +151,14 @@ TODO: Description
 | `diffuse` | Graphical comparison allowing manual alignment |
 | `pdftk` | Set of cli tools for dealing with pdfs |
 | `xclip` | Allows to redirect programs output to clipboard |
-| `jq` | command-line json manipulation |
+| `jq`, `yq` | command-line json / yaml parsing respectively |
 | `curl`, `wget` | download files. Syntax: `wget url -O filename`, `curl url -o filename`. <br />Curl writes to stdout by default. |
 | `tmux`, `screen` | Terminal multiplexers. Allow to run programs persistently without being connected. [tmux cheatsheet](https://github.com/feliyur/exercises/wiki/tmuxsheet), [screen cheatsheet](https://gist.github.com/jctosta/af918e1618682638aa82)|
 | `htop`, `glances` | Display system resources / status. glances can be installed as a python package. [Glances reference](https://glances.readthedocs.io/en/latest/cmds.html#interactive-commands). | 
 | `iotop` | Display I/O system resources (`glances` does this as well). `iotop -oPa` |
 | `timeshift` | Does automatic system backups. Can be configured via shell through `/etc/timeshift.json`. |
 | `eog` | "Eye of GNOME", displays images. |
+| `shuf` | Shuffles lines of input. Alternatively, can use perl: `cat file1 file2 | perl -MList::Util=shuffle -wne 'print shuffle <>;'`, taken [from here](https://stackoverflow.com/questions/17578873/randomly-shuffling-lines-in-linux-bash). |
 
 ### Archive Files
 | | |
