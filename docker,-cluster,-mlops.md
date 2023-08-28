@@ -86,11 +86,11 @@ clearml-init
 
 | | |
 | --- | --- |
-| bsub | |
-| bjobs | List user jobs. `bjobs -l <job id>` display details about job. |
-| bkill | |
-| battach <job id> | |
-| blimits -u <username> | | 
+| `bsub` | Submit job |
+| `bjobs` | List user jobs. `bjobs -l <job id>` display details about job. |
+| `bkill` | |
+| `battach <job id>` | |
+| `blimits -u <username>` | | 
 
 ## Modules 
 
