@@ -158,7 +158,7 @@ TODO: Description
 | `iotop` | Display I/O system resources (`glances` does this as well). `iotop -oPa` |
 | `timeshift` | Does automatic system backups. Can be configured via shell through `/etc/timeshift.json`. |
 | `eog` | "Eye of GNOME", displays images. |
-| `shuf` | Shuffles lines of input. Alternatively, can use perl: `cat file1 file2 | perl -MList::Util=shuffle -wne 'print shuffle <>;'`, taken [from here](https://stackoverflow.com/questions/17578873/randomly-shuffling-lines-in-linux-bash). |
+| `shuf` | Shuffles lines of input. Alternatively, can use perl: `cat file1 file2 \| perl -MList::Util=shuffle -wne 'print shuffle <>;'`, taken [from here](https://stackoverflow.com/questions/17578873/randomly-shuffling-lines-in-linux-bash). |
 
 ### Archive Files
 | | |
