@@ -91,6 +91,7 @@ clearml-init
 | `bkill` | |
 | `battach <job id>` | |
 | `blimits -u <username>` | | 
+| `bqueues` | |
 
 ## Modules 
 
