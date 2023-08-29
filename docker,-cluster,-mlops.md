@@ -87,7 +87,7 @@ clearml-init
 | | |
 | --- | --- |
 | `bsub` | Submit job. Can either provide full arguments or a `.bsub` script file. |
-| `bjobs` | List user jobs. `bjobs -l <job id>` display details about job. |
+| `bjobs` | List user jobs. `bjobs -l <job id>` display details about job. Use `-w` or `-W` for untruncated output. |
 | `bkill -l <job id>` | Kill job |
 | `battach -L /bin/bash <job id>` | Attach to running interactive session. |
 | `blimits -u <username>` | Check compute resource quota for user. | 
