@@ -100,4 +100,4 @@ clearml-init
 | --- | --- | --- |
 | `iquota`, `quota_advisor` | `quota` | |
 | `ncdu` | | |
-| `mc`, `tmux`, `boost`, `cuda`, `conda` | | | 
+| `mc`, `tmux`, `gcc`, `boost`, `cuda`, `conda` | | | 
