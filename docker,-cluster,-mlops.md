@@ -86,12 +86,13 @@ clearml-init
 
 | | |
 | --- | --- |
-| `bsub` | Submit job |
+| `bsub` | Submit job. Can either provide full arguments or a `.bsub` script file. |
 | `bjobs` | List user jobs. `bjobs -l <job id>` display details about job. |
-| `bkill` | |
-| `battach -L /bin/bash <job id>` | |
-| `blimits -u <username>` | | 
-| `bqueues`, `qstat` | |
+| `bkill -l <job id>` | Kill job |
+| `battach -L /bin/bash <job id>` | Attach to running interactive session. |
+| `blimits -u <username>` | Check compute resource quota for user. | 
+| `bqueues`, `qstat` | Shoe available queues and their running / pending job counts. |
+| `btop` | Move a pending job to top of (per user) scheduling order. |
 
 ## Modules 
 
