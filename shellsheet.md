@@ -94,6 +94,11 @@ ProxyJump pi
 To execute a remote command on connect (e.g., `cd` to some directory)
 RequestTTY yes
 RemoteCommand cd /home/katya/yuri; exec /bin/bash
+
+To avoid / reduce connection drops (especially sftp in Nautilus), on the client side, add:
+ServerAliveInterval 180
+ServerAliveCountMax 2
+(to apply to all connections can add this in system-wide ssh config, see below).
 ```
 
 `.ssh/config` file permissions need to be `644`. 
@@ -101,7 +106,7 @@ RemoteCommand cd /home/katya/yuri; exec /bin/bash
 #### Deal with connection drops
 
 ssh connection parameters can be configured in /etc/ssh/sshd_config (globally) and in the $HOME/.ssh/config (per host). 
-In particular, look at {Server,Client}Alive intervals which control how a connection is maintained alive. 
+In particular, look at {Server,Client}Alive intervals which control how a connection is maintained alive, see above.
 
 ### Change hostname
 
