@@ -23,7 +23,7 @@
 | `git branch <new name>` | create new branch                                                         |
 | `git branch -a`         | List all local and remote branches (use `-r`, `-l` for remote/local only) |
 | `git show-branch`       | List branches with extended information                                   |
-| `git branch -d`         | delete (`-D` - force delete)                                              |
+| `git branch -d`         | delete (`-D` - force delete). Use `git push <remote> --delete <branch name>` to delete remote branch.                                             |
 | `git branch <branch_name> <commit-hash>` | Create a new branch from a given commit                  |
 
 #### git remote
