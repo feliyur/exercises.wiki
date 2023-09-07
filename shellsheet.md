@@ -98,7 +98,10 @@ RemoteCommand cd /home/katya/yuri; exec /bin/bash
 To avoid / reduce connection drops (especially sftp in Nautilus), on the client side, add:
 ServerAliveInterval 180
 ServerAliveCountMax 2
-(to apply to all connections can add this in system-wide ssh config, see below).
+To apply to all connections add this under Host *, like this:
+Host *
+    ServerAliveInterval 180
+    ServerAliveCountMax 2
 ```
 
 `.ssh/config` file permissions need to be `644`. 
