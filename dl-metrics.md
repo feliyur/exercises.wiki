@@ -1,6 +1,8 @@
 
 ## KL-Divergence
 (from [Wikipedia][7])
+
+
 $$
 D_{KL}(P\lvert\rvert Q)=\mathbb{E}_{P}\left[ \log\left(\frac{P}{Q}\right)\right]
 = -\mathbb{E}_{P}\left[ \log\left(\frac{Q}{P}\right)\right] = \int_x p(x) \log\left(\frac{p(x)}{q(x)}\right) =
