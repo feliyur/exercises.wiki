@@ -18,7 +18,6 @@
 
 |  ||
 | --- | --- |
-| Add user to group | `sudo usermod -a -G groupName userName` |
 | Location of config/permissions on Ubuntu | `/etc/sudoers`, `/etc/groups` |
 | Show storage devices and UUID | `lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,UUID` |
 | Execute monitoring command every n seconds | `watch -n <sec> <command> <command args>` |
@@ -59,6 +58,24 @@ Mount ntfs filesystem:
 `UUID=F4E2C7FAE2C7BF5C  /media/Windows     ntfs   defaults,nofail,nls=utf8,umask=000,dmask=027,fmask=137,uid=1000,gid=1000,windows_names 0 0`
 
 Can use `lsblk -o NAME,MOUNTPOINT,SIZE,FSTYPE,UUID` command to list drives and found out UUID of an unmounted drive.
+
+### User Management
+
+|||
+| --- | --- | 
+| Create new user | `sudo adduser [username]` |
+| Add user to group | `sudo usermod -a -G groupName userName` |
+
+To hide a user from login screen [see here](https://askubuntu.com/questions/92349/how-do-i-hide-a-particular-user-from-the-login-screen):
+``` bash
+sudo vim /var/lib/AccountsService/users/[username]
+```
+
+Add / edit the following two lines:
+```
+[User]
+SystemAccount=true
+```
 
 ### SSH 
 
