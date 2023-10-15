@@ -42,6 +42,8 @@
 | `git worktree add [--checkout] [-b <new-branch>] <path> [<commit-ish>]` | Add folder with tracked repo. |
 | `git worktree list`                                                     |                               |
 | `git worktree remove <directory>`                                       |                               |
+| `git symbolic-ref HEAD refs/heads/mybranch` | Set currently active branch in a bare repo (worktree root). `find refs` to show existing refs. |
+
 
 To create a new branch within a worktree, do 
 ```
