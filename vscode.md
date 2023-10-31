@@ -23,3 +23,6 @@ rm stable
 ```
 
 Solution taken [from here](https://stackoverflow.com/questions/56073276/how-can-i-install-vs-code-server-manually-and-tell-vs-code-remote).
+
+## Attaching to tmux 
+https://dev.to/techspresso/tmux-and-vscode-persist-terminals-for-productivity-and-profit-2nd1
