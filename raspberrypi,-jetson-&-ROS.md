@@ -126,6 +126,14 @@ and look for LISTENING on port 5900 or 5901 which are the default VNC ports.
 ### Backup and restore
 https://docs.nvidia.com/jetson/archives/l4t-archived/l4t-3261/index.html#page/Tegra%20Linux%20Driver%20Package%20Development%20Guide/flashing.html#wwpID0E06P0HA
 
+## Configure Jetson as Hotspot
+
+1. Settings => Network => Wireless => Turn hotspot on
+2. Connections menu at the top of the desktop => Edit connections => Edit Hotspot => Wi-Fi tab => Set Mode to Hotspot (and not ad-hoc). 
+3. Connections menu again ==> Connect to hidden wi-fi network ==> connect. 
+
+Taken from https://www.youtube.com/watch?v=GAOvGAdwiHk
+
 ## Tricks
 
 Correctly copy entire tree, e.g. rootfs
