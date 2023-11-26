@@ -25,4 +25,21 @@ rm stable
 Solution taken [from here](https://stackoverflow.com/questions/56073276/how-can-i-install-vs-code-server-manually-and-tell-vs-code-remote).
 
 ## Attaching to tmux 
-https://dev.to/techspresso/tmux-and-vscode-persist-terminals-for-productivity-and-profit-2nd1
+
+1. In user settings json, add under `terminal.integrated.profiles.osx` or `terminal.integrated.profiles.ךןמוס`: 
+
+```
+"terminal.integrated.profiles.linux": {
+  //...existing profiles...
+  "tmux-shell": {
+    "path": "tmux",
+    "args": ["new-session", "-A", "-s", "vscode:${workspaceFolder}"]
+  }
+}
+```
+
+2. Set tmux as the default terminal profile: `"terminal.integrated.defaultProfile.osx": "tmux-shell"`
+
+
+
+Taken [from here](https://dev.to/techspresso/tmux-and-vscode-persist-terminals-for-productivity-and-profit-2nd1)
