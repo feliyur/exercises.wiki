@@ -73,6 +73,9 @@ TODO.
 
 Docs here https://git-scm.com/book/en/v2/Git-Tools-Submodules
 
+#### lazygit
+
+Keybindings: https://github.com/jesseduffield/lazygit/blob/master/docs/keybindings/Keybindings_en.md
 
 #### tricks
 
