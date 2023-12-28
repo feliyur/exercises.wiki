@@ -198,6 +198,12 @@ TODO: Description
 | tar -czvf file.tar.gz file-or-dir [-T list-of-files.txt] | Compresses (-c) using gzip to file (-f). Recurses into directories by default (prevent with `--no-recursion`). |
 | 7z x file | Extracts. Need to `sudo apt-get install p7zip-full` to get 7z. |
 
+### ncdu keyboard shortcuts
+| | | 
+| --- | --- |
+| <kbd>c</kbd>, <kbd>C</kbd> | Show file count, sort by file count |
+| <kbd>s</kbd> | Sort by size |
+
 ### PDF Files
 | | |
 | --- | --- |
