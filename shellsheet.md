@@ -30,9 +30,11 @@
 | Clean up system logs | `sudo journalctl --vacuum-size=100M` |
 | Find and delete empty directories | `find /path/to/directory -type d -empty -delete` |
 | Find and filter files | `find /path/to/directory -type [f,d] -name 'supports wildcards' [-maxdepth <N> -mindepth <M>]` | 
+| More complex find usage example with exec | find /path/to/directory -type d -exec chmod 770 {} \; -type f -exec chmod 660 {} \; |
 | List contents recursively | `tree [-L <max depth>]` | 
 | Set a timeout for a blocking command | `timeout <n_seconds> <command and arguments>` e.g. `timeout 100 ssh <host>` will close the ssh connection after 100 seconds. |
 | Format a partition to ext4 | `sudo mkfs.ext4 /dev/nvme0n1` |
+| Set execute permissions only to subdirectories, but not to files | `chmod -R rwX <target dir>` |
 
 
 ## Navigate Shell History
