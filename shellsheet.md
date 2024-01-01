@@ -13,9 +13,6 @@
 
 # Shellsheet
 
-## Ubuntu (Debian?) specific
-
-
 |  ||
 | --- | --- |
 | Location of config/permissions on Ubuntu | `/etc/sudoers`, `/etc/groups` |
