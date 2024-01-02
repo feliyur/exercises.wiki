@@ -101,3 +101,9 @@ clearml-init
 | `iquota`, `quota_advisor` | `quota` | |
 | `ncdu` | | |
 | `mc`, `tmux`, `gcc`, `boost`, `cuda`, `conda` | | | 
+
+## Other utilities
+
+| command | description |
+| --- | --- |
+| `/usr/lpp/mmfs/bin/mmlsquota -j <drive> --block-size G rng-gpu01` <br /> `/usr/lpp/mmfs/bin/mmlsattr -L <drive>`| Check quota |
