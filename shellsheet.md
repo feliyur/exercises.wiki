@@ -185,6 +185,7 @@ TODO: Description
 | `eog` | "Eye of GNOME", displays images. |
 | `shuf` | Shuffles lines of input. Alternatively, can use perl: `cat file1 file2 \| perl -MList::Util=shuffle -wne 'print shuffle <>;'`, taken [from here](https://stackoverflow.com/questions/17578873/randomly-shuffling-lines-in-linux-bash). |
 | `lazygit` | Command-line git gui. See git cheatsheet for keybindings. | 
+| `nl` | Adds numbering to input lines |
 
 ### Archive Files
 | | |
