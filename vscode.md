@@ -43,3 +43,11 @@ Solution taken [from here](https://stackoverflow.com/questions/56073276/how-can-
 
 
 Taken [from here](https://dev.to/techspresso/tmux-and-vscode-persist-terminals-for-productivity-and-profit-2nd1)
+
+## Troubleshooting 
+
+
+| Symptom | Solution |
+| --- | --- |
+| "XHR Failed" when using remote-ssh | Try manually installing remote server |
+| certificate errors when doing remote-ssh from windows to unix | Add `MACs hmac-sha2-512-etm@openssh.com` to host config in `.ssh/config` (locally on Windows).  |
