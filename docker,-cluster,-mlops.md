@@ -4,6 +4,7 @@
 | ---------------------- | --------------- |
 | docker run hello-world | sanity check    |
 | docker ps              | list containers |
+| docker image ls        | list images     |
 
 
 ## Run without sudo:
