@@ -11,6 +11,8 @@
 | Name / Link | Description| License |
 | --- | --- | --- |
 | [latexify](https://pypi.org/project/latexify-py/) | Compile python code into latex formulae | MIT |
+| dacite | Instantiates a dataclass object using a dictionary (apparently, recursively) | MIT |
+| dacite, easydict, addict | Attribute dict implementations in python | |
 
 
 # Datasets
