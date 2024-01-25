@@ -1,3 +1,17 @@
+# Models
+
+| Name / Link | Description| License |
+| --- | --- | --- |
+| [DepthAnythinghttps](https://arxiv.org/abs/2401.10891) | Monocular depth prediction | Apache 2.0 |
+
+
+
+# Tools
+
+| Name / Link | Description| License |
+| --- | --- | --- |
+| [latexify](https://pypi.org/project/latexify-py/) | Compile python code into latex formulae | MIT |
+
 
 # Datasets
 
