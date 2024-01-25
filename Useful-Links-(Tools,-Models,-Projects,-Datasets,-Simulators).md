@@ -72,6 +72,7 @@
 |:----------------:|:------------------------------------------------------------------------------------------------ |:-------- | --- |
 | [OmniMapper][26] | SLAM framework build on top of ROS + gtsam                                                       | MIT-like | From Henrik Christensen's group.| 
 |   [COLMAP][27]   | Structure-from-Motion (SfM) and Multi-View Stereo (MVS) pipeline (Schönberger, Pollefeys, Frahm) | BSD (Commercial) | | 
+| [Hydra](https://github.com/MIT-SPARK/Hydra) | Scene graph construction / semantic mapping. | MIT | From Luca Carlone's group |
 
 
 
