@@ -2,7 +2,7 @@
 
 | Name / Link | Description| License |
 | --- | --- | --- |
-| [DepthAnythinghttps](https://arxiv.org/abs/2401.10891) | Monocular depth prediction | Apache 2.0 |
+| [DepthAnything](https://arxiv.org/abs/2401.10891) | Monocular depth prediction | Apache 2.0 |
 
 
 
