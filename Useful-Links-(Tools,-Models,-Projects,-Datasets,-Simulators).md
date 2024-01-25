@@ -3,7 +3,6 @@
 | Name / Link | Description| License |
 | --- | --- | --- |
 | [DepthAnything](https://arxiv.org/abs/2401.10891) | Monocular depth prediction | Apache 2.0 |
-|   [COLMAP][27]   | Structure-from-Motion (SfM) and Multi-View Stereo (MVS) pipeline (Schönberger, Pollefeys, Frahm) | BSD (Commercial) |
 
 
 
@@ -68,10 +67,11 @@
 |    [Carla][29]     | Autonomous driving simulator. Reasonably realistic                                                                                                                                   | 1          |   Feb 2019    |
 |  [EuroPilot][31]   | Python interface for autonomous driving simulator, based on Euro Truck 2 (technically, captures screent output, so can be used with any game)                                        | 1          |   Feb 2019    |
 
-# Software
-|   Name \ Link    | Description                                                                                      | Updated  |
-|:----------------:|:------------------------------------------------------------------------------------------------ |:-------- |
-| [OmniMapper][26] | SLAM framework build on top of ROS + gtsam                                                       | Feb 2019 |
+# Mapping / SLAM 
+|   Name \ Link    | Description                                                                                      | License  | Note |
+|:----------------:|:------------------------------------------------------------------------------------------------ |:-------- | --- |
+| [OmniMapper][26] | SLAM framework build on top of ROS + gtsam                                                       | MIT-like | From Henrik Christensen's group.| 
+|   [COLMAP][27]   | Structure-from-Motion (SfM) and Multi-View Stereo (MVS) pipeline (Schönberger, Pollefeys, Frahm) | BSD (Commercial) | | 
 
 
 
