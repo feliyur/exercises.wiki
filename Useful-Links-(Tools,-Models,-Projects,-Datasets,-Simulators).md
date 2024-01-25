@@ -1,8 +1,9 @@
-# Models
+# Models / Paper Code
 
 | Name / Link | Description| License |
 | --- | --- | --- |
 | [DepthAnything](https://arxiv.org/abs/2401.10891) | Monocular depth prediction | Apache 2.0 |
+|   [COLMAP][27]   | Structure-from-Motion (SfM) and Multi-View Stereo (MVS) pipeline (Schönberger, Pollefeys, Frahm) | BSD (Commercial) |
 
 
 
@@ -13,6 +14,7 @@
 | [latexify](https://pypi.org/project/latexify-py/) | Compile python code into latex formulae | MIT |
 | dacite | Instantiates a dataclass object using a dictionary (apparently, recursively) | MIT |
 | easydict, addict | Attribute dict implementations in python | LGPL-v3.0, MIT respectively |
+|   [Open3D][36]   | Library for visualization and manipulation of 3D data.                                           | MIT |
 
 
 # Datasets
@@ -70,8 +72,6 @@
 |   Name \ Link    | Description                                                                                      | Updated  |
 |:----------------:|:------------------------------------------------------------------------------------------------ |:-------- |
 | [OmniMapper][26] | SLAM framework build on top of ROS + gtsam                                                       | Feb 2019 |
-|   [COLMAP][27]   | Structure-from-Motion (SfM) and Multi-View Stereo (MVS) pipeline (Schönberger, Pollefeys, Frahm) | Feb 2019 |
-|   [Open3D][36]   | Library for visualization and manipulation of 3D data.                                           | Nov 2020 |
 
 
 
