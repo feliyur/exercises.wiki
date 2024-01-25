@@ -14,6 +14,7 @@
 | dacite | Instantiates a dataclass object using a dictionary (apparently, recursively) | MIT |
 | easydict, addict | Attribute dict implementations in python | LGPL-v3.0, MIT respectively |
 |   [Open3D][36]   | Library for visualization and manipulation of 3D data.                                           | MIT |
+| [Compiler Explorer](https://godbolt.org/) | Compile and run C++ code online | |
 
 
 # Datasets
