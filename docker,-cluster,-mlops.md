@@ -29,6 +29,10 @@ docker run hello-world
 ```
 to check if can run docker without sudo.
 
+## Get graphical access using VNC
+
+http://blog.fx.lv/2017/08/running-gui-apps-in-docker-containers-using-vnc/
+
 ## nvidia container toolkit
 Taken from [here](https://saturncloud.io/blog/how-to-install-pytorch-on-the-gpu-with-docker/). 
 
