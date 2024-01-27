@@ -5,6 +5,7 @@
 | docker run hello-world | sanity check    |
 | docker ps              | list containers |
 | docker image ls        | list images     |
+| docker run -it <image-name>:<tag> | Run command prompt withing an image     |
 
 
 ## Run without sudo:
