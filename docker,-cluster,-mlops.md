@@ -99,6 +99,7 @@ clearml-init
 | `blimits -u <username>` | Check compute resource quota for user. | 
 | `bqueues`, `qstat` | Shoe available queues and their running / pending job counts. |
 | `btop` | Move a pending job to top of (per user) scheduling order. |
+| `bpeek <job id>` | view stdout from job. `-f` uses tail on the output. |
 
 ## Modules 
 
