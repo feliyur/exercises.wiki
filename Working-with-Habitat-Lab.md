@@ -1,3 +1,5 @@
+https://github.com/facebookresearch/habitat-lab
+
 ``` bash
 docker run -it --name ubvnc --gpus all -p 5901:5901 -t -i fairembodied/habitat-challenge:testing_2022_habitat_base_docker 
 ```
