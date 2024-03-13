@@ -193,14 +193,15 @@ TODO: Description
 ### Archive Files
 | | |
 | --- | --- |
-| unzip file.zip -d destination_folder | |
-| unzip -t test.zip | test if an archive is valid |
-| unzip -l file.zip | list contents |
-| unzip file.zip -x a_particular_file | exclude file |
-| zip -r file.zip list of files and directories | Compresses recursively. |
-| tar -xvf | Extracts (verbose) `-C` or `--directory` destination dir |
-| tar -czvf file.tar.gz file-or-dir [-T list-of-files.txt] | Compresses (-c) using gzip to file (-f). Recurses into directories by default (prevent with `--no-recursion`). `-h` Follows symlinks. |
-| 7z x file | Extracts. Need to `sudo apt-get install p7zip-full` to get 7z. |
+| `unzip file.zip -d destination_folder` | |
+| `unzip -t test.zip` | test if an archive is valid |
+| `unzip -l file.zip` | list contents |
+| `unzip file.zip -x a_particular_file` | exclude file |
+| `zip -r file.zip list of files and directories` | Compresses recursively. |
+| `tar -xvf` | Extracts (verbose) `-C` or `--directory` destination dir |
+| `tar -czvf file.tar.gz file-or-dir [-T list-of-files.txt]` | Compresses (-c) using gzip to file (-f). Recurses into directories by default (prevent with `--no-recursion`). `-h` Follows symlinks. | | 
+| `tar chf - RADIal/ | pv -p -s ${SIZE}k | gzip > $FS_AID_HOME/RADIal.tar.gz` | Compress with progress bar |
+| `7z x file` | Extracts. Need to `sudo apt-get install p7zip-full` to get 7z. |
 
 ### ncdu keyboard shortcuts
 | | | 
