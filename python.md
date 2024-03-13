@@ -110,6 +110,13 @@ possibly need also to set number of workers = 0 when creating the dataloader.
 | `conda env remove --name \<environment\>` | remove environment. |
 | `conda env list` | list conda environments |
 
+### Create environment in nondefault location 
+
+```
+conda create -p <path-to-directory>/envs/embodiedscan python=3.8 -y
+conda config --append envs_dirs <path-to-directory>/envs
+```
+
 ## Optuna
 
 ### Running remote
