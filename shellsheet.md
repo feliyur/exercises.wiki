@@ -154,7 +154,15 @@ To create a desktop shortuct, need to create a `.desktop` file at ~/Desktop.
 ```
 rsync --partial --progress myfile username@server:/path/to/destination
 ```
-Transfer file. `--partial` flag allows to resume an interrupted transfer.
+Transfer file. `--partial` flag allows to resume an interrupted transfer. `--remove-source-files` and `--delete` deletes source after transfer. After `--remove-source-files` directory tree is left. 
+
+| Flag | Effect |
+| --- | --- |
+| `--partial` | Allows to resume an interrupted transfer |
+| `-rP` | Shorthand for `--recursive --partial --progress` |
+| `-L` | Copy symlinks |
+| `--remove-source-files` | Remove source can be completed using `find <dir> -type d -empty -delete` |
+| `--delete` | |
 
 ```
 scp
