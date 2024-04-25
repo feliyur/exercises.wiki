@@ -111,7 +111,7 @@ or
 ProxyJump pi
 
 To execute a remote command on connect (e.g., `cd` to some directory)
-RequestTTY yes
+RequestTTY yes # or 'force'
 RemoteCommand cd /home/katya/yuri; exec /bin/bash
 
 To avoid / reduce connection drops (especially sftp in Nautilus), on the client side, add:
