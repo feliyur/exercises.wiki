@@ -38,7 +38,7 @@ Solution taken [from here](https://stackoverflow.com/questions/56073276/how-can-
 }
 ```
 
-2. Set tmux as the default terminal profile: `"terminal.integrated.defaultProfile.osx": "tmux-shell"`
+2. Set tmux as the default terminal profile: `"terminal.integrated.defaultProfile.linux": "tmux-shell"`
 
 
 
