@@ -26,7 +26,7 @@ Solution taken [from here](https://stackoverflow.com/questions/56073276/how-can-
 
 ## Attaching to tmux 
 
-1. In user settings json, add under `terminal.integrated.profiles.osx` or `terminal.integrated.profiles.ךןמוס`: 
+1. In user settings json, add under `terminal.integrated.profiles.osx` or `terminal.integrated.profiles.linux` according to remote host: 
 
 ```
 "terminal.integrated.profiles.linux": {
