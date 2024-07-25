@@ -5,7 +5,7 @@
 | `docker run hello-world` | sanity check    |
 | `docker ps [-a]`             | list containers |
 | `docker image ls`        | list images     |
-| `docker run -it \<image-name\>:\<tag\>` | Run command prompt withing an image     |
+| `docker run -it <image-name>:<tag>` | Run command prompt withing an image     |
 | `docker commit <commitid> <newimagename>` | Where commit id can be taken from `docker ps` |
 | `docker start <container name> && docker exec -it <container name> <command>` | Restart and run a command within a container |
 | `docker cp container:src_path\|host_src_path container:dest_path\|host_dest_path` | Copy files b/w host and containers |
