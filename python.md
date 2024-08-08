@@ -105,7 +105,7 @@ possibly need also to set number of workers = 0 when creating the dataloader.
 | `conda env list` | |
 | Create a `<venv dir>/etc/conda/activate.d` or `.../deactivate.d` | Can put in activate/deactivate scripts |
 | `conda clean -a` | Cleans package cache (and frees inodes). Does not happen automatically.  |
-| `conda create -n "myenv" python=3.3.0 ipython` | Create with specific python version + ipython package (for example). |
+| `conda create -n "myenv" python=3.3.0 ipython` [--clone existing_env] | Create with specific python version + ipython package (for example), optionally - copy existing environment. |
 | `conda list \<package name\>` | show information of package, like `pip show` |
 | `conda env remove --name \<environment\>` | remove environment. |
 | `conda env list` | list conda environments |
