@@ -109,6 +109,7 @@ possibly need also to set number of workers = 0 when creating the dataloader.
 | `conda list \<package name\>` | show information of package, like `pip show` |
 | `conda env remove --name \<environment\>` | remove environment. |
 | `conda env list` | list conda environments |
+| `conda activate \<directory\>` | activates conda environment |
 
 ### Create environment in nondefault location 
 
@@ -136,7 +137,13 @@ The corresponding url should look like:
 mysql://<sql database user>@127.0.0.1:<local port>/<database name>
 ```
 
-## pandas
+# Useful tools and libraries
+
+| | |
+| --- | --- | 
+| bagpy | Read rosbags |
+
+### pandas
 
 ```
 import pandas as pd
