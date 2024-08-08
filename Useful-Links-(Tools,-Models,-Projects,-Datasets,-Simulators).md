@@ -4,8 +4,6 @@
 | --- | --- | --- |
 | [DepthAnything](https://arxiv.org/abs/2401.10891) | Monocular depth prediction | Apache 2.0 |
 | [Patchwork++](https://arxiv.org/pdf/2207.11919) | Segment ground in Lidar measurement | GPL-3.0 |
-
-
 | https://timm.fast.ai/ | Library of pytorch vision models. | Apache 2.0 |
 
 
