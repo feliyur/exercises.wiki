@@ -138,7 +138,96 @@ option.set keep-going : false ;
 ```
 
 
+## Ramping up on modern C++
 
+> To ramp up on modern C++, here’s a list of key topics in order of decreasing importance:
+
+> ### 1. **Smart Pointers**
+>    - **Unique Pointer (`std::unique_ptr`)**: Ownership model, RAII (Resource Acquisition Is Initialization).
+>    - **Shared Pointer (`std::shared_ptr`)**: Reference counting, cyclic dependencies.
+>    - **Weak Pointer (`std::weak_ptr`)**: Breaking cyclic dependencies, observing shared resources.
+
+> ### 2. **Move Semantics and Rvalue References**
+>    - **Move Constructors and Move Assignment Operators**: Efficient resource transfer.
+>    - **Rvalue References (`&&`)**: Understanding the difference between lvalues and rvalues.
+>    - **Perfect Forwarding**: Using `std::forward` and universal references.
+
+> ### 3. **Lambda Expressions**
+>    - **Syntax**: Captures, parameters, and return types.
+>    - **Usage**: Inline function objects, capturing by value or reference, mutable lambdas.
+
+> ### 4. **Standard Library Containers and Algorithms**
+>    - **Containers**: Enhancements in containers like `std::vector`, `std::unordered_map`, `std::array`, `std::tuple`, and more.
+>    - **Algorithms**: Using modern algorithms like `std::for_each`, `std::find`, `std::transform`, `std::copy_if`, etc.
+>    - **Iterators**: Enhanced iterator functionality, including `std::reverse_iterator`, `std::move_iterator`.
+
+> ### 5. **Concurrency**
+>    - **Threading (`std::thread`)**: Basic threading, thread joining, detaching.
+>    - **Mutexes and Locks (`std::mutex`, `std::lock_guard`)**: Synchronization primitives, avoiding deadlock.
+>    - **Condition Variables (`std::condition_variable`)**: Synchronization between threads.
+>    - **Futures and Promises (`std::future`, `std::promise`)**: Asynchronous operations.
+>    - **Atomic Operations (`std::atomic`)**: Atomicity, lock-free programming.
+
+> ### 6. **Range-based for Loops**
+>    - Simplified looping over containers and arrays.
+
+> ### 7. **Auto Keyword**
+>    - Type inference, reduced verbosity, and improved code maintainability.
+
+> ### 8. **Initialization Enhancements**
+>    - **Uniform Initialization**: Brace-enclosed initializer lists.
+>    - **Default and Delete Functions**: Control over compiler-generated functions.
+>    - **Constructor Delegation**: Reuse of constructors within a class.
+
+> ### 9. **Type Traits and `std::type_traits`**
+>    - Compile-time type information, SFINAE (Substitution Failure Is Not An Error).
+
+> ### 10. **constexpr and consteval**
+>    - **`constexpr`**: Compile-time constant expressions, functions, and variables.
+>    - **`consteval`**: Ensuring expressions are evaluated at compile time.
+
+> ### 11. **Templates and Template Metaprogramming**
+>    - **Variadic Templates**: Handling variable numbers of template arguments.
+>    - **Template Aliases (`using`)**: Simplified template syntax.
+>    - **Template Specialization**: Partial and explicit specialization.
+>    - **Concepts (C++20)**: Constraints on template parameters for more readable error messages.
+
+> ### 12. **Modern C++ Syntax and Language Features**
+>    - **nullptr**: Null pointer constant.
+>    - **Scoped Enums (`enum class`)**: Type-safe enums.
+>    - **Delegating Constructors**: Streamlining constructor definitions.
+>    - **Inline Namespaces**: Controlling namespace versioning.
+
+> ### 13. **Error Handling with Exceptions**
+>    - **`std::exception_ptr`**: Propagating exceptions across threads.
+>    - **`std::optional` and `std::variant`**: Alternatives to error handling.
+
+> ### 14. **Filesystem Library (C++17)**
+>    - Managing files and directories in a platform-independent way using `std::filesystem`.
+
+> ### 15. **Coroutines (C++20)**
+>    - **`co_await`, `co_yield`, `co_return`**: Asynchronous and lazy evaluation using coroutines.
+
+> ### 16. **Modules (C++20)**
+>    - **Modularization**: Replacing header files with modules for better encapsulation and faster compilation.
+
+> ### 17. **Ranges (C++20)**
+>    - **`std::ranges`**: Simplified manipulation of collections, replacing conventional iterator-based approaches.
+
+> ### 18. **Networking Library (C++20)**
+>    - **Networking TS**: Basic networking primitives for TCP/IP programming.
+
+> ### 19. **Reflection (Future Standard, Experimental in C++20/23)**
+>    - **Compile-time Reflection**: Introspection capabilities for types and structures.
+
+> ### 20. **Design Patterns and Idioms in Modern C++**
+>    - **Rule of Five**: Ensuring proper resource management.
+>    - **RAII (Resource Acquisition Is Initialization)**: Automatic resource management using constructors and destructors.
+>    - **Copy-and-Swap Idiom**: Exception-safe copy and assignment.
+>    - **CRTP (Curiously Recurring Template Pattern)**: Metaprogramming technique.
+
+### Conclusion:
+Start with Smart Pointers and Move Semantics, then progress through Lambda Expressions, Concurrency, and the `auto` keyword, as these are foundational for modern C++. As you become more comfortable, explore concurrency, modern syntax, and the various new libraries introduced in C++11 and beyond.
 
 
 
