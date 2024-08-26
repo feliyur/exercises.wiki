@@ -9,12 +9,15 @@
 | `git push [-u origin branch]`       | -u flag creates remote branch. Use after e.g. checkout -b.  |
 | `git -C <directory> <command>`      | run <command> as if current directory is \<directory\>.     |
 | `git show <revision>:<file>`        | (e.g. revision=HEAD~4), outputs a previous version of file. |
-| `git pull . <local branch name>`    | pull from a local branch                                    |
 | `git show`                          | Show current commit info                                    |
+| `git show \<commit id\> [-- \<filename\>]` | Show commit changes (to filename) |
+| `git pull . <local branch name>`    | pull from a local branch                                    |
 | `git mergetool`                     | Merge conflict (see config section on choosing mergetool)   |
 | `git difftool <commit> -- <path>`   | Show diff and merge w.r.t. commit                           |
 | `git reset --hard <commit id>` | Reset HEAD pointer to a previous commit, discarding changes (`--soft` keeps changes). `push -f` does the action remotely, e.g. undoes commits. |
 | `git revert -m 1 <commit id>` | Reverts a commit, can specify a range with `..`, e.g. `<start id>..<end id>`, more [here](https://stackoverflow.com/questions/12534312/revert-a-merge-after-being-pushed) |
+| `git log --oneline --pretty=format:"%h %an %s" \<filename\>` | Lists last commits to file with committer. |
+| `git rebase -i HEAD~2` | Interactive rebase two commits back, i.e. manually pick which of the last commits to apply and in which order. | 
 
 #### git branch
 |                         |                                                                           |
