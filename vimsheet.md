@@ -23,6 +23,7 @@
 | `set foldmethod=<method>` or `set fdm=...` | For `method` one of `syntax`, `indent` [and more][8]. Fold using `za` unfold using `zo`. Fold all `zM`, unfold all `zR`, level by level `zm`, `zr`. |
 | :set paste <br/> :set nopaste <br/> :set paste! | Toggle autoindenting to allow paste text preserving spaces. Can also `set pastetoggle=<F3>` in `.vimrc` |
 | \<pane number\> <kbd>ctrl</kbd>+<kbd>w</kbd> <kbd>ctrl</kbd>+<kbd>w</kbd> | Jump to pane number (can check with `:ls`). |
+| `so <filename>` | Reload file. Use `:so $MYVIMRC` to reload configuration. |
 
 Go to definition / search word under cursor docs: https://vim.fandom.com/wiki/Go_to_definition_using_g
 
