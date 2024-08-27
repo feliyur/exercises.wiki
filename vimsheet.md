@@ -52,7 +52,16 @@ Compiled from [here][5] (also see for more commands) and [here][6]. Note that it
 | `gf` | To open file under cursor. <kbd>Ctrl</kbd>+<kbd>w</kbd>, `gf` opens file in new tab. <kbd>Ctrl</kbd>+<kbd>w</kbd>, <kbd>Ctrl</kbd>+<kbd>f</kbd> opens in horizontal split. <kbd>Ctrl</kbd>+<kbd>w</kbd>, `vgf` opens in vertical split  [Reference][9] |
 
 
-   
+#### Useful shortcuts for jumping between panes:
+add this to `~/.vimrc`
+```
+  nnoremap <C-J> <C-W>j
+  nnoremap <C-K> <C-W>k
+  nnoremap <C-H> <C-W>h
+  nnoremap <C-L> <C-W>l
+```
+
+[Source here](https://stackoverflow.com/a/16700959)
 
 ### Unicode support
 
@@ -108,6 +117,9 @@ curl -fLo ~/.vim/colors/github.vim --create-dirs https://raw.githubusercontent.c
 ```
 
 [(Much) more details on stackoverflow][3].
+
+### Default view when merging
+ The top left buffer (LOCAL) is how the file looked in your target branch (what you are merging into). The top right buffer (REMOTE) is how the file looked in your source branch (where you are merging from). The middle buffer (BASE) is the common ancestor of the two (so you can compare how the left and right versions have diverged from each other). [Source here](https://stackoverflow.com/a/14905137).
 
 ## Troubleshooting 
 
