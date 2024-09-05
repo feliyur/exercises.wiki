@@ -100,9 +100,11 @@ clearml-init
 | `bkill -l <job id>` | Kill job |
 | `battach -L /bin/bash <job id>` | Attach to running interactive session. |
 | `blimits -u <username>` | Check compute resource quota for user. | 
-| `bqueues`, `qstat` | Shoe available queues and their running / pending job counts. |
+| `bqueues [-l <queue name>]`, `qstat` | Shoe available queues and their running / pending job counts. |
 | `btop` | Move a pending job to top of (per user) scheduling order. |
 | `bpeek <job id>` | view stdout from job. `-f` attaches shows output continuously using tail. |
+| `bmgroup [-w <queue_name>]` | Show hosts queue affinity.  |
+| `bhosts` | Show hosts list |
 
 ## Modules 
 
