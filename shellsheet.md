@@ -340,6 +340,8 @@ Can choose Lynx-like motion in Options (F9) -> Panel options,
 | `%d/%f`, `%D/%F` | Refers to left dir/file and right dir/file respectively |
 | <kbd>Alt</kbd>+<kbd>I</kbd> | `cd` the other pane to the same directory as the current pane. |
 | <kbd>Alt</kbd>+<kbd>A</kbd> | Copy the cwd of the current pane to the command line. |
+| [<kbd>Alt</kbd>, <kbd>Ctrl</kbd>]+<kbd>s</kbd> | [Incremental, Forward] search |
+| <kbd>Alt</kbd>+<kbd>?</kbd> | Find file dialog |
 | <kbd>Ctrl</kbd>+<kbd>R</kbd> | Refresh file list in pane. |
 | <kbd>Esc</kbd>+<kbd>Tab</kbd> | Bash auto-completion. |
 | <kbd>F9</kbd> ==> Right ==> sftp link | ssh connection. Can use `~/ssh/config` hostnames |
