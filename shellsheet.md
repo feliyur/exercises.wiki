@@ -351,6 +351,8 @@ More information about macros etc. [here](https://www.linuxcommand.org/lc3_adv_m
 
 And [here](https://www.linode.com/docs/guides/how-to-install-midnight-commander/)
 
+And another excellent cheatsheet [here](https://gist.github.com/samiraguiar/9cd4264445545cfd459d)
+
 
 ### File Access Control Lists (ACLs)
 
