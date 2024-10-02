@@ -134,6 +134,38 @@ https://docs.nvidia.com/jetson/archives/l4t-archived/l4t-3261/index.html#page/Te
 
 Taken from https://www.youtube.com/watch?v=GAOvGAdwiHk
 
+## OctoPrint
+
+### Install and run
+https://octoprint.org/download/
+
+```
+pip install octoprint
+octoprint serve
+```
+
+### Set OctoPrint to start at startup
+Source: https://community.octoprint.org/t/setting-up-octoprint-on-a-raspberry-pi-running-raspberry-pi-os-debian/2337
+
+Create a file `/etc/systemd/system/octoprint.service` and put this into it:
+```
+[Unit]
+Description=The snappy web interface for your 3D printer
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Environment="LC_ALL=C.UTF-8"
+Environment="LANG=C.UTF-8"
+Type=exec
+User=pi
+ExecStart=/home/pi/OctoPrint/venv/bin/octoprint serve
+
+[Install]
+WantedBy=multi-user.target
+```
+
+
 ## Tricks
 
 Correctly copy entire tree, e.g. rootfs
