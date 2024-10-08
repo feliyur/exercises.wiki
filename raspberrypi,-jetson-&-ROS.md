@@ -165,6 +165,17 @@ ExecStart=/home/pi/OctoPrint/venv/bin/octoprint serve
 WantedBy=multi-user.target
 ```
 
+## Potato stuff
+
+### Signatures invalid error
+https://hub.libre.computer/t/signatures-were-invalid-expkeysig-2e5fb7fc58c58ffb/4166
+
+``` bash
+wget https://deb.libre.computer/repo/pool/main/libr/libretech-keyring/libretech-keyring_2024.05.19_all.deb
+sudo dpkg -i libretech-keyring_2024.05.19_all.deb
+sudo apt update
+```
+
 
 ## Tricks
 
