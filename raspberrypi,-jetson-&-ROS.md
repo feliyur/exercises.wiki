@@ -167,6 +167,12 @@ WantedBy=multi-user.target
 
 ## Potato stuff
 
+Config not opening: raspbian config gui does not work on lepotato, use cli `sudo raspi-config` instead. [link](https://hub.libre.computer/t/configuration-not-opening/2425)
+
+### Disable screen blanking 
+https://www.radishlogic.com/raspberry-pi/how-to-disable-screen-sleep-in-raspberry-pi/
+
+`sudo raspi-config` => Display options => Screen Blanking => No => reboot.
 ### Signatures invalid error
 https://hub.libre.computer/t/signatures-were-invalid-expkeysig-2e5fb7fc58c58ffb/4166
 
