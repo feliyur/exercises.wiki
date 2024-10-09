@@ -143,7 +143,7 @@ LimitNOFILE=1024
 [Install]
 WantedBy=multi-user.target
 ```
-then run `sudo service vinoserver start`. Can check status using `sudo service vinoserver status`.
+Enable the service using `systemctl enable vinoserver.service`, then run `sudo service vinoserver start`. Can check status using `sudo service vinoserver status`.
 
 ### Backup and restore
 https://docs.nvidia.com/jetson/archives/l4t-archived/l4t-3261/index.html#page/Tegra%20Linux%20Driver%20Package%20Development%20Guide/flashing.html#wwpID0E06P0HA
