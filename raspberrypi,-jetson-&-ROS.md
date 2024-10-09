@@ -123,6 +123,28 @@ netstat -tuln
 ```
 and look for LISTENING on port 5900 or 5901 which are the default VNC ports. 
 
+Can make vino-server start automatically by making it a server. Create a file at `/etc/systemd/system/vinoserver.service` with the following content:
+
+```
+[Unit]
+Description=VinoServer Service
+After=network.target
+
+[Service]
+Type=simple
+User=yuri
+ExecStart=/usr/lib/vino/vino-server
+Restart=on-failure
+RestartSec=5
+WorkingDirectory=/home/yuri
+Environment="DISPLAY=:0"
+LimitNOFILE=1024
+
+[Install]
+WantedBy=multi-user.target
+```
+then run `sudo service vinoserver start`. Can check status using `sudo service vinoserver status`.
+
 ### Backup and restore
 https://docs.nvidia.com/jetson/archives/l4t-archived/l4t-3261/index.html#page/Tegra%20Linux%20Driver%20Package%20Development%20Guide/flashing.html#wwpID0E06P0HA
 
