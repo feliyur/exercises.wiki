@@ -214,6 +214,10 @@ hdmi_force_hotplug=1
 hdmi_drive=2
 ```
 
+### Auto-login
+
+`sudo raspi-config` => System Options => Boot / Auto Login => Desktop Autologin
+
 ## Tricks
 
 Correctly copy entire tree, e.g. rootfs
