@@ -182,6 +182,15 @@ sudo dpkg -i libretech-keyring_2024.05.19_all.deb
 sudo apt update
 ```
 
+### Auto-connect hdmi
+
+https://raspberrypi.stackexchange.com/questions/2169/how-do-i-force-the-raspberry-pi-to-turn-on-hdmi
+
+Add to `/boot/config.txt` and reboot:
+```
+hdmi_force_hotplug=1
+hdmi_drive=2
+```
 
 ## Tricks
 
