@@ -189,7 +189,7 @@ WantedBy=multi-user.target
 
 ### Fix Blinking Display When Connecting Ender printer via USB
 
-It happens because printer starts to draw power via USB, which is bad for the plug. Need to block the 5V pin of the USB plug with e.g. tape, explanation here:
+It happens because printer starts to draw power via USB, which is bad for the USB port of the connected device. Need to block the 5V pin of the USB plug with e.g. tape, explanation here:
 
 https://community.octoprint.org/t/put-tape-on-the-5v-pin-why-and-how/13574
 
