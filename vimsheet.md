@@ -127,6 +127,7 @@ curl -fLo ~/.vim/colors/github.vim --create-dirs https://raw.githubusercontent.c
 | | |
 | --- | --- |
 | In terminator, can't copy text when editing with vim | Use `set mouse=v` in vim command mode or inside `.vimrc`. |
+| Selecting for copy-paste not workin as expected | `"set mouse-=a" >> ~/.vimrc` |
 
 [1]: https://stackoverflow.com/questions/2054627/how-do-i-change-tab-size-in-vim
 [2]: https://www.linux.com/training-tutorials/vim-tips-basics-search-and-replace/
