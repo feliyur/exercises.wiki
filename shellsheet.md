@@ -36,7 +36,7 @@
 | List groups user is part of | `id -a`, groups <username> |
 | List path and permissions to target | `namei -l <target>` | 
 | List open ports | `sudo lsof -i -P -n \| grep LISTEN` |
-| Manage service process | `sudo systemctl [enable,disable,stop,start] servicename.service` |
+| Manage service process | `sudo systemctl [enable,disable,stop,start] <servicename>.service` |
 
 
 ## Navigate Shell History
