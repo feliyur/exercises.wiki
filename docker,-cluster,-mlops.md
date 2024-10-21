@@ -96,6 +96,7 @@ clearml-init
 | | |
 | --- | --- |
 | `bsub` | Submit job. Can either provide full arguments or a `.bsub` script file. |
+| `bsub -b "HH:MM" ...` | Pre-schedule job to specified time. |
 | `bjobs` | List user jobs. `bjobs -l <job id>` display details about job. Use `-w` or `-W` for untruncated output. |
 | `bkill -l <job id>` | Kill job |
 | `battach -L /bin/bash <job id>` | Attach to running interactive session. |
@@ -105,6 +106,8 @@ clearml-init
 | `bpeek <job id>` | view stdout from job. `-f` attaches shows output continuously using tail. |
 | `bmgroup [-w <queue_name>]` | Show hosts queue affinity. `bmgroup -w <queue name> \| tr ' ' '\n' \| grep rng \| wc -l` get hosts count on queue. |
 | `bhosts` | Show hosts list |
+| `bmod -M <memory limit> -W <runtime limit> <other args>` | Modify job resource and run-time limits.  |
+
 
 ## Modules 
 
