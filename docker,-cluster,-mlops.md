@@ -98,7 +98,7 @@ clearml-init
 | `bsub` | Submit job. Can either provide full arguments or a `.bsub` script file. |
 | `bsub -b "HH:MM" ...` | Pre-schedule job to specified time. |
 | `bjobs` | List user jobs. `bjobs -l <job id>` display details about job. Use `-w` or `-W` for untruncated output. |
-| `bkill -l <job id>` | Kill job |
+| `bkill -l <job id>` | Kill job (`-r` flag force-kills immediately) |
 | `battach -L /bin/bash <job id>` | Attach to running interactive session. |
 | `blimits -u <username>` | Check compute resource quota for user. | 
 | `bqueues [-l <queue name>]`, `qstat` | Shoe available queues and their running / pending job counts. |
@@ -107,6 +107,8 @@ clearml-init
 | `bmgroup [-w <queue_name>]` | Show hosts queue affinity. `bmgroup -w <queue name> \| tr ' ' '\n' \| grep rng \| wc -l` get hosts count on queue. |
 | `bhosts` | Show hosts list |
 | `bmod -M <memory limit> -W <runtime limit> <other args>` | Modify job resource and run-time limits.  |
+| `bstop <job id>` and `bresume <job id>` | Suspends and resumes a job, can be used on running or pending jobs. |
+
 
 
 ## Modules 
@@ -122,3 +124,11 @@ clearml-init
 | command | description |
 | --- | --- |
 | `/usr/lpp/mmfs/bin/mmlsquota -j <drive> --block-size G rng-gpu01` <br /> `/usr/lpp/mmfs/bin/mmlsattr -L <drive>`| Check quota |
+
+## Tricks
+
+|  |  |
+| --- | --- |
+| `bsub -gpu='num=<num gpus>:mode=exclusive_process:mps=no:aff=no'` | Schedules quicker than without the arguments.  | 
+| `bsub -gpu='num=<num gpus>:mig=<mig slices>'` | Mig usage (A100, H100 and on.) | 
+
