@@ -106,7 +106,7 @@ clearml-init
 | `bpeek <job id>` | view stdout from job. `-f` attaches shows output continuously using tail. |
 | `bmgroup [-w <queue_name>]` | Show hosts queue affinity. `bmgroup -w <queue name> \| tr ' ' '\n' \| grep rng \| wc -l` get hosts count on queue. |
 | `bhosts` | Show hosts list |
-| `bmod -M <memory limit> -W <runtime limit> <other args>` | Modify job resource and run-time limits.  |
+| `bmod -M <memory limit> -W <runtime limit> <other args>` | Modify job resource and run-time limits. NOTE: this tends to reset other settings such as affinity.  |
 | `bstop <job id>` and `bresume <job id>` | Suspends and resumes a job, can be used on running or pending jobs. |
 
 
