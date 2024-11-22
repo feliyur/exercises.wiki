@@ -25,6 +25,15 @@ $wgUrlProtocols[] = "file://";
 ```
 To this end chown it furst to `root:root` to make it editable (as well as `apt-get update` the system and `apt-get install vim`).
 
+#### Authentication, retrieving and adding content
+
+Get a login token, token returned in `query.tokens.logintoken` field.
+```
+curl -X POST -c cookies.txt -d "action=query&meta=tokens&type=login&format=json&lgname=Username&lgpassword=UserPassword"   https://<mediawiki address>/api.php
+```
+
+
+
 
 
 
