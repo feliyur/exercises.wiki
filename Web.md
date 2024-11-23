@@ -41,7 +41,7 @@ curl -X POST -c cookies.txt -d "action=query&meta=tokens&type=login&format=json&
 ```
 | Action | Command | 
 | --- | --- |
-| Get raw page content (markdown) | curl -X GET "https://<my wiki url>/index.php?title=<page title>&action=raw" |
+| Get raw page content (markdown) | `curl -X GET "https://<my wiki url>/index.php?title=<page title>&action=raw"` |
 
 
 
