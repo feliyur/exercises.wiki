@@ -44,6 +44,44 @@ Solution taken [from here](https://stackoverflow.com/questions/56073276/how-can-
 
 Taken [from here](https://dev.to/techspresso/tmux-and-vscode-persist-terminals-for-productivity-and-profit-2nd1)
 
+
+## Testing Tricks
+
+### Passing environment variables into tests (e.g. `CUDA_VISIBLE_DEVICES`)
+
+Create a `.env` file in the project root dir, example content:
+
+```
+CUDA_VISIBLE_DEVICES = "0,1"
+```
+
+
+### Launch configuration to debug tests:
+
+``` json
+"purpose": [
+    "debug-test"
+ ]
+
+```
+then 
+``` json
+       {
+        "name": "Debug Tests",
+        "type": "python",
+        "request": "test",
+        "console": "integratedTerminal",
+        "python": "${command:python.interpreterPath}",
+        "justMyCode": false,
+        "purpose": [
+            "debug-test"
+        ],
+        "env": {
+            "MY_ENVIRONMENT_SWITCH_FOR_WRITING_JPEGS": "1"
+        }
+```
+Taken from [here](https://stackoverflow.com/questions/73599859/setting-environment-variable-when-running-python-unit-tests-inside-vscode).
+
 ## Troubleshooting 
 
 
