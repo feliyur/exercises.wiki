@@ -18,6 +18,7 @@
 | `git revert -m 1 <commit id>` | Reverts a commit, can specify a range with `..`, e.g. `<start id>..<end id>`, more [here](https://stackoverflow.com/questions/12534312/revert-a-merge-after-being-pushed) |
 | `git log --oneline --pretty=format:"%h %an %s" \<filename\>` | Lists last commits to file with committer. |
 | `git rebase -i HEAD~2` | Interactive rebase two commits back, i.e. manually pick which of the last commits to apply and in which order. | 
+| `git rm --cached <file>` | Remove file from version tracking but do not delete it. |
 
 #### git branch
 |                         |                                                                           |
