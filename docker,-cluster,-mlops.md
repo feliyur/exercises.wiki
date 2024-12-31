@@ -36,6 +36,32 @@ to check if can run docker without sudo.
 
 http://blog.fx.lv/2017/08/running-gui-apps-in-docker-containers-using-vnc/
 
+Copying here for the case that the above page becomes unavailable: 
+
+1) Run the container exposing VNC port to host
+``` bash
+docker run -p 5901:5901 -t -i ubuntu
+```
+
+2) Install VNC server within the container and run it
+
+``` bash
+sudo apt-get install vnc4server
+vnc4server -geometry 1400x1000
+```
+
+3) Export `$DISPLAY` environment variable:
+``` bash
+export DISPLAY=<change this to the right DISPLAY name from vnc server output, see screenshot below>
+```
+![](http://blog.fx.lv/wp-content/uploads/2017/08/vnc.png)
+
+4) Run GUI app
+
+5) Connect using VNC to the exported port (`127.0.0.1:5901` in the above snippet).
+
+5) 
+
 ## nvidia container toolkit
 Taken from [here](https://saturncloud.io/blog/how-to-install-pytorch-on-the-gpu-with-docker/). 
 
