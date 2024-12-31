@@ -60,7 +60,6 @@ export DISPLAY=<change this to the right DISPLAY name from vnc server output, se
 
 5) Connect using VNC to the exported port (`127.0.0.1:5901` in the above snippet).
 
-5) 
 
 ## nvidia container toolkit
 Taken from [here](https://saturncloud.io/blog/how-to-install-pytorch-on-the-gpu-with-docker/). 
