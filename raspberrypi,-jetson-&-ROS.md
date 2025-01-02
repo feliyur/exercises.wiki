@@ -119,7 +119,7 @@ gsettings set org.gnome.Vino require-encryption false
 ```
 Should launch and start listening now. Can verify that server is listening using
 ```
-netstat -tuln
+netstat -tuln    # (within a docker container might need to install `apt install -y net-tools iproute2`).
 ```
 and look for LISTENING on port 5900 or 5901 which are the default VNC ports. 
 
