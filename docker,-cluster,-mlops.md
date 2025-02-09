@@ -116,6 +116,14 @@ pip install clearml
 clearml-init
 ```
 
+# Running LLMs locally 
+
+Using `ollama`, [openwebui](https://docs.openwebui.com/getting-started/quick-start/). 
+```
+docker pull ghcr.io/open-webui/open-webui:main
+docker run -d -p 3000:8080 -v open-webui:/app/backend/data --name open-webui ghcr.io/open-webui/open-webui:main
+```
+
 # LSF
 
 | | |
@@ -133,8 +141,6 @@ clearml-init
 | `bhosts` | Show hosts list |
 | `bmod -M <memory limit> -W <runtime limit> <other args>` | Modify job resource and run-time limits. NOTE: this tends to reset other settings such as affinity.  |
 | `bstop <job id>` and `bresume <job id>` | Suspends and resumes a job, can be used on running or pending jobs. |
-
-
 
 ## Modules 
 
