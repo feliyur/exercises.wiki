@@ -1,8 +1,8 @@
-|                                     |                                                             |
-| ----------------------------------- | ----------------------------------------------------------- |
-| `git rev-parse --show-toplevel`     | Show repository root dir.                                   |
-| `git rev-parse --abbrev-ref HEAD`   | Show current branch.                                        |
-| `git checkout <branch>`             | verbatim                                                    |
+|                                      |                                                             |
+| -----------------------------------  | ----------------------------------------------------------- |
+| `git rev-parse --show-toplevel`      | Show repository root dir.                                   |
+| `git rev-parse --abbrev-ref HEAD`    | Show current branch.                                        |
+| `git checkout <branch> [-- file(s)]` | verbatim. Also see a more recent `git switch` command. Adding [-- files] downloads specific files.       |
 | `git branch <new name>`             | create branch                                               |
 | `git checkout -b <new name>`        | Create and checkout branch                                  |
 | `git diff --cached [commit id] <file 1> ... <file n>` | --cached flag allows diff of a staged file.                 |
