@@ -21,9 +21,11 @@ This is particularly severe for extremely thin prints - e.g. bed level test. The
 
 ## Clogged Extruder
 
-Symptom: stringy, uneven extrusion - filament comes out as a thin string with periodic slightly thicker bumps. 
+Symptom: stringy, uneven extrusion - filament comes out as a thin string with periodic slightly thicker bumps. This often happens if the filament has spent too long in a humid environment. 
 
 ### Troubleshooting: "Cold pull" procedure to remove the blockage
+
+Note: Should always make sure that the filament is in good condition. If it caused clogging better to switch to a new(ly opened) roll or dry it before attempting the below procedure. 
 
 1. Preheat the extruder.
 2. Push the filament in such that it starts coming out from the other side
@@ -32,9 +34,9 @@ Symptom: stringy, uneven extrusion - filament comes out as a thin string with pe
 5. Pull the filament out. If it doesn't come out, heat the nozzle up by 10 degrees and repeat, until it comes out.
 6. Repeat, until the symptoms resolved.
 
-
 ## Printing Tips
 
 - Use precise measurement tools when fitting parts, e.g. a digital caliper.
 - Allow tolerances in your measurements, 0.2 mm works well in Ender.
 - Print smaller test prototypes, especially for larger parts that consume a lot of filament (and time). 
+- Don't allow filament to be in open air for too long or else problems. Dry it before use if it sits for too long (for out-of-the-box PLA filament, could be as low as 3 weeks). Filament drying devices do an excellent job.
