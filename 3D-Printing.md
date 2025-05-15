@@ -1,0 +1,18 @@
+Printer: Creality Ender 3 v2. First glass, then PEI flexible magnetic surface.
+
+Using high nozzle and / or bed temperature makes the filament easier stick but may cause difficulties to remove the part later - it's a tradeoff. To make removing easier use painter's tape or glue stick. 
+
+This is particularly severe for extremely thin prints - e.g. bed level test. The PLA can practically fuse with the surface. Use lower temperatures for bed level test. 
+
+## Clogged Extruder
+
+Symptom: stringy, uneven extrusion - filament comes out as a thin string with periodic slightly thicker bumps. 
+
+### Troubleshooting: "Cold pull" procedure to remove the blockage
+
+1. Preheat the extruder.
+2. Push the filament in such that it starts coming out from the other side
+3. Cool the nozzle down to room temperature
+4. Heat the nozzle back up to 70-90 deg celsius (PLA/PLA+). 
+5. Pull the filament out. If it doesn't come out, heat the nozzle up by 10 degrees and repeat, until it comes out.
+6. Repeat, until the symptoms resolved.
