@@ -1,8 +1,23 @@
 Printer: Creality Ender 3 v2. First glass, then PEI flexible magnetic surface.
 
+
+
+
+## Under- or over-adhesion
+
 Using high nozzle and / or bed temperature makes the filament easier stick but may cause difficulties to remove the part later - it's a tradeoff. To make removing easier use painter's tape or glue stick. 
 
 This is particularly severe for extremely thin prints - e.g. bed level test. The PLA can practically fuse with the surface. Use lower temperatures for bed level test. 
+
+## Useful software and websites
+
+| | |
+| --- | --- |
+| Cura | slicer | 
+| onshape | online 3d design | 
+| OctoPrint | printer remote control with a web gui interface. Note that for being able to resume a paused print on ender need to [adjust settings](). Consider running in a docker container. |
+| Thingyverse | public 3d models |
+
 
 ## Clogged Extruder
 
@@ -16,3 +31,10 @@ Symptom: stringy, uneven extrusion - filament comes out as a thin string with pe
 4. Heat the nozzle back up to 70-90 deg celsius (PLA/PLA+). 
 5. Pull the filament out. If it doesn't come out, heat the nozzle up by 10 degrees and repeat, until it comes out.
 6. Repeat, until the symptoms resolved.
+
+
+## Printing Tips
+
+- Use precise measurement tools when fitting parts, e.g. a digital caliper.
+- Allow tolerances in your measurements, 0.2 mm works well in Ender.
+- Print smaller test prototypes, especially for larger parts that consume a lot of filament (and time). 
