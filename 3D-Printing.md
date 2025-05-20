@@ -39,4 +39,14 @@ Note: Should always make sure that the filament is in good condition. If it caus
 - Use precise measurement tools when fitting parts, e.g. a digital caliper.
 - Allow tolerances in your measurements, 0.2 mm works well in Ender.
 - Print smaller test prototypes, especially for larger parts that consume a lot of filament (and time). 
-- Don't allow filament to be in open air for too long or else problems. Dry it before use if it sits for too long (for out-of-the-box PLA filament, could be as low as 3 weeks). Filament drying devices do an excellent job.
+- Don't allow filament to be in open air for too long or else expect problems. Dry it before use if it sits for too long (for out-of-the-box PLA filament, could be as low as 3 weeks). Filament drying devices do an excellent job.
+- Height resolution tends to be better, consider orienting finer features vertically. 
+
+## Troubleshooting / diagnostics
+
+| Symptom | Cause |
+| --- | --- |
+| Parts of print missing - filament doesn't stick  | Bed leveling - gap too large |
+| Filament layer appears thin, extruder seems to scratch off some filament | Bed leveling - gap too small |
+| Filament doesn't stick | Bed leveling, or greasy surface, or raise bed level temperature (don't overdo, can cause especially thin prints to be difficult to remove). |
+| Filament comes out extremely thin, print completely stringy | Clogged extruder? Possibly old / faulty filament - see above.  | 
