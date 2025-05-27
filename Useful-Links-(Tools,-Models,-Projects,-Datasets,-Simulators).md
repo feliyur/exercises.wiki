@@ -1,10 +1,67 @@
-# Models / Paper Code
+# Tools / Models / Paper Code
+
+## Vision
 
 | Name / Link | Description| License |
 | --- | --- | --- |
 | [DepthAnything](https://arxiv.org/abs/2401.10891) | Monocular depth prediction | Apache 2.0 |
-| [Patchwork++](https://arxiv.org/pdf/2207.11919) | Segment ground in Lidar measurement | GPL-3.0 |
+| Segment Anything 2 | Segmentation | |
 | https://timm.fast.ai/ | Library of pytorch vision models. | Apache 2.0 |
+
+## Video Generation
+
+| Name / Link | Description| License |
+| --- | --- | --- |
+| Sora |  |  |
+| Veo |  |  |
+| GAIA-2 |  Driving simulation | proprietary  |
+
+
+## Automotive
+
+| Name / Link | Description| License |
+| --- | --- | --- |
+| [Patchwork++](https://arxiv.org/pdf/2207.11919) | Segment ground in Lidar measurement | GPL-3.0 |
+
+
+## Audio and Speech 
+
+| Name / Link | Description| License |
+| --- | --- | --- |
+| [CosyVoice 3](https://funaudiollm.github.io/) | Voice Synthesis | Apache 2.0 |
+| F5-TTS | Voice Synthesis |  |
+| Spark-TTS | Voice Synthesis |  |
+
+
+## LLM Assistant Chat
+| Name / Link | Description| License |
+| --- | --- | --- |
+| ChatGPT | |  |
+| Claude | |  |
+| DeepSeek| |  |
+
+## LLLms 
+
+| Name / Link | Description| License |
+| --- | --- | --- |
+| Gemini| |  |
+| Gemini Diffusion | |  |
+
+
+## Coding LLM / Agents / Tools
+| Name / Link | Description| License |
+| --- | --- | --- |
+| Github CoPilot | |  |
+| Cursor | |  |
+| Claude 4 Sonnet / Opus | | |
+| Devstral | Top open-source | |
+
+## Robotics
+
+| Name / Link | Description| License |
+| --- | --- | --- |
+| PyRoki | Open-source python library for inverse kinematics |  |
+
 
 
 # Tools
@@ -18,6 +75,8 @@
 | [Compiler Explorer](https://godbolt.org/) | Compile and run C++ code online | |
 | [KDbg](https://www.kdbg.org/) | graphical debugging interface | GPL-2.0 |
 | bagpy | Load ROS bagfiles | MIT |
+
+
 
 
 # Datasets
@@ -122,3 +181,5 @@
 [40]: https://robotvault.bitbucket.io/scenenet-rgbd.html
 [41]: https://www.shapenet.org/
 [42]: https://ori.ox.ac.uk/publications/datasets/
+
+
