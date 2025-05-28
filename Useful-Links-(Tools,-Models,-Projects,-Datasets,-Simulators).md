@@ -56,6 +56,10 @@
 | Claude 4 Sonnet / Opus | | |
 | Devstral | Top open-source | |
 
+
+Mistral agents API
+https://mistral.ai/news/agents-api
+
 ## Robotics
 
 | Name / Link | Description| License |
