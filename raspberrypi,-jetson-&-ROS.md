@@ -5,6 +5,11 @@
 sudo dd if=<input image>.img of=/dev/<SD card device> bs=1M
 ```
 
+Newer raspios images are provided compressed, can extract them on the fly:
+```
+xzcat <input image>.img.xz | sudo dd of=/dev/<SD card device> bs=4M status=progress conv=fsync
+```
+
 #### Backup
 
 ```
