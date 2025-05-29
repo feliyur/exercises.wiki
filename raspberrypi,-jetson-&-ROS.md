@@ -24,7 +24,7 @@ Note that `bs` (block size) argument can impact copy speed noticeably.
 
 ## Raspberry pi mouse lag
 
-Add `usbhid.mousepoll=0` to `/etc/firmware/cmdline.txt`
+Add `usbhid.mousepoll=0` to `/boot/firmware/cmdline.txt`
 
 ## Reset Raspbian password
 
