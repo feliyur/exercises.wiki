@@ -26,6 +26,29 @@ Note that `bs` (block size) argument can impact copy speed noticeably.
 
 Add `usbhid.mousepoll=0` to `/boot/firmware/cmdline.txt`
 
+## Getting VNC server on Bookworm accessible with Remmina
+
+Server is wayvnc, config file is at `/etc/wayvnc/config`. Create a backup then modify it, removing the certificate files and disabling pem. Then create a VNC password using 
+```
+vncpasswd ~/.config/wayvnc/passwd
+```
+point the server to it 
+```
+password = /home/youruser/.config/wayvnc/passwd
+```
+and restart the server
+```
+sudo service wayvnc restart
+```
+Note this disables encryption and should be used very carefully, but it works with Remmina client.
+
+
+## Installing Docker
+```
+curl -sSL https://get.docker.com | sh
+sudo usermod -aG docker $USER
+```
+
 ## Reset Raspbian password
 
 Instructions taken [from here](https://www.xfelix.com/2019/08/how-to-reset-raspbian-forgotten-password-if-you-still-have-ssh-login/).
