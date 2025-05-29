@@ -22,6 +22,10 @@ sudo dd if=/dev/urandom | pv -s 36G | sudo dd of=/dev/null bs=1M
 ```
 Note that `bs` (block size) argument can impact copy speed noticeably.
 
+## Raspberry pi mouse lag
+
+Add `usbhid.mousepoll=0` to `/etc/firmware/cmdline.txt`
+
 ## Reset Raspbian password
 
 Instructions taken [from here](https://www.xfelix.com/2019/08/how-to-reset-raspbian-forgotten-password-if-you-still-have-ssh-login/).
