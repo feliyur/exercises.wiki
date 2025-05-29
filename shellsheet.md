@@ -200,6 +200,7 @@ TODO: Description
 | `lazygit` | Command-line git gui. See git cheatsheet for keybindings. | 
 | `nl` | Adds numbering to input lines |
 | `resh` | Enhanced reverse-search the command line [link](https://github.com/curusarn/resh)  |
+| `ldd`  | See which binaries an executable is loading. (windows version: "depends.exe") |
 
 ### Archive Files
 | | |
