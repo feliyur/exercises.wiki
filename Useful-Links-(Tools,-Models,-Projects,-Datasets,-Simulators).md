@@ -32,6 +32,7 @@
 | F5-TTS | Voice Synthesis |  |
 | Spark-TTS | Voice Synthesis |  |
 | NVIDIA [Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2) | Text 2 speech | |
+| [PlayDiffusion](https://huggingface.co/PlayHT/PlayDiffusion) | Speech to text | |
 
 
 ## LLM Assistant Chat
