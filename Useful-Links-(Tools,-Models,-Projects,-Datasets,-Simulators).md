@@ -31,6 +31,7 @@
 | [CosyVoice 3](https://funaudiollm.github.io/) | Voice Synthesis | Apache 2.0 |
 | F5-TTS | Voice Synthesis |  |
 | Spark-TTS | Voice Synthesis |  |
+| NVIDIA [Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2) | Text 2 speech | |
 
 
 ## LLM Assistant Chat
@@ -59,6 +60,12 @@
 
 Mistral agents API
 https://mistral.ai/news/agents-api
+
+
+Model usage examples https://github.com/unslothai/notebooks
+
+Auto web-surf agent https://huggingface.co/blog/Hcompany/holo1
+
 
 ## Robotics
 
