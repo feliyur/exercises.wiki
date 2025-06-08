@@ -51,12 +51,13 @@
 
 
 ## Coding LLM / Agents / Tools
-| Name / Link | Description| License |
-| --- | --- | --- |
-| Github CoPilot | |  |
-| Cursor | |  |
-| Claude 4 Sonnet / Opus | | |
-| Devstral | Top open-source | |
+| Name / Link | Description| License | Notes |
+| --- | --- | --- | --- |
+| Github CoPilot | |  | |
+| Cursor | |  | |
+| Claude 4 Sonnet / Opus | | | |
+| Devstral | Top open-source | | |
+| [Codestral](https://mistral.ai/news/codestral) | | | Available on ollama. |
 
 
 Mistral agents API
