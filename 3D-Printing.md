@@ -11,12 +11,12 @@ This is particularly severe for extremely thin prints - e.g. bed level test. The
 
 ## Useful software and websites
 
-| | |
-| --- | --- |
-| Cura | slicer | 
-| onshape | online 3d design | 
-| OctoPrint | printer remote control with a web gui interface. Note that for being able to resume a paused print on ender need to [adjust settings](). Consider running in a docker container. |
-| Thingyverse | public 3d models |
+|             |                                                                                                                                                                                  |
+| ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cura        | slicer                                                                                                                                                                           |
+| onshape     | online 3d design                                                                                                                                                                 |
+| OctoPrint   | printer remote control with a web gui interface. Note that for being able to resume a paused print on ender need to [adjust settings](). Consider running in a docker container. |
+| Thingyverse | public 3d models                                                                                                                                                                 |
 
 
 ## Clogged Extruder
@@ -44,9 +44,9 @@ Note: Should always make sure that the filament is in good condition. If it caus
 
 ## Troubleshooting / diagnostics
 
-| Symptom | Cause |
-| --- | --- |
-| Parts of print missing - filament doesn't stick  | Bed leveling - gap too large |
-| Filament layer appears thin, extruder seems to scratch off some filament | Bed leveling - gap too small |
-| Filament doesn't stick | Bed leveling, or greasy surface, or raise bed level temperature (don't overdo, can cause especially thin prints to be difficult to remove). |
-| Filament comes out extremely thin, print completely stringy | Clogged extruder? Possibly old / faulty filament - see above.  | 
+| Symptom                                                                  | Cause                                                                                                                                       |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Parts of print missing - filament doesn't stick                          | Bed leveling - gap too large                                                                                                                |
+| Filament layer appears thin, extruder seems to scratch off some filament | Bed leveling - gap too small                                                                                                                |
+| Filament doesn't stick                                                   | Bed leveling, or greasy surface, or raise bed level temperature (don't overdo, can cause especially thin prints to be difficult to remove). |
+| Filament comes out extremely thin, print completely stringy              | Clogged extruder? Possibly old / faulty filament - see above.                                                                               |

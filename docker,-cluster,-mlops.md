@@ -1,14 +1,14 @@
 # Docker
 
-|                        |                 |
-| ---------------------- | --------------- |
-| `docker run hello-world` | sanity check    |
-| `docker ps [-a]`             | list containers |
-| `docker image ls`        | list images     |
-| `docker run -it <image-name>:<tag> [--name container-name]` | Run command prompt withing an image, optionally giving it a name (for later reference).    |
-| `docker commit <commitid> <newimagename>` | Where commit id can be taken from `docker ps` |
-| `docker start <container name> && docker exec -it <container name> <command>` | Restart and run a command within a container |
-| `docker cp container:src_path\|host_src_path container:dest_path\|host_dest_path` | Copy files b/w host and containers |
+|                                                                                   |                                                                                         |
+| --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| `docker run hello-world`                                                          | sanity check                                                                            |
+| `docker ps [-a]`                                                                  | list containers                                                                         |
+| `docker image ls`                                                                 | list images                                                                             |
+| `docker run -it <image-name>:<tag> [--name container-name]`                       | Run command prompt withing an image, optionally giving it a name (for later reference). |
+| `docker commit <commitid> <newimagename>`                                         | Where commit id can be taken from `docker ps`                                           |
+| `docker start <container name> && docker exec -it <container name> <command>`     | Restart and run a command within a container                                            |
+| `docker cp container:src_path\|host_src_path container:dest_path\|host_dest_path` | Copy files b/w host and containers                                                      |
 
 
 ## Run without sudo:
@@ -126,40 +126,40 @@ docker run -d -p 3000:8080 -v open-webui:/app/backend/data --name open-webui ghc
 
 # LSF
 
-| | |
-| --- | --- |
-| `bsub` | Submit job. Can either provide full arguments or a `.bsub` script file. |
-| `bsub -b "HH:MM" ...` | Pre-schedule job to specified time. |
-| `bjobs` | List user jobs. `bjobs -l <job id>` display details about job. Use `-w` or `-W` for untruncated output. |
-| `bkill -l <job id>` | Kill job (`-r` flag force-kills immediately) |
-| `battach -L /bin/bash <job id>` | Attach to running interactive session. |
-| `blimits -u <username>` | Check compute resource quota for user. | 
-| `bqueues [-l <queue name>]`, `qstat` | Shoe available queues and their running / pending job counts. |
-| `btop` | Move a pending job to top of (per user) scheduling order. |
-| `bpeek <job id>` | view stdout from job. `-f` attaches shows output continuously using tail. |
-| `bmgroup [-w <queue_name>]` | Show hosts queue affinity. `bmgroup -w <queue name> \| tr ' ' '\n' \| grep rng \| wc -l` get hosts count on queue. |
-| `bhosts` | Show hosts list |
-| `bmod -M <memory limit> -W <runtime limit> <other args>` | Modify job resource and run-time limits. NOTE: this tends to reset other settings such as affinity.  |
-| `bstop <job id>` and `bresume <job id>` | Suspends and resumes a job, can be used on running or pending jobs. |
+|                                                          |                                                                                                                    |
+| -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| `bsub`                                                   | Submit job. Can either provide full arguments or a `.bsub` script file.                                            |
+| `bsub -b "HH:MM" ...`                                    | Pre-schedule job to specified time.                                                                                |
+| `bjobs`                                                  | List user jobs. `bjobs -l <job id>` display details about job. Use `-w` or `-W` for untruncated output.            |
+| `bkill -l <job id>`                                      | Kill job (`-r` flag force-kills immediately)                                                                       |
+| `battach -L /bin/bash <job id>`                          | Attach to running interactive session.                                                                             |
+| `blimits -u <username>`                                  | Check compute resource quota for user.                                                                             |
+| `bqueues [-l <queue name>]`, `qstat`                     | Shoe available queues and their running / pending job counts.                                                      |
+| `btop`                                                   | Move a pending job to top of (per user) scheduling order.                                                          |
+| `bpeek <job id>`                                         | view stdout from job. `-f` attaches shows output continuously using tail.                                          |
+| `bmgroup [-w <queue_name>]`                              | Show hosts queue affinity. `bmgroup -w <queue name> \| tr ' ' '\n' \| grep rng \| wc -l` get hosts count on queue. |
+| `bhosts`                                                 | Show hosts list                                                                                                    |
+| `bmod -M <memory limit> -W <runtime limit> <other args>` | Modify job resource and run-time limits. NOTE: this tends to reset other settings such as affinity.                |
+| `bstop <job id>` and `bresume <job id>`                  | Suspends and resumes a job, can be used on running or pending jobs.                                                |
 
 ## Modules 
 
-| command | module | description | 
-| --- | --- | --- |
-| `iquota`, `quota_advisor` | `quota` | |
-| `ncdu` | | |
-| `mc`, `tmux`, `gcc`, `boost`, `cuda`, `conda` | | | 
+| command                                       | module  | description |
+| --------------------------------------------- | ------- | ----------- |
+| `iquota`, `quota_advisor`                     | `quota` |             |
+| `ncdu`                                        |         |             |
+| `mc`, `tmux`, `gcc`, `boost`, `cuda`, `conda` |         |             |
 
 ## Other utilities
 
-| command | description |
-| --- | --- |
-| `/usr/lpp/mmfs/bin/mmlsquota -j <drive> --block-size G rng-gpu01` <br /> `/usr/lpp/mmfs/bin/mmlsattr -L <drive>`| Check quota |
+| command                                                                                                          | description |
+| ---------------------------------------------------------------------------------------------------------------- | ----------- |
+| `/usr/lpp/mmfs/bin/mmlsquota -j <drive> --block-size G rng-gpu01` <br /> `/usr/lpp/mmfs/bin/mmlsattr -L <drive>` | Check quota |
 
 ## Tricks
 
-|  |  |
-| --- | --- |
-| `bsub -gpu='num=<num gpus>:mode=exclusive_process:mps=no:aff=no'` | Schedules quicker than without the arguments.  | 
-| `bsub -gpu='num=<num gpus>:mig=<mig slices>'` | Mig usage (A100, H100 and on.) | 
+|                                                                   |                                               |
+| ----------------------------------------------------------------- | --------------------------------------------- |
+| `bsub -gpu='num=<num gpus>:mode=exclusive_process:mps=no:aff=no'` | Schedules quicker than without the arguments. |
+| `bsub -gpu='num=<num gpus>:mig=<mig slices>'`                     | Mig usage (A100, H100 and on.)                |
 

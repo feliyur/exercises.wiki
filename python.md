@@ -57,9 +57,9 @@ ssh <jupyterlab server ip> -L<local-port>:localhost:8888
 
 ### Extensions 
 
-| | | 
-| --- | --- | 
-| [jupyterlab vim](https://pypi.org/project/jupyterlab-vim/)    |     |
+|                                                            |     |
+| ---------------------------------------------------------- | --- |
+| [jupyterlab vim](https://pypi.org/project/jupyterlab-vim/) |     |
 
 #### vim mode
 [Key bindings documentation](https://pypi.org/project/jupyterlab-vim/)
@@ -99,17 +99,17 @@ possibly need also to set number of workers = 0 when creating the dataloader.
 
 ## Conda
 
-  | Command | Notes |
-| --- | --- | 
-| `conda info` | General info, location of venvs |
-| `conda env list` | |
-| Create a `<venv dir>/etc/conda/activate.d` or `.../deactivate.d` | Can put in activate/deactivate scripts |
-| `conda clean -a` | Cleans package cache (and frees inodes). Does not happen automatically.  |
-| `conda create -n "myenv" python=3.3.0 ipython` [--clone existing_env] | Create with specific python version + ipython package (for example), optionally - copy existing environment. |
-| `conda list \<package name\>` | show information of package, like `pip show` |
-| `conda env remove --name \<environment\>` | remove environment. |
-| `conda env list` | list conda environments |
-| `conda activate \<directory\>` | activates conda environment |
+  | Command                                                               | Notes                                                                                                        |
+  | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+  | `conda info`                                                          | General info, location of venvs                                                                              |
+  | `conda env list`                                                      |                                                                                                              |
+  | Create a `<venv dir>/etc/conda/activate.d` or `.../deactivate.d`      | Can put in activate/deactivate scripts                                                                       |
+  | `conda clean -a`                                                      | Cleans package cache (and frees inodes). Does not happen automatically.                                      |
+  | `conda create -n "myenv" python=3.3.0 ipython` [--clone existing_env] | Create with specific python version + ipython package (for example), optionally - copy existing environment. |
+  | `conda list \<package name\>`                                         | show information of package, like `pip show`                                                                 |
+  | `conda env remove --name \<environment\>`                             | remove environment.                                                                                          |
+  | `conda env list`                                                      | list conda environments                                                                                      |
+  | `conda activate \<directory\>`                                        | activates conda environment                                                                                  |
 
 ### Create environment in nondefault location 
 
@@ -139,8 +139,8 @@ mysql://<sql database user>@127.0.0.1:<local port>/<database name>
 
 # Useful tools and libraries
 
-| | |
-| --- | --- | 
+|       |              |
+| ----- | ------------ |
 | bagpy | Read rosbags |
 
 ### pandas
@@ -150,17 +150,17 @@ import pandas as pd
 df = pd.DataFrame(...)
 ```
 
-| | |
-| --- | --- |
-| `df.iterrows()` |  |
-| `df.iteritems()` | Iterate over columns. |
+|                                   |                                                                                |
+| --------------------------------- | ------------------------------------------------------------------------------ |
+| `df.iterrows()`                   |                                                                                |
+| `df.iteritems()`                  | Iterate over columns.                                                          |
 | `pd.concat([df_a, df_b], axis=1)` | Concatenate rows / horizontally (`axis=1`) or columns / vertically (`axis=0`). |
-| `df.loc[<condition>]` | Select rows by condition (binary vector) |
-| `df.iloc[indexes]` | Select rows by integer index |
-| `pd.read_csv(<filename>)` | Read csv as a dataframe |
-| `df.to_csv(<filename>)` | Save dataframe to csv |
-| `df.transpose()` | |
-| `df.to_list()`, `df.to_numpy()` | |
+| `df.loc[<condition>]`             | Select rows by condition (binary vector)                                       |
+| `df.iloc[indexes]`                | Select rows by integer index                                                   |
+| `pd.read_csv(<filename>)`         | Read csv as a dataframe                                                        |
+| `df.to_csv(<filename>)`           | Save dataframe to csv                                                          |
+| `df.transpose()`                  |                                                                                |
+| `df.to_list()`, `df.to_numpy()`   |                                                                                |
 
 ## Quirks
 
@@ -224,14 +224,14 @@ export CMAKE_PREFIX_PATH=$HOME/cmake-install:$CMAKE_PREFIX_PATH
 
 ### Troubleshooting
 
-| Error message / symptom | Solution | 
-| --- | --- |
-| _ImportError: Module not found/ no module named xxx_ |  possible cause - wrong filename extension. Must be `.pyd` on windows, `.so` on linux |
-| _ImportError: dynamic module does not define init function_ <BR /> ImportError: dynamic module does not define module export function (PyInit_xxx) |  filename different from module name declared by `BOOST_PYTHON_MODULE`. On Linux often caused by .so/.a files being prefixed with `lib`. Either add the `lib` prefix to `BOOST_PYTHON_MODULE`, or add `set_target_properties(xxx PROPERTIES PREFIX "")` to `CMakeLists.txt`. |
-| SystemError: initialization of &lt;library&gt; raised unreported exception | Need to import any depedent modules before. (e.g. if module uses gtsam library, which is also directly used from python, need to import gtsam before importing module. |
-| | Lacking export of identifier used in interface (BOOST_PYTHON_MODULE block). E.g. ClsModelFake1 exported class inherits from ClsModel, which is not exported.  |
-| |In python3 using boost.python a plethora of initialization-time errors are reported by python as "unreported exception". |
-| Segfault on library import | Incompatibility with dependent libraries. E.g. module uses a library compiled with a different/incompatible `Eigen` library version. |
+| Error message / symptom                                                                                                                            | Solution                                                                                                                                                                                                                                                                    |
+| -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| _ImportError: Module not found/ no module named xxx_                                                                                               | possible cause - wrong filename extension. Must be `.pyd` on windows, `.so` on linux                                                                                                                                                                                        |
+| _ImportError: dynamic module does not define init function_ <BR /> ImportError: dynamic module does not define module export function (PyInit_xxx) | filename different from module name declared by `BOOST_PYTHON_MODULE`. On Linux often caused by .so/.a files being prefixed with `lib`. Either add the `lib` prefix to `BOOST_PYTHON_MODULE`, or add `set_target_properties(xxx PROPERTIES PREFIX "")` to `CMakeLists.txt`. |
+| SystemError: initialization of &lt;library&gt; raised unreported exception                                                                         | Need to import any depedent modules before. (e.g. if module uses gtsam library, which is also directly used from python, need to import gtsam before importing module.                                                                                                      |
+|                                                                                                                                                    | Lacking export of identifier used in interface (BOOST_PYTHON_MODULE block). E.g. ClsModelFake1 exported class inherits from ClsModel, which is not exported.                                                                                                                |
+|                                                                                                                                                    | In python3 using boost.python a plethora of initialization-time errors are reported by python as "unreported exception".                                                                                                                                                    |
+| Segfault on library import                                                                                                                         | Incompatibility with dependent libraries. E.g. module uses a library compiled with a different/incompatible `Eigen` library version.                                                                                                                                        |
 
 
 

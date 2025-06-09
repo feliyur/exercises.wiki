@@ -13,30 +13,30 @@
 
 # Shellsheet
 
-|  ||
-| --- | --- |
-| Location of config/permissions on Ubuntu | `/etc/sudoers`, `/etc/groups` |
-| Show storage devices and UUID | `lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,UUID` |
-| Execute monitoring command every n seconds | `watch -n <sec> <command> <command args>` |
-| Compute directory size, show filesystem info. | `du`, `df`, `ncdu` |
-| Get / change hostname | `hostname` to get, `sudo hostnamectl set-hostname` to set (or `sudo` edit `/etc/hostname`) |
-| Get ip address | `ifconfig -a` old style. New: `ip address` or `ip a`. |
-| Who is logged on | `who -H`, `who -u`, `w`, `users`, `ps au` the latter shows processes for each user. |
-| Processes info | `ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem \| head` |
-| Copy symlink | `cp -R --preserve=links` |
-| Clean up system logs | `sudo journalctl --vacuum-size=100M` |
-| Find and delete empty directories | `find /path/to/directory -type d -empty -delete` |
-| Find and filter files | `find /path/to/directory -type [f,d] -name 'supports wildcards' [-maxdepth <N> -mindepth <M>]` | 
+|                                               |                                                                                                |
+| --------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Location of config/permissions on Ubuntu      | `/etc/sudoers`, `/etc/groups`                                                                  |
+| Show storage devices and UUID                 | `lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,UUID`                                                    |
+| Execute monitoring command every n seconds    | `watch -n <sec> <command> <command args>`                                                      |
+| Compute directory size, show filesystem info. | `du`, `df`, `ncdu`                                                                             |
+| Get / change hostname                         | `hostname` to get, `sudo hostnamectl set-hostname` to set (or `sudo` edit `/etc/hostname`)     |
+| Get ip address                                | `ifconfig -a` old style. New: `ip address` or `ip a`.                                          |
+| Who is logged on                              | `who -H`, `who -u`, `w`, `users`, `ps au` the latter shows processes for each user.            |
+| Processes info                                | `ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem \| head`                                           |
+| Copy symlink                                  | `cp -R --preserve=links`                                                                       |
+| Clean up system logs                          | `sudo journalctl --vacuum-size=100M`                                                           |
+| Find and delete empty directories             | `find /path/to/directory -type d -empty -delete`                                               |
+| Find and filter files                         | `find /path/to/directory -type [f,d] -name 'supports wildcards' [-maxdepth <N> -mindepth <M>]` |
 | More complex find usage example with exec | `find /path/to/directory -type d -exec chmod 770 {} \; -type f -exec chmod 660 {} \;`. Mind the `\;` which ends the command, and `{}` which is placeholder of current item. |
-| List contents recursively | `tree [-L <max depth>]` | 
-| Set a timeout for a blocking command | `timeout <n_seconds> <command and arguments>` e.g. `timeout 100 ssh <host>` will close the ssh connection after 100 seconds. |
-| Format a partition to ext4 | `sudo mkfs.ext4 /dev/nvme0n1` |
-| Set execute permissions only to subdirectories, but not to files | `chmod -R rwX <target dir>` |
-| get and control file access lists | getfacl / setfacl |
-| List groups user is part of | `id -a`, groups <username> |
-| List path and permissions to target | `namei -l <target>` | 
-| List open ports | `sudo lsof -i -P -n \| grep LISTEN` |
-| Manage service process | `sudo systemctl [enable,disable,stop,start] <servicename>.service` |
+| List contents recursively                                        | `tree [-L <max depth>]`                                                                                                      |
+| Set a timeout for a blocking command                             | `timeout <n_seconds> <command and arguments>` e.g. `timeout 100 ssh <host>` will close the ssh connection after 100 seconds. |
+| Format a partition to ext4                                       | `sudo mkfs.ext4 /dev/nvme0n1`                                                                                                |
+| Set execute permissions only to subdirectories, but not to files | `chmod -R rwX <target dir>`                                                                                                  |
+| get and control file access lists                                | getfacl / setfacl                                                                                                            |
+| List groups user is part of                                      | `id -a`, groups <username>                                                                                                   |
+| List path and permissions to target                              | `namei -l <target>`                                                                                                          |
+| List open ports                                                  | `sudo lsof -i -P -n \| grep LISTEN`                                                                                          |
+| Manage service process                                           | `sudo systemctl [enable,disable,stop,start] <servicename>.service`                                                           |
 
 
 ## Navigate Shell History
@@ -158,13 +158,13 @@ rsync --partial --progress myfile username@server:/path/to/destination
 ```
 Transfer file. `--partial` flag allows to resume an interrupted transfer. `--remove-source-files` and `--delete` deletes source after transfer. After `--remove-source-files` directory tree is left. 
 
-| Flag | Effect |
-| --- | --- |
-| `--partial` | Allows to resume an interrupted transfer |
-| `-rP` | Shorthand for `--recursive --partial --progress` |
-| `-L` | Copy symlinks |
+| Flag                    | Effect                                                                   |
+| ----------------------- | ------------------------------------------------------------------------ |
+| `--partial`             | Allows to resume an interrupted transfer                                 |
+| `-rP`                   | Shorthand for `--recursive --partial --progress`                         |
+| `-L`                    | Copy symlinks                                                            |
 | `--remove-source-files` | Remove source can be completed using `find <dir> -type d -empty -delete` |
-| `--delete` | |
+| `--delete`              |                                                                          |
 
 ```
 scp
@@ -181,39 +181,39 @@ TODO: Description
 | `ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem \| head` | Processes info |
 
 ### Useful Programs
-| | |
-| --- | --- |
-| `fail2ban` | Service to block repeated accesses to computer/server. |
-| `imagemagick` | Set of cli tools for manipulation of images. In particular, `convert` converts formats and transforms, `display` opens image in a display window. |
-| `diffuse` | Graphical comparison allowing manual alignment |
-| `pdftk` | Set of cli tools for dealing with pdfs |
-| `xclip` | Allows to redirect programs output to clipboard |
-| `jq`, `yq` | command-line json / yaml parsing respectively |
-| `curl`, `wget` | download files. Syntax: `wget url -O filename`, `curl url -o filename`. <br />Curl writes to stdout by default. |
-| `tmux`, `screen` | Terminal multiplexers. Allow to run programs persistently without being connected. [tmux cheatsheet](https://github.com/feliyur/exercises/wiki/tmuxsheet), [screen cheatsheet](https://gist.github.com/jctosta/af918e1618682638aa82)|
-| `htop`, `glances` | Display system resources / status. glances can be installed as a python package. [Glances reference](https://glances.readthedocs.io/en/latest/cmds.html#interactive-commands). | 
-| `finger` | command-line utility showing users currently connected to the host |
-| `iotop` | Display I/O system resources (`glances` does this as well). `iotop -oPa` |
-| `timeshift` | Does automatic system backups. Can be configured via shell through `/etc/timeshift.json`. |
-| `eog` | "Eye of GNOME", displays images. |
-| `shuf` | Shuffles lines of input. Alternatively, can use perl: `cat file1 file2 \| perl -MList::Util=shuffle -wne 'print shuffle <>;'`, taken [from here](https://stackoverflow.com/questions/17578873/randomly-shuffling-lines-in-linux-bash). |
-| `lazygit` | Command-line git gui. See git cheatsheet for keybindings. | 
-| `nl` | Adds numbering to input lines |
-| `resh` | Enhanced reverse-search the command line [link](https://github.com/curusarn/resh)  |
-| `ldd`  | See which binaries an executable is loading. (windows version: "depends.exe"). `lddtree` shows them recursively. |
+|                   |                                                                                                                                                                                                                                        |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `fail2ban`        | Service to block repeated accesses to computer/server.                                                                                                                                                                                 |
+| `imagemagick`     | Set of cli tools for manipulation of images. In particular, `convert` converts formats and transforms, `display` opens image in a display window.                                                                                      |
+| `diffuse`         | Graphical comparison allowing manual alignment                                                                                                                                                                                         |
+| `pdftk`           | Set of cli tools for dealing with pdfs                                                                                                                                                                                                 |
+| `xclip`           | Allows to redirect programs output to clipboard                                                                                                                                                                                        |
+| `jq`, `yq`        | command-line json / yaml parsing respectively                                                                                                                                                                                          |
+| `curl`, `wget`    | download files. Syntax: `wget url -O filename`, `curl url -o filename`. <br />Curl writes to stdout by default.                                                                                                                        |
+| `tmux`, `screen`  | Terminal multiplexers. Allow to run programs persistently without being connected. [tmux cheatsheet](https://github.com/feliyur/exercises/wiki/tmuxsheet), [screen cheatsheet](https://gist.github.com/jctosta/af918e1618682638aa82)   |
+| `htop`, `glances` | Display system resources / status. glances can be installed as a python package. [Glances reference](https://glances.readthedocs.io/en/latest/cmds.html#interactive-commands).                                                         |
+| `finger`          | command-line utility showing users currently connected to the host                                                                                                                                                                     |
+| `iotop`           | Display I/O system resources (`glances` does this as well). `iotop -oPa`                                                                                                                                                               |
+| `timeshift`       | Does automatic system backups. Can be configured via shell through `/etc/timeshift.json`.                                                                                                                                              |
+| `eog`             | "Eye of GNOME", displays images.                                                                                                                                                                                                       |
+| `shuf`            | Shuffles lines of input. Alternatively, can use perl: `cat file1 file2 \| perl -MList::Util=shuffle -wne 'print shuffle <>;'`, taken [from here](https://stackoverflow.com/questions/17578873/randomly-shuffling-lines-in-linux-bash). |
+| `lazygit`         | Command-line git gui. See git cheatsheet for keybindings.                                                                                                                                                                              |
+| `nl`              | Adds numbering to input lines                                                                                                                                                                                                          |
+| `resh`            | Enhanced reverse-search the command line [link](https://github.com/curusarn/resh)                                                                                                                                                      |
+| `ldd`             | See which binaries an executable is loading. (windows version: "depends.exe"). `lddtree` shows them recursively.                                                                                                                       |
 
 ### Archive Files
-| | |
-| --- | --- |
-| `unzip file.zip -d destination_folder` | |
-| `unzip -t test.zip` | test if an archive is valid |
-| `unzip -l file.zip` | list contents |
-| `unzip file.zip -x a_particular_file` | exclude file |
-| `zip -r file.zip list of files and directories` | Compresses recursively. |
-| `tar -xvf` | Extracts (verbose) `-C` or `--directory` destination dir |
-| `tar -czvf file.tar.gz file-or-dir [-T list-of-files.txt]` | Compresses (-c) using gzip to file (-f). Recurses into directories by default (prevent with `--no-recursion`). `-h` Follows symlinks. | | 
-| `SIZE=$(du -sk RADIal/ \| cut -f 1); tar chf - RADIal/ \| pv -p -s ${SIZE}k \| gzip > $FS_AID_HOME/RADIal.tar.gz` | Compress with progress bar (taken from [here](https://superuser.com/questions/168749/is-there-a-way-to-see-any-tar-progress-per-file)) |
-| `7z x file` | Extracts. Need to `sudo apt-get install p7zip-full` to get 7z. |
+|                                                                                                                   |                                                                                                                                        |     |
+| ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| `unzip file.zip -d destination_folder`                                                                            |                                                                                                                                        |     |
+| `unzip -t test.zip`                                                                                               | test if an archive is valid                                                                                                            |     |
+| `unzip -l file.zip`                                                                                               | list contents                                                                                                                          |     |
+| `unzip file.zip -x a_particular_file`                                                                             | exclude file                                                                                                                           |     |
+| `zip -r file.zip list of files and directories`                                                                   | Compresses recursively.                                                                                                                |     |
+| `tar -xvf`                                                                                                        | Extracts (verbose) `-C` or `--directory` destination dir                                                                               |     |
+| `tar -czvf file.tar.gz file-or-dir [-T list-of-files.txt]`                                                        | Compresses (-c) using gzip to file (-f). Recurses into directories by default (prevent with `--no-recursion`). `-h` Follows symlinks.  |     |
+| `SIZE=$(du -sk RADIal/ \| cut -f 1); tar chf - RADIal/ \| pv -p -s ${SIZE}k \| gzip > $FS_AID_HOME/RADIal.tar.gz` | Compress with progress bar (taken from [here](https://superuser.com/questions/168749/is-there-a-way-to-see-any-tar-progress-per-file)) |     |
+| `7z x file`                                                                                                       | Extracts. Need to `sudo apt-get install p7zip-full` to get 7z.                                                                         |     |
 
 ### ncdu keyboard shortcuts
 | | | 
@@ -247,12 +247,12 @@ curl -sSL \
 
 Documentation [here](https://www.gnu.org/software/bash/manual/html_node/Shell-Parameter-Expansion.html).
 
-| | |
-| --- | --- |
-| `${parameter#pattern}` | Deletes shortest (`##` for longest) match of pattern from beginning of parameter |
-| `${parameter%pattern}` | Deletes shortest (`%%` for longest) match of pattern from end of parameter |
+|                               |                                                                                                                                      |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `${parameter#pattern}`        | Deletes shortest (`##` for longest) match of pattern from beginning of parameter                                                     |
+| `${parameter%pattern}`        | Deletes shortest (`%%` for longest) match of pattern from end of parameter                                                           |
 | `${parameter/pattern/string}` | Replaces the first match of `pattern` with `string`. `//` for all matches, `#` and `%` for matches at beginning and end respectively |
-| `${!variable}` | Refer to the variable who's name is stored in variable (indirection) |
+| `${!variable}`                | Refer to the variable who's name is stored in variable (indirection)                                                                 |
 
 
 
@@ -260,13 +260,13 @@ Documentation [here](https://www.gnu.org/software/bash/manual/html_node/Shell-Pa
 
 Crons are stored at `/var/spool/cron/crontabs`.
 
-| | |
-| --- | --- |
-| `[sudo] crontab -l` | lists crons. `sudo` lists root's crons.  |
-| `[sudo] crontab -e` | edit. `sudo` edits root's crons. |
-| `@reboot command` | Run command on startup. Probably should add as root. |
-| `01 04 1 1 1 <command path>` | The five time-and-date fields are as follows: <br/>minute (0-59), hour (0-23, 0 = midnight), day (1-31),<br/> month (1-12), weekday (0-6, 0 = Sunday). <br/>[Further line format options and docs](https://help.ubuntu.com/community/CronHowto#Crontab_Lines). |  
-| | [Further documentation](https://help.ubuntu.com/community/CronHowto) |
+|                              |                                                                                                                                                                                                                                                                |
+| ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `[sudo] crontab -l`          | lists crons. `sudo` lists root's crons.                                                                                                                                                                                                                        |
+| `[sudo] crontab -e`          | edit. `sudo` edits root's crons.                                                                                                                                                                                                                               |
+| `@reboot command`            | Run command on startup. Probably should add as root.                                                                                                                                                                                                           |
+| `01 04 1 1 1 <command path>` | The five time-and-date fields are as follows: <br/>minute (0-59), hour (0-23, 0 = midnight), day (1-31),<br/> month (1-12), weekday (0-6, 0 = Sunday). <br/>[Further line format options and docs](https://help.ubuntu.com/community/CronHowto#Crontab_Lines). |
+|                              | [Further documentation](https://help.ubuntu.com/community/CronHowto)                                                                                                                                                                                           |
 
 To schedule a command to run once can use the `at` command (might need to `apt-get install` it). For example
 ``` bash
@@ -334,21 +334,21 @@ sudo apt-get install mc
 
 Can choose Lynx-like motion in Options (F9) -> Panel options,
 
-| | | 
-| --- | --- |
-| `mc -x` | start with mouse |
-| <kbd>Ctrl</kbd>+<kbd>o</kbd> | Back to shell |
-| <kbd>Tab</kbd>| Switch pane |
-| <kbd>Shift</kbd>+<kbd>F6</kbd> | Renane file in place |
-| `%d/%f`, `%D/%F` | Refers to left dir/file and right dir/file respectively |
-| <kbd>Alt</kbd>+<kbd>I</kbd> | `cd` the other pane to the same directory as the current pane. |
-| <kbd>Alt</kbd>+<kbd>A</kbd> | Copy the cwd of the current pane to the command line. |
-| [<kbd>Alt</kbd>, <kbd>Ctrl</kbd>]+<kbd>s</kbd> | [Incremental, Forward] search |
-| <kbd>Alt</kbd>+<kbd>?</kbd> | Find file dialog |
-| <kbd>Ctrl</kbd>+<kbd>R</kbd> | Refresh file list in pane. |
-| <kbd>Esc</kbd>+<kbd>Tab</kbd> | Bash auto-completion. |
-| <kbd>F9</kbd> ==> Right ==> sftp link | ssh connection. Can use `~/ssh/config` hostnames |
-|<kbd>F9</kbd> ==> Options ==> Panel ==> Lynx-like motion  | Left/right arrow keys exit / enter directories. To naje default set `navigate_with_arrows=true` in `$HOME/.config/mc/ini`. |
+|                                                          |                                                                                                                            |
+| -------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `mc -x`                                                  | start with mouse                                                                                                           |
+| <kbd>Ctrl</kbd>+<kbd>o</kbd>                             | Back to shell                                                                                                              |
+| <kbd>Tab</kbd>                                           | Switch pane                                                                                                                |
+| <kbd>Shift</kbd>+<kbd>F6</kbd>                           | Renane file in place                                                                                                       |
+| `%d/%f`, `%D/%F`                                         | Refers to left dir/file and right dir/file respectively                                                                    |
+| <kbd>Alt</kbd>+<kbd>I</kbd>                              | `cd` the other pane to the same directory as the current pane.                                                             |
+| <kbd>Alt</kbd>+<kbd>A</kbd>                              | Copy the cwd of the current pane to the command line.                                                                      |
+| [<kbd>Alt</kbd>, <kbd>Ctrl</kbd>]+<kbd>s</kbd>           | [Incremental, Forward] search                                                                                              |
+| <kbd>Alt</kbd>+<kbd>?</kbd>                              | Find file dialog                                                                                                           |
+| <kbd>Ctrl</kbd>+<kbd>R</kbd>                             | Refresh file list in pane.                                                                                                 |
+| <kbd>Esc</kbd>+<kbd>Tab</kbd>                            | Bash auto-completion.                                                                                                      |
+| <kbd>F9</kbd> ==> Right ==> sftp link                    | ssh connection. Can use `~/ssh/config` hostnames                                                                           |
+| <kbd>F9</kbd> ==> Options ==> Panel ==> Lynx-like motion | Left/right arrow keys exit / enter directories. To naje default set `navigate_with_arrows=true` in `$HOME/.config/mc/ini`. |
 
 More information about macros etc. [here](https://www.linuxcommand.org/lc3_adv_mc.php)
 
@@ -370,11 +370,11 @@ setfacl -m d:g::rwx
 
 ### GPUs 
 
-| | |
-| --- | --- |
-| `nvidia-smi` | List gpu usage and processes. Good to combine with `watch -n` for continuous status.  |
-| `nvidia-smi -L` | List gpu devices. [Other useful flags][1]. |
-| `nvitop` / `nvtop` | Top command for nvidia gpus. Can install using python pip |
+|                              |                                                                                                   |
+| ---------------------------- | ------------------------------------------------------------------------------------------------- |
+| `nvidia-smi`                 | List gpu usage and processes. Good to combine with `watch -n` for continuous status.              |
+| `nvidia-smi -L`              | List gpu devices. [Other useful flags][1].                                                        |
+| `nvitop` / `nvtop`           | Top command for nvidia gpus. Can install using python pip                                         |
 | `sudo fuser -v /dev/nvidia*` | List all processes taking up the gpu. Without sudo will list just processes for the current user. |
 
 ## Ubuntu tweaks

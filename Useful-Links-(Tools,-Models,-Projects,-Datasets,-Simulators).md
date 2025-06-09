@@ -2,62 +2,62 @@
 
 ## Vision
 
-| Name / Link | Description| License |
-| --- | --- | --- |
-| [DepthAnything](https://arxiv.org/abs/2401.10891) | Monocular depth prediction | Apache 2.0 |
-| Segment Anything 2 | Segmentation | |
-| https://timm.fast.ai/ | Library of pytorch vision models. | Apache 2.0 |
+| Name / Link                                       | Description                       | License    |
+| ------------------------------------------------- | --------------------------------- | ---------- |
+| [DepthAnything](https://arxiv.org/abs/2401.10891) | Monocular depth prediction        | Apache 2.0 |
+| Segment Anything 2                                | Segmentation                      |            |
+| https://timm.fast.ai/                             | Library of pytorch vision models. | Apache 2.0 |
 
 ## Video Generation
 
-| Name / Link | Description| License |
-| --- | --- | --- |
-| Sora |  |  |
-| Veo |  |  |
-| GAIA-2 |  Driving simulation | proprietary  |
+| Name / Link | Description        | License     |
+| ----------- | ------------------ | ----------- |
+| Sora        |                    |             |
+| Veo         |                    |             |
+| GAIA-2      | Driving simulation | proprietary |
 
 
 ## Automotive
 
-| Name / Link | Description| License |
-| --- | --- | --- |
+| Name / Link                                     | Description                         | License |
+| ----------------------------------------------- | ----------------------------------- | ------- |
 | [Patchwork++](https://arxiv.org/pdf/2207.11919) | Segment ground in Lidar measurement | GPL-3.0 |
 
 
 ## Audio and Speech 
 
-| Name / Link | Description| License |
-| --- | --- | --- |
-| [CosyVoice 3](https://funaudiollm.github.io/) | Voice Synthesis | Apache 2.0 |
-| F5-TTS | Voice Synthesis |  |
-| Spark-TTS | Voice Synthesis |  |
-| NVIDIA [Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2) | Text 2 speech | |
-| [PlayDiffusion](https://huggingface.co/PlayHT/PlayDiffusion) | Speech to text | |
+| Name / Link                                                           | Description     | License    |
+| --------------------------------------------------------------------- | --------------- | ---------- |
+| [CosyVoice 3](https://funaudiollm.github.io/)                         | Voice Synthesis | Apache 2.0 |
+| F5-TTS                                                                | Voice Synthesis |            |
+| Spark-TTS                                                             | Voice Synthesis |            |
+| NVIDIA [Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2) | Text 2 speech   |            |
+| [PlayDiffusion](https://huggingface.co/PlayHT/PlayDiffusion)          | Speech to text  |            |
 
 
 ## LLM Assistant Chat
-| Name / Link | Description| License |
-| --- | --- | --- |
-| ChatGPT | |  |
-| Claude | |  |
-| DeepSeek| |  |
+| Name / Link | Description | License |
+| ----------- | ----------- | ------- |
+| ChatGPT     |             |         |
+| Claude      |             |         |
+| DeepSeek    |             |         |
 
 ## LLLms 
 
-| Name / Link | Description| License |
-| --- | --- | --- |
-| Gemini| |  |
-| Gemini Diffusion | |  |
+| Name / Link      | Description | License |
+| ---------------- | ----------- | ------- |
+| Gemini           |             |         |
+| Gemini Diffusion |             |         |
 
 
 ## Coding LLM / Agents / Tools
-| Name / Link | Description| License | Notes |
-| --- | --- | --- | --- |
-| Github CoPilot | |  | |
-| Cursor | |  | |
-| Claude 4 Sonnet / Opus | | | |
-| Devstral | Top open-source | | |
-| [Codestral](https://mistral.ai/news/codestral) | | | Available on ollama. |
+| Name / Link                                    | Description     | License | Notes                |
+| ---------------------------------------------- | --------------- | ------- | -------------------- |
+| Github CoPilot                                 |                 |         |                      |
+| Cursor                                         |                 |         |                      |
+| Claude 4 Sonnet / Opus                         |                 |         |                      |
+| Devstral                                       | Top open-source |         |                      |
+| [Codestral](https://mistral.ai/news/codestral) |                 |         | Available on ollama. |
 
 
 Mistral agents API
@@ -71,23 +71,23 @@ Auto web-surf agent https://huggingface.co/blog/Hcompany/holo1
 
 ## Robotics
 
-| Name / Link | Description| License |
-| --- | --- | --- |
-| PyRoki | Open-source python library for inverse kinematics |  |
+| Name / Link | Description                                       | License |
+| ----------- | ------------------------------------------------- | ------- |
+| PyRoki      | Open-source python library for inverse kinematics |         |
 
 
 
 # Tools
 
-| Name / Link | Description| License |
-| --- | --- | --- |
-| [latexify](https://pypi.org/project/latexify-py/) | Compile python code into latex formulae | MIT |
-| dacite | Instantiates a dataclass object using a dictionary (apparently, recursively) | MIT |
-| easydict, addict | Attribute dict implementations in python | LGPL-v3.0, MIT respectively |
-|   [Open3D][36]   | Library for visualization and manipulation of 3D data.                                           | MIT |
-| [Compiler Explorer](https://godbolt.org/) | Compile and run C++ code online | |
-| [KDbg](https://www.kdbg.org/) | graphical debugging interface | GPL-2.0 |
-| bagpy | Load ROS bagfiles | MIT |
+| Name / Link                                       | Description                                                                  | License                     |
+| ------------------------------------------------- | ---------------------------------------------------------------------------- | --------------------------- |
+| [latexify](https://pypi.org/project/latexify-py/) | Compile python code into latex formulae                                      | MIT                         |
+| dacite                                            | Instantiates a dataclass object using a dictionary (apparently, recursively) | MIT                         |
+| easydict, addict                                  | Attribute dict implementations in python                                     | LGPL-v3.0, MIT respectively |
+| [Open3D][36]                                      | Library for visualization and manipulation of 3D data.                       | MIT                         |
+| [Compiler Explorer](https://godbolt.org/)         | Compile and run C++ code online                                              |                             |
+| [KDbg](https://www.kdbg.org/)                     | graphical debugging interface                                                | GPL-2.0                     |
+| bagpy                                             | Load ROS bagfiles                                                            | MIT                         |
 
 
 
@@ -95,7 +95,7 @@ Auto web-surf agent https://huggingface.co/blog/Hcompany/holo1
 # Datasets
 
 |           Name \ Link            | Description                                                                                                                                          |
-|:--------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| :------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------- |
 |           [CamVid][1]            | Motion-based Segmentation and Recognition Dataset                                                                                                    |
 |           [Make3D][2]            | Range image dataset                                                                                                                                  |
 |          [NYU Depth][3]          | Indoor Segmentation and Support Inference from RGBD Images                                                                                           |
@@ -116,8 +116,8 @@ Auto web-surf agent https://huggingface.co/blog/Hcompany/holo1
 |          [ScanNet][39]           | RGB-D (indoor) video dataset annotated with 3D camera poses, surface reconstructions, and instance-level semantic segmentations.                     |
 |          [SceneNet][40]          | Photorealistic synthethic indoor trajectories with ShapeNet objects.                                                                                 |
 |          [ShapeNet][41]          | Richly-annotated, large-scale dataset of 3D shapes.                                                                                                  |
-|                                  |   
-| [Oxford RobotCar][42] | RGB, Lidar, Radar |                                                                                                                                                   |
+|                                  |                                                                                                                                                      |
+|      [Oxford RobotCar][42]       | RGB, Lidar, Radar                                                                                                                                    |                                                                                                                                                   
 |      Driving Video Datasets      |                                                                                                                                                      |
 |   [BDD100K][33]  and [BDD][34]   | Annotated driving videos from Berkeley.                                                                                                              |
 |                                  |                                                                                                                                                      |
@@ -131,8 +131,8 @@ Auto web-surf agent https://huggingface.co/blog/Hcompany/holo1
 # Simulators
 
 |    Name \ Link     | Description                                                                                                                                                                          | Popularity | Accessed Date |
-|:------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |:-------------:|
-|   [AI2-THOR][4]    | Photorealistic Interactive Environments for AI Agents, indoors, photorealistic, interactive, physics. [Documentation][38].                                                                               | 1          |   Nov 2020    |
+| :----------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | :-----------: |
+|   [AI2-THOR][4]    | Photorealistic Interactive Environments for AI Agents, indoors, photorealistic, interactive, physics. [Documentation][38].                                                           | 1          |   Nov 2020    |
 |    [VizDoom][5]    | Doom-based AI Research Platform for Reinforcement Learning from Raw Visual Information                                                                                               | 1          |     2018      |
 |  [OpenAI Gym][6]   | A toolkit (and environments) for developing and comparing reinforcement learning algorithms                                                                                          | 1          |     2018      |
 |    [House3D][7]    | "Based on" Princeton's [SUNCG][8]. Has depth annotation and semantic labels.                                                                                                         | 1          |     2018      |
@@ -144,11 +144,11 @@ Auto web-surf agent https://huggingface.co/blog/Hcompany/holo1
 |  [EuroPilot][31]   | Python interface for autonomous driving simulator, based on Euro Truck 2 (technically, captures screent output, so can be used with any game)                                        | 1          |   Feb 2019    |
 
 # Mapping / SLAM 
-|   Name \ Link    | Description                                                                                      | License  | Note |
-|:----------------:|:------------------------------------------------------------------------------------------------ |:-------- | --- |
-| [OmniMapper][26] | SLAM framework build on top of ROS + gtsam                                                       | MIT-like | From Henrik Christensen's group.| 
-|   [COLMAP][27]   | Structure-from-Motion (SfM) and Multi-View Stereo (MVS) pipeline (Schönberger, Pollefeys, Frahm) | BSD (Commercial) | | 
-| [Hydra](https://github.com/MIT-SPARK/Hydra) | Scene graph construction / semantic mapping. | MIT | From Luca Carlone's group |
+|                 Name \ Link                 | Description                                                                                      | License          | Note                             |
+| :-----------------------------------------: | :----------------------------------------------------------------------------------------------- | :--------------- | -------------------------------- |
+|              [OmniMapper][26]               | SLAM framework build on top of ROS + gtsam                                                       | MIT-like         | From Henrik Christensen's group. |
+|                [COLMAP][27]                 | Structure-from-Motion (SfM) and Multi-View Stereo (MVS) pipeline (Schönberger, Pollefeys, Frahm) | BSD (Commercial) |                                  |
+| [Hydra](https://github.com/MIT-SPARK/Hydra) | Scene graph construction / semantic mapping.                                                     | MIT              | From Luca Carlone's group        |
 
 
 
