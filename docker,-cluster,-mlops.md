@@ -10,6 +10,19 @@
 | `docker start <container name> && docker exec -it <container name> <command>`     | Restart and run a command within a container                                            |
 | `docker cp container:src_path\|host_src_path container:dest_path\|host_dest_path` | Copy files b/w host and containers                                                      |
 
+## Docker Contexts
+
+| Command                            | Use                                  | Additional Notes                                      |
+|------------------------------------|--------------------------------------|--------------------------------------------------------|
+| `docker context ls`                | List all Docker contexts             | Shows name, type, endpoints, and active context        |
+| `docker context use <name>`        | Set the active Docker context        | Switches Docker to use the specified context           |
+| `docker context show`              | Display current context              | Prints the name of the currently active context        |
+| `docker context inspect <name>`    | View details of a specific context   | Outputs detailed config including endpoints and TLS    |
+| `docker context create <name>`     | Create a new Docker context          | Use `--docker` to specify host, TLS options, etc.      |
+| `docker context rm <name>`         | Remove a Docker context              | Cannot remove the currently active context             |
+
+
+
 
 ## Run without sudo:
 https://askubuntu.com/questions/477551/how-can-i-use-docker-without-sudo
