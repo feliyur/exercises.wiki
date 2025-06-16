@@ -26,15 +26,10 @@
 
 | Command                                     | Action                                  | Additional Notes                                      |
 |---------------------------------------------|------------------------------------------|--------------------------------------------------------|
-| `docker compose up`                         | Starts all services                      | Use `-d` for detached mode                             |
-| `docker compose up -d`                      | Starts all services in background        | Preferred for production                              |
-| `docker compose up --build`                 | Builds images and starts services        | Rebuilds even if image exists                         |
-| `docker compose up -d --force-recreate`     | Recreates containers and starts them     | Use when containers should be reset                   |
-| `docker compose down`                       | Stops and removes all services           | Also removes networks defined in the file             |
-| `docker compose down -v`                    | Stops and removes services and volumes   | Removes named and anonymous volumes                   |
-| `docker compose down --rmi all`             | Stops all and removes images             | Also removes images built by the compose file         |
+| `docker compose up [-d] [--build] [--force-recreate] [-V]` | Starts all services                      | `-d` for detached mode, `--build` forces build images. `--force-recreate` forces recreate containers.                             |
+| `docker compose down [-v]`   | Stops and removes all services. `-v` removes volumes. `--rmi all` removes images.           | Also removes networks defined in the file             |
 | `docker compose stop`                       | Stops running containers                 | Containers can be restarted
-
+| `docker-compose [--env-file <path>.env] [--project-directory <directory> -f docker-compose.yml up --force-recreate -V -d <service name>`| Restart service recreating docker container. `-V` flag is necessary to also recreate the container storage. |
 
 ## Run without sudo:
 https://askubuntu.com/questions/477551/how-can-i-use-docker-without-sudo
