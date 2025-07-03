@@ -88,6 +88,7 @@ Auto web-surf agent https://huggingface.co/blog/Hcompany/holo1
 | [Compiler Explorer](https://godbolt.org/)         | Compile and run C++ code online                                              |                             |
 | [KDbg](https://www.kdbg.org/)                     | graphical debugging interface                                                | GPL-2.0                     |
 | bagpy                                             | Load ROS bagfiles                                                            | MIT                         |
+| [pygeodesy](https://pypi.org/project/pygeodesy/) | Geodesy utils  | MIT | 
 
 
 
