@@ -24,12 +24,12 @@
 
 ## Docker compose
 
-| Command                                     | Action                                  | Additional Notes                                      |
-|---------------------------------------------|------------------------------------------|--------------------------------------------------------|
-| `docker compose up [-d] [--build] [--force-recreate] [-V]` | Starts all services                      | `-d` for detached mode, `--build` forces build images. `--force-recreate` forces recreate containers.                             |
-| `docker compose down [-v]`   | Stops and removes all services. `-v` removes volumes. `--rmi all` removes images.           | Also removes networks defined in the file             |
-| `docker compose stop`                       | Stops running containers                 | Containers can be restarted
-| `docker-compose [--env-file <path>.env] [--project-directory <directory> -f docker-compose.yml up --force-recreate -V -d <service name>`| Restart service recreating docker container. `-V` flag is necessary to also recreate the container storage. |
+| Command                                                                                                                                  | Action                                                                                                      | Additional Notes                                                                                      |
+| ---------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `docker compose up [-d] [--build] [--force-recreate] [-V]`                                                                               | Starts all services                                                                                         | `-d` for detached mode, `--build` forces build images. `--force-recreate` forces recreate containers. |
+| `docker compose down [-v]`                                                                                                               | Stops and removes all services. `-v` removes volumes. `--rmi all` removes images.                           | Also removes networks defined in the file                                                             |
+| `docker compose stop`                                                                                                                    | Stops running containers                                                                                    | Containers can be restarted                                                                           |
+| `docker-compose [--env-file <path>.env] [--project-directory <directory> -f docker-compose.yml up --force-recreate -V -d <service name>` | Restart service recreating docker container. `-V` flag is necessary to also recreate the container storage. |                                                                                                       |
 
 ## Run without sudo:
 https://askubuntu.com/questions/477551/how-can-i-use-docker-without-sudo
@@ -47,7 +47,6 @@ sudo gpasswd -a $USER docker
 Either do a `newgrp docker` or log out/in to activate the changes to groups.
 
 ``` bash
-
 docker run hello-world
 ```
 to check if can run docker without sudo.
@@ -161,6 +160,7 @@ docker run -d -p 3000:8080 -v open-webui:/app/backend/data --name open-webui ghc
 | `bhosts`                                                 | Show hosts list                                                                                                    |
 | `bmod -M <memory limit> -W <runtime limit> <other args>` | Modify job resource and run-time limits. NOTE: this tends to reset other settings such as affinity.                |
 | `bstop <job id>` and `bresume <job id>`                  | Suspends and resumes a job, can be used on running or pending jobs.                                                |
+| `squota <directory>`                                     | Shows quota usage information for containing network share.                                                        |
 
 ## Modules 
 

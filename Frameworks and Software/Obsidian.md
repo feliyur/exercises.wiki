@@ -1,0 +1,4 @@
+| Problem                              | Solution                                                                                                                                                           |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| "Readable mode" text line too narrow | Add a CSS "snippet" (settings => appearance => CSS snippets=>create a snippet file) with the content<br>```css<br>body {<br>  --file-line-width:1000px<br>}<br>``` |
+|                                      |                                                                                                                                                                    |
