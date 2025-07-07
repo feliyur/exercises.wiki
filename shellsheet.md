@@ -13,30 +13,30 @@
 
 # Shellsheet
 
-|                                               |                                                                                                |
-| --------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| Location of config/permissions on Ubuntu      | `/etc/sudoers`, `/etc/groups`                                                                  |
-| Show storage devices and UUID                 | `lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,UUID`                                                    |
-| Execute monitoring command every n seconds    | `watch -n <sec> <command> <command args>`                                                      |
-| Compute directory size, show filesystem info. | `du`, `df`, `ncdu`                                                                             |
-| Get / change hostname                         | `hostname` to get, `sudo hostnamectl set-hostname` to set (or `sudo` edit `/etc/hostname`)     |
-| Get ip address                                | `ifconfig -a` old style. New: `ip address` or `ip a`.                                          |
-| Who is logged on                              | `who -H`, `who -u`, `w`, `users`, `ps au` the latter shows processes for each user.            |
-| Processes info                                | `ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem \| head`                                           |
-| Copy symlink                                  | `cp -R --preserve=links`                                                                       |
-| Clean up system logs                          | `sudo journalctl --vacuum-size=100M`                                                           |
-| Find and delete empty directories             | `find /path/to/directory -type d -empty -delete`                                               |
-| Find and filter files                         | `find /path/to/directory -type [f,d] -name 'supports wildcards' [-maxdepth <N> -mindepth <M>]` |
-| More complex find usage example with exec | `find /path/to/directory -type d -exec chmod 770 {} \; -type f -exec chmod 660 {} \;`. Mind the `\;` which ends the command, and `{}` which is placeholder of current item. |
-| List contents recursively                                        | `tree [-L <max depth>]`                                                                                                      |
-| Set a timeout for a blocking command                             | `timeout <n_seconds> <command and arguments>` e.g. `timeout 100 ssh <host>` will close the ssh connection after 100 seconds. |
-| Format a partition to ext4                                       | `sudo mkfs.ext4 /dev/nvme0n1`                                                                                                |
-| Set execute permissions only to subdirectories, but not to files | `chmod -R rwX <target dir>`                                                                                                  |
-| get and control file access lists                                | getfacl / setfacl                                                                                                            |
-| List groups user is part of                                      | `id -a`, groups <username>                                                                                                   |
-| List path and permissions to target                              | `namei -l <target>`                                                                                                          |
-| List open ports                                                  | `sudo lsof -i -P -n \| grep LISTEN`                                                                                          |
-| Manage service process                                           | `sudo systemctl [enable,disable,stop,start] <servicename>.service`                                                           |
+| Action                                                           | Syntax                                                                                                                                                                      |
+| ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Location of config/permissions on Ubuntu                         | `/etc/sudoers`, `/etc/groups`                                                                                                                                               |
+| Show storage devices and UUID                                    | `lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,UUID`                                                                                                                                 |
+| Execute monitoring command every n seconds                       | `watch -n <sec> <command> <command args>`                                                                                                                                   |
+| Compute directory size, show filesystem info.                    | `du`, `df`, `ncdu`                                                                                                                                                          |
+| Get / change hostname                                            | `hostname` to get, `sudo hostnamectl set-hostname` to set (or `sudo` edit `/etc/hostname`)                                                                                  |
+| Get ip address                                                   | `ifconfig -a` old style. New: `ip address` or `ip a`.                                                                                                                       |
+| Who is logged on                                                 | `who -H`, `who -u`, `w`, `users`, `ps au` the latter shows processes for each user.                                                                                         |
+| Processes info                                                   | `ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem \| head`                                                                                                                        |
+| Copy symlink                                                     | `cp -R --preserve=links`                                                                                                                                                    |
+| Clean up system logs                                             | `sudo journalctl --vacuum-size=100M`                                                                                                                                        |
+| Find and delete empty directories                                | `find /path/to/directory -type d -empty -delete`                                                                                                                            |
+| Find and filter files                                            | `find /path/to/directory -type [f,d] -name 'supports wildcards' [-maxdepth <N> -mindepth <M>]`                                                                              |
+| More complex find usage example with exec                        | `find /path/to/directory -type d -exec chmod 770 {} \; -type f -exec chmod 660 {} \;`. Mind the `\;` which ends the command, and `{}` which is placeholder of current item. |
+| List contents recursively                                        | `tree [-L <max depth>]`                                                                                                                                                     |
+| Set a timeout for a blocking command                             | `timeout <n_seconds> <command and arguments>` e.g. `timeout 100 ssh <host>` will close the ssh connection after 100 seconds.                                                |
+| Format a partition to ext4                                       | `sudo mkfs.ext4 /dev/nvme0n1`                                                                                                                                               |
+| Set execute permissions only to subdirectories, but not to files | `chmod -R rwX <target dir>`                                                                                                                                                 |
+| get and control file access lists                                | getfacl / setfacl                                                                                                                                                           |
+| List groups user is part of                                      | `id -a`, groups <username>                                                                                                                                                  |
+| List path and permissions to target                              | `namei -l <target>`                                                                                                                                                         |
+| List open ports                                                  | `sudo lsof -i -P -n \| grep LISTEN`                                                                                                                                         |
+| Manage service process                                           | `sudo systemctl [enable,disable,stop,start] <servicename>.service`                                                                                                          |
 
 
 ## Navigate Shell History
@@ -65,9 +65,9 @@ Can use `lsblk -o NAME,MOUNTPOINT,SIZE,FSTYPE,UUID` command to list drives and f
 
 ### User Management
 
-|||
-| --- | --- | 
-| Create new user | `sudo adduser [username]` |
+| Functionality     | Command                                 |
+| ----------------- | --------------------------------------- |
+| Create new user   | `sudo adduser [username]`               |
 | Add user to group | `sudo usermod -a -G groupName userName` |
 
 To hide a user from login screen [see here](https://askubuntu.com/questions/92349/how-do-i-hide-a-particular-user-from-the-login-screen):
@@ -83,12 +83,12 @@ SystemAccount=true
 
 ### SSH 
 
-| | |
-| --- | --- |
-| `ssh <server> -C '<command>'` | Run command remotely and disconnect. |
-| `ssh <server> -L<local-port>:localhost:<remote-port>` | maps local port to remote |
-| `ssh <server> -R<local-port>:localhost:<remote-port>` | maps remote port to local (reverse tunnel) |
-| `ssh <params> -N` | Do not execute a remote command (useful for port forwarding). |
+| Command                                               | Function                                                      |
+| ----------------------------------------------------- | ------------------------------------------------------------- |
+| `ssh <server> -C '<command>'`                         | Run command remotely and disconnect.                          |
+| `ssh <server> -L<local-port>:localhost:<remote-port>` | maps local port to remote                                     |
+| `ssh <server> -R<local-port>:localhost:<remote-port>` | maps remote port to local (reverse tunnel)                    |
+| `ssh <params> -N`                                     | Do not execute a remote command (useful for port forwarding). |
 
 [Running ssh in the background](https://mpharrigan.com/2016/05/17/background-ssh.html) (e.g. port-forwarding). 
 
@@ -96,9 +96,9 @@ Installing: `sudo apt-get install openssh-server`
 
 #### SSH Config 
 
-| | |
-| --- | --- |
-| Generate ssh key | `ssh-keygen -t ed25519 -C "your_email@example.com"` <br/> Or `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"` |
+| Action                                      | Command                                                                                                                |
+| ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Generate ssh key                            | `ssh-keygen -t ed25519 -C "your_email@example.com"` <br/> Or `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`   |
 | Add local ssh key to remote authorized_keys | `ssh-copy-id <username@remote>`. On Windows: `type <key .pub file> \| ssh <user@remote> "cat >> .ssh/authorized_keys"` |
 
 `~/.ssh/config` file format:
@@ -173,15 +173,15 @@ TODO: Description
 
 ### Managing Processes
 
-| | |
-| --- | --- | 
-| <kbd>Ctrl</kbd> + <kbd>z</kbd> | Puts current process in the background |
-| `jobs` | Lists current session jobs. |
-| `fg <id>` | Brings process `<id>` (from `jobs` output) to foreground. |
-| `ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem \| head` | Processes info |
+| Command                                              | FUnction                                                  |
+| ---------------------------------------------------- | --------------------------------------------------------- |
+| <kbd>Ctrl</kbd> + <kbd>z</kbd>                       | Puts current process in the background                    |
+| `jobs`                                               | Lists current session jobs.                               |
+| `fg <id>`                                            | Brings process `<id>` (from `jobs` output) to foreground. |
+| `ps -eo pid,ppid,cmd,%mem,%cpu --sort=-%mem \| head` | Processes info                                            |
 
 ### Useful Programs
-|                   |                                                                                                                                                                                                                                        |
+| Program           | Description                                                                                                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `fail2ban`        | Service to block repeated accesses to computer/server.                                                                                                                                                                                 |
 | `imagemagick`     | Set of cli tools for manipulation of images. In particular, `convert` converts formats and transforms, `display` opens image in a display window.                                                                                      |
@@ -203,23 +203,23 @@ TODO: Description
 | `ldd`             | See which binaries an executable is loading. (windows version: "depends.exe"). `lddtree` shows them recursively.                                                                                                                       |
 
 ### Archive Files
-|                                                                                                                   |                                                                                                                                        |     |
-| ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| `unzip file.zip -d destination_folder`                                                                            |                                                                                                                                        |     |
-| `unzip -t test.zip`                                                                                               | test if an archive is valid                                                                                                            |     |
-| `unzip -l file.zip`                                                                                               | list contents                                                                                                                          |     |
-| `unzip file.zip -x a_particular_file`                                                                             | exclude file                                                                                                                           |     |
-| `zip -r file.zip list of files and directories`                                                                   | Compresses recursively.                                                                                                                |     |
-| `tar -xvf`                                                                                                        | Extracts (verbose) `-C` or `--directory` destination dir                                                                               |     |
-| `tar -czvf file.tar.gz file-or-dir [-T list-of-files.txt]`                                                        | Compresses (-c) using gzip to file (-f). Recurses into directories by default (prevent with `--no-recursion`). `-h` Follows symlinks.  |     |
-| `SIZE=$(du -sk RADIal/ \| cut -f 1); tar chf - RADIal/ \| pv -p -s ${SIZE}k \| gzip > $FS_AID_HOME/RADIal.tar.gz` | Compress with progress bar (taken from [here](https://superuser.com/questions/168749/is-there-a-way-to-see-any-tar-progress-per-file)) |     |
-| `7z x file`                                                                                                       | Extracts. Need to `sudo apt-get install p7zip-full` to get 7z.                                                                         |     |
+| Command                                                                                                           | Action                                                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `unzip file.zip -d destination_folder`                                                                            |                                                                                                                                        |
+| `unzip -t test.zip`                                                                                               | test if an archive is valid                                                                                                            |
+| `unzip -l file.zip`                                                                                               | list contents                                                                                                                          |
+| `unzip file.zip -x a_particular_file`                                                                             | exclude file                                                                                                                           |
+| `zip -r file.zip list of files and directories`                                                                   | Compresses recursively.                                                                                                                |
+| `tar -xvf`                                                                                                        | Extracts (verbose) `-C` or `--directory` destination dir                                                                               |
+| `tar -czvf file.tar.gz file-or-dir [-T list-of-files.txt]`                                                        | Compresses (-c) using gzip to file (-f). Recurses into directories by default (prevent with `--no-recursion`). `-h` Follows symlinks.  |
+| `SIZE=$(du -sk RADIal/ \| cut -f 1); tar chf - RADIal/ \| pv -p -s ${SIZE}k \| gzip > $FS_AID_HOME/RADIal.tar.gz` | Compress with progress bar (taken from [here](https://superuser.com/questions/168749/is-there-a-way-to-see-any-tar-progress-per-file)) |
+| `7z x file`                                                                                                       | Extracts. Need to `sudo apt-get install p7zip-full` to get 7z.                                                                         |
 
 ### ncdu keyboard shortcuts
-| | | 
-| --- | --- |
+| Shortcut                   | Function                            |
+| -------------------------- | ----------------------------------- |
 | <kbd>c</kbd>, <kbd>C</kbd> | Show file count, sort by file count |
-| <kbd>s</kbd> | Sort by size |
+| <kbd>s</kbd>               | Sort by size                        |
 
 ### PDF Files
 | | |

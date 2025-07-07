@@ -11,10 +11,10 @@ Here I will document development in my projects.
 
 ### Formulæ and Cheat Sheets: 
 
-| | 
-| --- |
-| [Formulas][2] | 
-|[Vim commands][1] |
+|                   |     |
+| ----------------- | --- |
+| [Formulas][2]     |     |
+| [Vim commands][1] |     |
 
 ---
 
