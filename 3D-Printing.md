@@ -1,8 +1,5 @@
 Printer: Creality Ender 3 v2. First glass, then PEI flexible magnetic surface.
 
-
-
-
 ## Under- or over-adhesion
 
 Using high nozzle and / or bed temperature makes the filament easier stick but may cause difficulties to remove the part later - it's a tradeoff. To make removing easier use painter's tape or glue stick. 
@@ -11,12 +8,13 @@ This is particularly severe for extremely thin prints - e.g. bed level test. The
 
 ## Useful software and websites
 
-|             |                                                                                                                                                                                  |
+| Name        | Function                                                                                                                                                                         |
 | ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Cura        | slicer                                                                                                                                                                           |
 | onshape     | online 3d design                                                                                                                                                                 |
 | OctoPrint   | printer remote control with a web gui interface. Note that for being able to resume a paused print on ender need to [adjust settings](). Consider running in a docker container. |
 | Thingyverse | public 3d models                                                                                                                                                                 |
+
 
 
 ## Clogged Extruder

@@ -1,4 +1,4 @@
-|                                                              |                                                                                                                                                                           |
+| Command                                                      | Function                                                                                                                                                                  |
 | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `git rev-parse --show-toplevel`                              | Show repository root dir.                                                                                                                                                 |
 | `git rev-parse --abbrev-ref HEAD`                            | Show current branch.                                                                                                                                                      |
@@ -21,7 +21,7 @@
 | `git rm --cached <file>`                                     | Remove file from version tracking but do not delete it.                                                                                                                   |
 
 #### git branch
-|                                          |                                                                                                       |
+| Command                                  | Function                                                                                              |
 | ---------------------------------------- | ----------------------------------------------------------------------------------------------------- |
 | `git branch --help`                      |                                                                                                       |
 | `git branch <new name>`                  | create new branch                                                                                     |
@@ -31,7 +31,7 @@
 | `git branch <branch_name> <commit-hash>` | Create a new branch from a given commit                                                               |
 
 #### git remote
-|                                       |                                                                 |
+| Command                               | Function                                                        |
 | ------------------------------------- | --------------------------------------------------------------- |
 | `git remote -v`                       | show all remote urls                                            |
 | `git remote add <alias> <url>`        | add a remote (can be used with `pull alias` and other commands) |
@@ -41,7 +41,7 @@
 
 #### git worktree
 
-|                                                                         |                                                                                                |
+| Command                                                                 | Function                                                                                       |
 | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
 | `git worktree add [--checkout] [-b <new-branch>] <path> [<commit-ish>]` | Add folder with tracked repo.                                                                  |
 | `git worktree list`                                                     |                                                                                                |
@@ -137,12 +137,8 @@ While it isn't possible to fork from the public GitHub ***directly*** to your En
 https://help.github.com/articles/duplicating-a-repository/
 
 
-
-
-
-
 ### Configs
-|                                   |                                                                                                                                                                                      |
+| Action                            | Command                                                                                                                                                                              |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Set vim as text editor.           | `git config --global core.editor "vim"`                                                                                                                                              |
 | Store credentials.                | `git config --global credential.helper store`. <BR/> Generate (github) access token through `Settings/Developer Settings`. On linux this stores credentials in `~/.git-credentials`. |
